@@ -373,7 +373,16 @@ if __name__ == '__main__':
     # instantiate selenium driver
     driver = Chrome()
 
-    years = [2024]
+    years = [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+    ]
 
     eoys = []
 
