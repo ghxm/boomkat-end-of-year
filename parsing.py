@@ -19,7 +19,8 @@ def clean(text):
     return text or None
 
 
-def curator_id(name):
+def name_key(name):
+    # lowercase name without spaces, hyphens, dots and parentheses
     return name.lower().replace(' ', '_').replace('-', '_').replace('.', '_').replace('(', '').replace(')', '')
 
 

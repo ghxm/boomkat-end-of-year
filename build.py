@@ -9,7 +9,7 @@ import urllib.parse
 
 import pandas as pd
 
-from parsing import HTML_FOLDER, INDEX_URL, html_file, parse_index, parse_chart, curator_id
+from parsing import HTML_FOLDER, INDEX_URL, html_file, parse_index, parse_chart, name_key
 
 
 def norm(text):
@@ -34,7 +34,6 @@ def read_pages():
             chart['year'] = year
             chart['type'] = 'eoy'
             chart['url'] = urllib.parse.urljoin('https://boomkat.com/', chart['url'])
-            chart['curator_id'] = curator_id(chart['curator'])
 
             if os.path.basename(html_file(chart['url'])) not in saved:
                 missing.append(chart['url'])
@@ -95,7 +94,11 @@ def write(charts, rows, out):
     items = rows.groupby('item_id')[item_columns].last().reset_index().rename(columns={'item_id': 'id'})
     items = items.astype(object).where(items.notna(), None)
 
-    curators = charts[['curator_id', 'curator']].drop_duplicates('curator_id').rename(columns={'curator_id': 'id', 'curator': 'name'})
+    # one curator per name as shown on Boomkat
+    curators = charts[['curator']].drop_duplicates().rename(columns={'curator': 'name'})
+    curators.insert(0, 'id', range(1, len(curators) + 1))
+    curators['name_key'] = curators.name.map(name_key)
+    charts = charts.merge(curators.rename(columns={'id': 'curator_id', 'name': 'curator'})[['curator_id', 'curator']], on='curator')
 
     chart_items = rows[['chart_id', 'item_id', 'position', 'rank', 'curator_comment']].copy()
     chart_items.insert(0, 'id', range(1, len(chart_items) + 1))
@@ -110,12 +113,13 @@ def write(charts, rows, out):
     con.execute('PRAGMA foreign_keys = ON')
     con.executescript("""
         CREATE TABLE curators (
-            id TEXT PRIMARY KEY,
-            name TEXT
+            id INTEGER PRIMARY KEY,
+            name TEXT,
+            name_key TEXT
         );
         CREATE TABLE charts (
             id INTEGER PRIMARY KEY,
-            curator_id TEXT REFERENCES curators(id),
+            curator_id INTEGER REFERENCES curators(id),
             year INTEGER,
             type TEXT,
             url TEXT
