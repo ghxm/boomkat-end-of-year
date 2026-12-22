@@ -1,45 +1,11 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,alligatorbitesneverheal,1,Doechii,Alligator Bites Never Heal,"Doechii
-
-            —
-            Alligator Bites Never Heal",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-1,tidal,2,Fiona Apple,Tidal,"Fiona Apple
-
-            —
-            Tidal",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-2,theaftermath,3,Robin O’Brien,The Aftermath,"Robin O’Brien
-
-            —
-            The Aftermath",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-3,igotheaven,4,Mannequin Pussy,I Got Heaven,"Mannequin Pussy
-
-            —
-            I Got Heaven",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-4,appaloosa,5,Orville Peck,Appaloosa,"Orville Peck
-
-            —
-            Appaloosa",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-5,aaliyah,6,Aaliyah,Aaliyah,"Aaliyah
-
-            —
-            Aaliyah",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-6,inthegarden,7,Boyfriend,In The Garden,"Boyfriend
-
-            —
-            In The Garden",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-7,rumours,8,Fleetwood Mac,Rumours,"Fleetwood Mac
-
-            —
-            Rumours",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-8,exile-in-guyville-0581c539-8d95-4c85-8809-215f6a9c96ab,9,Liz Phair,"Exile In Guyville 
-            
-              (Matador)","Liz Phair
-
-              —
-              Exile In Guyville (2018 Remaster)
-            
-              (Matador)",2018 Remaster,,/products/exile-in-guyville-0581c539-8d95-4c85-8809-215f6a9c96ab,https://assets.boomkat.com/spree/products/882346/product/744861111450_T19_Image.jpg,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
-9,missesoaddictive,10,Missy Elliott,Miss E…So Addictive,"Missy Elliott
-
-            —
-            Miss E…So Addictive",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14872,,1,1,Doechii,Alligator Bites Never Heal,Doechii — Alligator Bites Never Heal,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14873,,2,2,Fiona Apple,Tidal,Fiona Apple — Tidal,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14874,,3,3,Robin O’Brien,The Aftermath,Robin O’Brien — The Aftermath,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+13808,,4,4,Mannequin Pussy,I Got Heaven,Mannequin Pussy — I Got Heaven,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14875,,5,5,Orville Peck,Appaloosa,Orville Peck — Appaloosa,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14876,,6,6,Aaliyah,Aaliyah,Aaliyah — Aaliyah,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14877,,7,7,Boyfriend,In The Garden,Boyfriend — In The Garden,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14878,,8,8,Fleetwood Mac,Rumours,Fleetwood Mac — Rumours,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14879,exile-in-guyville-0581c539-8d95-4c85-8809-215f6a9c96ab,9,9,Liz Phair,Exile In Guyville (2018 Remaster),Liz Phair — Exile In Guyville (2018 Remaster) (Matador),Matador,,,,/products/exile-in-guyville-0581c539-8d95-4c85-8809-215f6a9c96ab,https://assets.boomkat.com/spree/products/882346/product/744861111450_T19_Image.jpg,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864
+14880,,10,10,Missy Elliott,Miss E…So Addictive,Missy Elliott — Miss E…So Addictive,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2864,X-Cetra,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2864

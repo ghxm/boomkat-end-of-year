@@ -1,69 +1,25 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,essexhoney,1,Blood Orange,Essex Honey,"Blood Orange
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14765,,1,1,Blood Orange,Essex Honey,Blood Orange — Essex Honey,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+8575,consumed-3e560b36-034e-4e18-929e-9b8c957d7526,2,2,PLASTIKMAN,Consumed,PLASTIKMAN — Consumed (Minus),Minus,,,,/products/consumed-3e560b36-034e-4e18-929e-9b8c957d7526,https://assets.boomkat.com/spree/products/850523/product/815349010333.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14623,hookes-law,3,3,keiyaA,hooke's law,keiyaA — hooke's law (XL Recordings),XL Recordings,,"Five years since racking up the well-deserved accolades for her singular self-produced debut 'Forever, Ya Girl', keiyaA returns with another kaleidoscopic, brain-meltingly psychedelic journey that unpicks and reties so many neo soul/R&B knots that it practically braids its own sub-genre. RIYL Kelela, L'Rain, Solange, Frank Ocean or Erykah Badu.
 
-            —
-            Essex Honey",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-1,consumed-3e560b36-034e-4e18-929e-9b8c957d7526,2,PLASTIKMAN,Consumed,"PLASTIKMAN
+It's not surprising to us that there was a Prince cover smack bang in the middle of Chakeiya Richmond's first album. Like Prince, Richmond grew...",,/products/hookes-law,https://assets.boomkat.com/spree/products/1027508/product/191404156155_T20_Image.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14766,,4,4,Pudding club,Songs before bed,Pudding club — Songs before bed,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14613,goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,5,5,feeo,Goodness,feeo — Goodness (AD 93),AD 93,,"London-based producer and songwriter feeo impresses on her poetic, impeccably shaped debut album, layering powerful Beth Gibbons-esque vocals over muggy, quietly psychedelic noise and ambience. RIYL Niecy Blues, Tirzah, rest symbol, Klein, Kate Bush, Nearly God.
 
-              —
-              Consumed
-            
-              (Minus)",Minus,,/products/consumed-3e560b36-034e-4e18-929e-9b8c957d7526,https://assets.boomkat.com/spree/products/850523/product/815349010333.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-2,hookes-law,3,keiyaA,hooke's law,"keiyaA
+Operating just beneath the surface of London's underground, feeo, aka Theodora Laird has for some time now exhibited a level of chameleon-like individuality that we get to witness in all its glory on 'Goodness', her first...",,/products/goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,https://assets.boomkat.com/spree/products/1004506/product/4062548120189_T12_Image.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+3681,flaming-tunes,6,6,Flaming Tunes,Flaming Tunes,Flaming Tunes — Flaming Tunes (LIFE AND LIVING RECORDS / Superior Viaduct),LIFE AND LIVING RECORDS / Superior Viaduct,,"Flaming Tunes was recorded by Gareth Williams (ex of This Heat) and his childhood friend Mary Currie and released on cassette in 1985. A hodgepodge of lo-fi pop songs, experiments and location recordings that sound like they were never intended for public consumption, it’s by chance or design one of the most moving, personal, memorable DIY/experimental pop albums of the 20th century, you better believe it.
 
-              —
-              hooke's law
-            
-              (XL Recordings)",XL Recordings,"Five years since racking up the well-deserved accolades for her singular self-produced debut 'Forever, Ya Girl', keiyaA returns with another kaleidoscopic, brain-meltingly psychedelic journey that unpicks and reties so many neo soul/R&B knots that it practically braids its own sub-genre. RIYL Kelela, L'Rain, Solange, Frank Ocean or Erykah Badu.
-
-It's not surprising to us that there was a Prince cover smack bang in the middle of Chakeiya Richmond's first album. Like Prince, Richmond grew... more",/products/hookes-law,https://assets.boomkat.com/spree/products/1027508/product/191404156155_T20_Image.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-3,songsbeforebed,4,Pudding club,Songs before bed,"Pudding club
-
-            —
-            Songs before bed",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-4,goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,5,feeo,Goodness,"feeo
-
-              —
-              Goodness
-            
-              (AD 93)",AD 93,"London-based producer and songwriter feeo impresses on her poetic, impeccably shaped debut album, layering powerful Beth Gibbons-esque vocals over muggy, quietly psychedelic noise and ambience. RIYL Niecy Blues, Tirzah, rest symbol, Klein, Kate Bush, Nearly God.
-
-Operating just beneath the surface of London's underground, feeo, aka Theodora Laird has for some time now exhibited a level of chameleon-like individuality that we get to witness in all its glory on 'Goodness', her first... more",/products/goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,https://assets.boomkat.com/spree/products/1004506/product/4062548120189_T12_Image.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-5,flaming-tunes,6,Flaming Tunes,Flaming Tunes,"Flaming Tunes
-
-              —
-              Flaming Tunes
-            
-              (LIFE AND LIVING RECORDS / Superior Viaduct)",LIFE AND LIVING RECORDS / Superior Viaduct,"Flaming Tunes was recorded by Gareth Williams (ex of This Heat) and his childhood friend Mary Currie and released on cassette in 1985. A hodgepodge of lo-fi pop songs, experiments and location recordings that sound like they were never intended for public consumption, it’s by chance or design one of the most moving, personal, memorable DIY/experimental pop albums of the 20th century, you better believe it.
-
-As Mary Currie describes it: ""Flaming Tunes was a collaboration that came out... more",/products/flaming-tunes,https://assets.boomkat.com/spree/products/690848/product/SV170_web_color_1024x1024.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-6,praise-6593f82d-68f3-4c30-b034-d3c344848921,7,Conrad Pack,Praise,"Conrad Pack
-
-              —
-              Praise
-            
-              (SELN Recordings)",SELN Recordings,"London’s Conrad Pack properly sends it on a pair of doom-steppers’ steeds plus a killer piece of weightless tension - big RIYL Nkisi, DJ Scud, John T. Gast, Aba Shanti-I, Caustic Window
+As Mary Currie describes it: ""Flaming Tunes was a collaboration that came out...",,/products/flaming-tunes,https://assets.boomkat.com/spree/products/690848/product/SV170_web_color_1024x1024.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14767,praise-6593f82d-68f3-4c30-b034-d3c344848921,7,7,Conrad Pack,Praise,Conrad Pack — Praise (SELN Recordings),SELN Recordings,,"London’s Conrad Pack properly sends it on a pair of doom-steppers’ steeds plus a killer piece of weightless tension - big RIYL Nkisi, DJ Scud, John T. Gast, Aba Shanti-I, Caustic Window
 
 Back on his and Gonz’s SELN Recordings for first time since ’23, ‘Praise’ finds Pack focussing his sound tighter than ever on two strongback 150BPM techno dub steppers bolstered with a more unusual strafe into tart acid, beatific choral pads and distorted bass drum recalling classic Joyrex flex. 
 
-The top two... more",/products/praise-6593f82d-68f3-4c30-b034-d3c344848921,https://assets.boomkat.com/spree/products/1014955/product/conrad-flat.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-7,lifetime-e3b04497-6051-45e4-bbdb-18ce73cae35b,8,Erika de Casier,Lifetime,"Erika de Casier
+The top two...",,/products/praise-6593f82d-68f3-4c30-b034-d3c344848921,https://assets.boomkat.com/spree/products/1014955/product/conrad-flat.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14645,lifetime-e3b04497-6051-45e4-bbdb-18ce73cae35b,8,8,Erika de Casier,Lifetime,Erika de Casier — Lifetime (Independent Jeep Music),Independent Jeep Music,,"Erika de Casier's first completely self-produced album, 'Lifetime' trades the '00s R&B and garage references for a hugely enjoyable and rinsable take on nostalgic pop moods and stonewashed trip-hop atmospheres, finding a treacly spot between Erotica-era Madonna, Janet, Clara La San.
 
-              —
-              Lifetime
-            
-              (Independent Jeep Music)",Independent Jeep Music,"Erika de Casier's first completely self-produced album, 'Lifetime' trades the '00s R&B and garage references for a hugely enjoyable and rinsable take on nostalgic pop moods and stonewashed trip-hop atmospheres, finding a treacly spot between Erotica-era Madonna, Janet, Clara La San.
+Released without warning on de Casier's own Independent Jeep Music label - the imprint she launched in 2019 to issue her now iconic debut 'Essentials' - 'Lifetime' is a chance for the Danish underground...",,/products/lifetime-e3b04497-6051-45e4-bbdb-18ce73cae35b,https://assets.boomkat.com/spree/products/993927/product/a3386965825_10.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14768,,9,9,Tricky,Angels with Dirty Faces,Tricky — Angels with Dirty Faces,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+14657,big-city-life,10,10,Smerz,Big City Life,Smerz — Big City Life (ESCHO),ESCHO,,"Smerz continue to mark out sui generis wyrd-pop territory on their second proper full-length, this time for the on-fire Escho label, stripping away the club nostalgia and doubling down on oddball R&B harmonies and quirky DIY-cum-downtown NYC production tics - a sort of genius missing link between Astrid Sonne, Cibo Matto and Luscious Jackson.
 
-Released without warning on de Casier's own Independent Jeep Music label - the imprint she launched in 2019 to issue her now iconic debut 'Essentials' - 'Lifetime' is a chance for the Danish underground... more",/products/lifetime-e3b04497-6051-45e4-bbdb-18ce73cae35b,https://assets.boomkat.com/spree/products/993927/product/a3386965825_10.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-8,angelswithdirtyfaces,9,Tricky,Angels with Dirty Faces,"Tricky
-
-            —
-            Angels with Dirty Faces",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
-9,big-city-life,10,Smerz,Big City Life,"Smerz
-
-              —
-              Big City Life
-            
-              (ESCHO)",ESCHO,"Smerz continue to mark out sui generis wyrd-pop territory on their second proper full-length, this time for the on-fire Escho label, stripping away the club nostalgia and doubling down on oddball R&B harmonies and quirky DIY-cum-downtown NYC production tics - a sort of genius missing link between Astrid Sonne, Cibo Matto and Luscious Jackson.
-
-Catharina Stoltenberg and Henriette Motzfeldt's earliest gear was a torch in a dark digital corridor, a prophetic look at a hazy pop future that... more",/products/big-city-life,https://assets.boomkat.com/spree/products/989025/product/cover.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853
+Catharina Stoltenberg and Henriette Motzfeldt's earliest gear was a torch in a dark digital corridor, a prophetic look at a hazy pop future that...",,/products/big-city-life,https://assets.boomkat.com/spree/products/989025/product/cover.jpg,2853,Astrid Sonne,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2853

@@ -1,95 +1,27 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,weirdoactive,1,Flabbergast,Weirdo Active,"Flabbergast
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16006,,1,1,Flabbergast,Weirdo Active,Flabbergast — Weirdo Active,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+14460,moon-tan-2bdf6a07-5cae-4d40-9565-ba6cd4e81ebb,2,2,RAMZI,moon tan,RAMZI — moon tan (FATi Records),FATi Records,,"RAMZi marks a decade as leading dynamo of new age dance experimentation with the lushly variegated fusion music of ‘Moon Tan’ on their FATi label, cross-splicing 4th world ambient, broken beat, early ‘90s downbeat electronica and dub into the fruitiest fancies
 
-            —
-            Weirdo Active",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-1,moon-tan-2bdf6a07-5cae-4d40-9565-ba6cd4e81ebb,2,RAMZI,moon tan,"RAMZI
-
-              —
-              moon tan
-            
-              (FATi Records)",FATi Records,"RAMZi marks a decade as leading dynamo of new age dance experimentation with the lushly variegated fusion music of ‘Moon Tan’ on their FATi label, cross-splicing 4th world ambient, broken beat, early ‘90s downbeat electronica and dub into the fruitiest fancies
-
-Across a catalogue of playful gems for 12th Isle, Total Stasis, Music From Memory and more often her own label, FATi, Phoebe Guillemot’s RAMZi has become a pied piper for dancers and DJs seeking more playful, offbeat grooves... more",/products/moon-tan-2bdf6a07-5cae-4d40-9565-ba6cd4e81ebb,https://assets.boomkat.com/spree/products/966731/product/0840200589116.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-2,kompakt-total-25,3,Various Artists,Kompakt: Total 25,"Various Artists
-
-              —
-              Kompakt: Total 25
-            
-              (Kompakt)",Kompakt,"For the 25th time, the Kompakt family gathers for its annual rendezvous.
+Across a catalogue of playful gems for 12th Isle, Total Stasis, Music From Memory and more often her own label, FATi, Phoebe Guillemot’s RAMZi has become a pied piper for dancers and DJs seeking more playful, offbeat grooves...",,/products/moon-tan-2bdf6a07-5cae-4d40-9565-ba6cd4e81ebb,https://assets.boomkat.com/spree/products/966731/product/0840200589116.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16007,kompakt-total-25,3,3,Various Artists,Kompakt: Total 25,Various Artists — Kompakt: Total 25 (Kompakt),Kompakt,,"For the 25th time, the Kompakt family gathers for its annual rendezvous.
 
 ""The latest boy band in town, POP VAMPIRES COLOGNE, opens the party with the enigmatic ‘Karianne’. SUPERPITCHER knows how to make a grand appearance, accompanied by high-calibre guests. His electro-pop treat ‘Pandora’s Box’ features Hot Chip’s ALEXIS TAYLOR​ on vocals.​ JÜRGEN PAAPE isn’t coming alone either, but with newcomer HELLA in tow.
 
-‘Grace (A Tale)‘ once again shows our resident hit maker... more",/products/kompakt-total-25,https://assets.boomkat.com/spree/products/1014943/product/4250101490569.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-3,convergence-a219dfba-4235-4eb5-81d2-c7ecdcef825e,4,Random Factor,Convergence,"Random Factor
+‘Grace (A Tale)‘ once again shows our resident hit maker...",,/products/kompakt-total-25,https://assets.boomkat.com/spree/products/1014943/product/4250101490569.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16008,convergence-a219dfba-4235-4eb5-81d2-c7ecdcef825e,4,4,Random Factor,Convergence,Random Factor — Convergence (2020Vision),2020Vision,,,,/products/convergence-a219dfba-4235-4eb5-81d2-c7ecdcef825e,https://assets.boomkat.com/spree/products/171275/product/original.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16009,bass-philosophy,5,5,D. Tiffany,Bass Philosophy,D. Tiffany — Bass Philosophy (Delicate Records),Delicate Records,,,,/products/bass-philosophy,https://assets.boomkat.com/spree/products/946424/product/DRD003.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16010,,6,6,Gas,Königforst,Gas — Königforst,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16011,,7,7,Mia Koden,Hot Take / I Did,Mia Koden — Hot Take / I Did,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16012,,8,8,Dean Blunt,Rinsed (feat. TYSON),Dean Blunt — Rinsed (feat. TYSON),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16013,,9,9,Gentle $oul,OC Steppers,Gentle $oul — OC Steppers,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+15289,friend-7534a7ee-7dc6-43ec-b936-607d0ced6e23,10,10,James K,Friend,James K — Friend (AD 93),AD 93,,"Eminent electronic chameleon Jamie Krasner aka James K hits a real sweetspot of gauzy ambient-pop x trip hop on a significant debut LP co-produced with Special Guest DJ, Priori and Ex-Terrestrial for AD 93 and proving her virtues solo, where needed, over a cotton-spun suite of downbeat dream pop, proper.
 
-              —
-              Convergence
-            
-              (2020Vision)",2020Vision,,/products/convergence-a219dfba-4235-4eb5-81d2-c7ecdcef825e,https://assets.boomkat.com/spree/products/171275/product/original.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-4,bass-philosophy,5,D. Tiffany,Bass Philosophy,"D. Tiffany
+Preceded by a catalogue over a decade wide and marbled by collaborations with myriad notables (Yves Tumor, Parris, Drew McDowell, Fergus Jones, Moin +++), James K comes...",,/products/friend-7534a7ee-7dc6-43ec-b936-607d0ced6e23,https://assets.boomkat.com/spree/products/1024751/product/4062548094664_T14_Image.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16014,,11,11,Umo Vogue,Just My Love EP,Umo Vogue — Just My Love EP,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16015,,12,12,Spincycle,Geek #003 - Drug Games / Freaky Insect,Spincycle — Geek #003 - Drug Games / Freaky Insect,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16016,elsewhere-further-excursions-1994-1995,13,13,Pilgrims Of The Mind,Elsewhere: Further Excursions (1994 - 1995),Pilgrims Of The Mind — Elsewhere: Further Excursions (1994 - 1995) (Echovolt),Echovolt,,"Further excursions of one of the most dedicated producers of Vancouver in the early 90s: Pilgrims Of The Mind. 
 
-              —
-              Bass Philosophy
-            
-              (Delicate Records)",Delicate Records,,/products/bass-philosophy,https://assets.boomkat.com/spree/products/946424/product/DRD003.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-5,knigforst,6,Gas,Königforst,"Gas
-
-            —
-            Königforst",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-6,hottakeidid,7,Mia Koden,Hot Take / I Did,"Mia Koden
-
-            —
-            Hot Take / I Did",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-7,rinsedfeattyson,8,Dean Blunt,Rinsed (feat. TYSON),"Dean Blunt
-
-            —
-            Rinsed (feat. TYSON)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-8,ocsteppers,9,Gentle $oul,OC Steppers,"Gentle $oul
-
-            —
-            OC Steppers",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-9,friend-7534a7ee-7dc6-43ec-b936-607d0ced6e23,10,James K,Friend,"James K
-
-              —
-              Friend
-            
-              (AD 93)",AD 93,"Eminent electronic chameleon Jamie Krasner aka James K hits a real sweetspot of gauzy ambient-pop x trip hop on a significant debut LP co-produced with Special Guest DJ, Priori and Ex-Terrestrial for AD 93 and proving her virtues solo, where needed, over a cotton-spun suite of downbeat dream pop, proper.
-
-Preceded by a catalogue over a decade wide and marbled by collaborations with myriad notables (Yves Tumor, Parris, Drew McDowell, Fergus Jones, Moin +++), James K comes... more",/products/friend-7534a7ee-7dc6-43ec-b936-607d0ced6e23,https://assets.boomkat.com/spree/products/1024751/product/4062548094664_T14_Image.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-10,justmyloveep,11,Umo Vogue,Just My Love EP,"Umo Vogue
-
-            —
-            Just My Love EP",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-11,geek003druggamesfreakyinsect,12,Spincycle,Geek #003 - Drug Games / Freaky Insect,"Spincycle
-
-            —
-            Geek #003 - Drug Games / Freaky Insect",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-12,elsewhere-further-excursions-1994-1995,13,Pilgrims Of The Mind,"Elsewhere: Further Excursions 
-            
-              (Echovolt)","Pilgrims Of The Mind
-
-              —
-              Elsewhere: Further Excursions (1994 - 1995)
-            
-              (Echovolt)",1994 - 1995,"Further excursions of one of the most dedicated producers of Vancouver in the early 90s: Pilgrims Of The Mind. 
-
-""Three tracks coming out of the sweet sonic brew that was cooking on the West Coast at the time: elements of techno, ethno, downtempo and general smoked-out trippyness abound.""
-
-            more",/products/elsewhere-further-excursions-1994-1995,https://assets.boomkat.com/spree/products/670254/product/8718723151504.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-13,rare-ssr-electronica-1994-01-crammed-archives-3,14,Various Artists,"Rare SSR Electronica 1994-01 
-            
-              (Crammed Discs)","Various Artists
-
-              —
-              Rare SSR Electronica 1994-01 (Crammed Archives 3)
-            
-              (Crammed Discs)",Crammed Archives 3,,/products/rare-ssr-electronica-1994-01-crammed-archives-3,https://assets.boomkat.com/spree/products/871683/product/5410377906235.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-14,ep,15,Akufen,EP,"Akufen
-
-            —
-            EP",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
-15,100hzwhisperfunkin,16,100Hz,100Hz - Whisper - Funkin,"100Hz
-
-            —
-            100Hz - Whisper - Funkin",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+""Three tracks coming out of the sweet sonic brew that was cooking on the West Coast at the time: elements of techno, ethno, downtempo and general smoked-out trippyness abound.""",,/products/elsewhere-further-excursions-1994-1995,https://assets.boomkat.com/spree/products/670254/product/8718723151504.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16017,rare-ssr-electronica-1994-01-crammed-archives-3,14,14,Various Artists,Rare SSR Electronica 1994-01 (Crammed Archives 3),Various Artists — Rare SSR Electronica 1994-01 (Crammed Archives 3) (Crammed Discs),Crammed Discs,,,,/products/rare-ssr-electronica-1994-01-crammed-archives-3,https://assets.boomkat.com/spree/products/871683/product/5410377906235.jpg,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16018,,15,15,Akufen,EP,Akufen — EP,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995
+16019,,16,16,100Hz,100Hz - Whisper - Funkin,100Hz — 100Hz - Whisper - Funkin,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2995,Jenny Slattery,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2995

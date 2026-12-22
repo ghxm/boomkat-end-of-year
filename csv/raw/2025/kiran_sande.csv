@@ -1,45 +1,13 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,organisedexceldjedit,1,Alexandra Python,Organised (excel dj edit),"Alexandra Python
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14892,,1,1,Alexandra Python,Organised (excel dj edit),Alexandra Python — Organised (excel dj edit),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14893,,2,2,Multer,Pax Westphalica (Auf Abwegen),Multer — Pax Westphalica (Auf Abwegen),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14894,,3,3,Nasanieru,Minutes (Nasanieru),Nasanieru — Minutes (Nasanieru),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14895,,4,4,Creature Betrayed,Live In Duesseldorf 2020 (101io),Creature Betrayed — Live In Duesseldorf 2020 (101io),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14896,,5,5,Erin Hopes,Ketnology: Be My Enemy (Lost Domain),Erin Hopes — Ketnology: Be My Enemy (Lost Domain),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14897,,6,6,Guixine,18 JUL 2022 ~ 26 MAR 2025 (Guixine),Guixine — 18 JUL 2022 ~ 26 MAR 2025 (Guixine),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14898,,7,7,M.I.T.,various productions (unreleased),M.I.T. — various productions (unreleased),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14899,good-coding,8,8,great area,Good Coding,great area — Good Coding (Relaxin Records),Relaxin Records,,"Hot on the heels of February's excellent 'light decline', the mysterious great area returns with another album of bohemian, nonchalant DIY pop for Lolina's Relaxin imprint, landing somewhere between HTRK, Saint Etienne, Astrid Sonne and Voice Actor.
 
-            —
-            Organised (excel dj edit)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-1,paxwestphalicaaufabwegen,2,Multer,Pax Westphalica (Auf Abwegen),"Multer
-
-            —
-            Pax Westphalica (Auf Abwegen)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-2,minutesnasanieru,3,Nasanieru,Minutes (Nasanieru),"Nasanieru
-
-            —
-            Minutes (Nasanieru)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-3,liveinduesseldorf2020101io,4,Creature Betrayed,Live In Duesseldorf 2020 (101io),"Creature Betrayed
-
-            —
-            Live In Duesseldorf 2020 (101io)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-4,ketnologybemyenemylostdomain,5,Erin Hopes,Ketnology: Be My Enemy (Lost Domain),"Erin Hopes
-
-            —
-            Ketnology: Be My Enemy (Lost Domain)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-5,18jul202226mar2025guixine,6,Guixine,18 JUL 2022 ~ 26 MAR 2025 (Guixine),"Guixine
-
-            —
-            18 JUL 2022 ~ 26 MAR 2025 (Guixine)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-6,variousproductionsunreleased,7,M.I.T.,various productions (unreleased),"M.I.T.
-
-            —
-            various productions (unreleased)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-7,good-coding,8,great area,Good Coding,"great area
-
-              —
-              Good Coding
-            
-              (Relaxin Records)",Relaxin Records,"Hot on the heels of February's excellent 'light decline', the mysterious great area returns with another album of bohemian, nonchalant DIY pop for Lolina's Relaxin imprint, landing somewhere between HTRK, Saint Etienne, Astrid Sonne and Voice Actor.
-
-We can't speculate on who great area might or might not be, but whoever it is has just turned in another impressive suite of scatterbrained lo-fi trip-hop, electro and lounge-y psych. Stylistically, this one slots in between Melbourne's... more",/products/good-coding,https://assets.boomkat.com/spree/products/994755/product/4062548117608_T10_Image.jpg,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-8,guidanceseln,9,Conrad Pack,Guidance (SELN),"Conrad Pack
-
-            —
-            Guidance (SELN)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
-9,untitledcutsmindseye,10,D. Towärds,Untitled Cuts (Mindseye),"D. Towärds
-
-            —
-            Untitled Cuts (Mindseye)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+We can't speculate on who great area might or might not be, but whoever it is has just turned in another impressive suite of scatterbrained lo-fi trip-hop, electro and lounge-y psych. Stylistically, this one slots in between Melbourne's...",,/products/good-coding,https://assets.boomkat.com/spree/products/994755/product/4062548117608_T10_Image.jpg,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14900,,9,9,Conrad Pack,Guidance (SELN),Conrad Pack — Guidance (SELN),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866
+14901,,10,10,D. Towärds,Untitled Cuts (Mindseye),D. Towärds — Untitled Cuts (Mindseye),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2866,Kiran Sande,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2866

@@ -1,45 +1,15 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,sirt,1,,Sirāt,Sirāt,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-1,labte,2,,La Bête,La Bête,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-2,flashingspirits,3,Cecil Taylor / Tony Oxley,Flashing Spirits,"Cecil Taylor / Tony Oxley
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14864,,1,1,Sirāt,,Sirāt,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14865,,2,2,La Bête,,La Bête,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14866,,3,3,Cecil Taylor / Tony Oxley,Flashing Spirits,Cecil Taylor / Tony Oxley — Flashing Spirits,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14867,,4,4,Octavian Nemescu,A Traves Le Temps,Octavian Nemescu — A Traves Le Temps,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14526,if-tomorrow-gets-here,5,5,KEVIN DRUMM,If Tomorrow Gets Here (10 CD Box),KEVIN DRUMM — If Tomorrow Gets Here (10 CD Box) (iDEAL Recordings),iDEAL Recordings,,"Kevin Drumm's self-released output over the last decade is finally compiled on this gargantuan 10-disc, 10+ hour anthology, spanning the range of his output with 'Imperial Distortion'-style durational drone melters, 'Sheer Hellish Miasma'-angled sheet noise experiments and patient electro-acoustic vacillations, including exclusive tracks and alternate takes, all housed in a limited edition box-set, via iDEAL, mastered by Lasse Marhaug.
 
-            —
-            Flashing Spirits",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-3,atravesletemps,4,Octavian Nemescu,A Traves Le Temps,"Octavian Nemescu
+Drumm is prolific with a capital P, so you’d be forgiven...",,/products/if-tomorrow-gets-here,https://assets.boomkat.com/spree/products/986033/product/a0190790875_10.jpg,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14868,,6,6,Giancarlo Toniutti,Barduum Gumuuse,Giancarlo Toniutti — Barduum Gumuuse,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14542,last-live-2001-in-memoriam-derek-bailey-and-tony-oxley,7,7,Joseph Holbrooke,Last Live 2001—In Memoriam Derek Bailey And Tony Oxley,Joseph Holbrooke — Last Live 2001—In Memoriam Derek Bailey And Tony Oxley (Tzadik),Tzadik,,"Dusted down from Gavin Bryars’ archive for first release, a riveting 2001 final concert snapshot of the Joseph Holbrooke Trio, aka Derek Bailey, Gavin Bryars and Tony Oxley laying down 99 minutes of elemental, quietly refusenik brilliance.
 
-            —
-            A Traves Le Temps",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-4,if-tomorrow-gets-here,5,KEVIN DRUMM,"If Tomorrow Gets Here 
-            
-              (iDEAL Recordings)","KEVIN DRUMM
-
-              —
-              If Tomorrow Gets Here (10 CD Box)
-            
-              (iDEAL Recordings)",10 CD Box,"Kevin Drumm's self-released output over the last decade is finally compiled on this gargantuan 10-disc, 10+ hour anthology, spanning the range of his output with 'Imperial Distortion'-style durational drone melters, 'Sheer Hellish Miasma'-angled sheet noise experiments and patient electro-acoustic vacillations, including exclusive tracks and alternate takes, all housed in a limited edition box-set, via iDEAL, mastered by Lasse Marhaug.
-
-Drumm is prolific with a capital P, so you’d be forgiven... more",/products/if-tomorrow-gets-here,https://assets.boomkat.com/spree/products/986033/product/a0190790875_10.jpg,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-5,barduumgumuuse,6,Giancarlo Toniutti,Barduum Gumuuse,"Giancarlo Toniutti
-
-            —
-            Barduum Gumuuse",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-6,last-live-2001-in-memoriam-derek-bailey-and-tony-oxley,7,Joseph Holbrooke,Last Live 2001,"Joseph Holbrooke
-
-              —
-              Last Live 2001—In Memoriam Derek Bailey And Tony Oxley
-            
-              (Tzadik)",,"Dusted down from Gavin Bryars’ archive for first release, a riveting 2001 final concert snapshot of the Joseph Holbrooke Trio, aka Derek Bailey, Gavin Bryars and Tony Oxley laying down 99 minutes of elemental, quietly refusenik brilliance.
-
-‘Last Live 2001—In Memoriam Derek Bailey And Tony Oxley’ spotlights three of the UK’s greatest improvisors recapitulating, some 40 years later, a trio derived from their ’63 phase of Saturday session at The Grapes, Sheffield - effectively the ground zero of... more",/products/last-live-2001-in-memoriam-derek-bailey-and-tony-oxley,https://assets.boomkat.com/spree/products/999103/product/702397405627.jpg,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-7,livingroompieces,8,Michael J Schumacher,Living Room Pieces,"Michael J Schumacher
-
-            —
-            Living Room Pieces",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-8,faces,9,Torso,Faces,"Torso
-
-            —
-            Faces",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
-9,shouldhavekilledmewhenyouhadthechance,10,Eric Lunde,Should Have Killed Me When You Had The Chance,"Eric Lunde
-
-            —
-            Should Have Killed Me When You Had The Chance",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+‘Last Live 2001—In Memoriam Derek Bailey And Tony Oxley’ spotlights three of the UK’s greatest improvisors recapitulating, some 40 years later, a trio derived from their ’63 phase of Saturday session at The Grapes, Sheffield - effectively the ground zero of...",,/products/last-live-2001-in-memoriam-derek-bailey-and-tony-oxley,https://assets.boomkat.com/spree/products/999103/product/702397405627.jpg,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14869,,8,8,Michael J Schumacher,Living Room Pieces,Michael J Schumacher — Living Room Pieces,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14870,,9,9,Torso,Faces,Torso — Faces,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863
+14871,,10,10,Eric Lunde,Should Have Killed Me When You Had The Chance,Eric Lunde — Should Have Killed Me When You Had The Chance,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2863,Jim O’Rourke,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2863

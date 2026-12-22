@@ -1,34 +1,14 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,end-beginnings,1,SANDWELL DISTRICT,End Beginnings,"SANDWELL DISTRICT
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15192,end-beginnings,1,1,SANDWELL DISTRICT,End Beginnings,SANDWELL DISTRICT — End Beginnings (Point Of Departure),Point Of Departure,,"The boys are back in town, one man down, but bolstered by new recruits - Mønic, Rivet, and Sarah Wreath - on a class follow-up to one of the c.21st’s definitive techno LPs. Trust it’s as deep, sturdy, and hypnotic as you would hope from the unit that invoked a sea change in techno and related club musicks during the 2000s and early 2010s
 
-              —
-              End Beginnings
-            
-              (Point Of Departure)",Point Of Departure,"The boys are back in town, one man down, but bolstered by new recruits - Mønic, Rivet, and Sarah Wreath - on a class follow-up to one of the c.21st’s definitive techno LPs. Trust it’s as deep, sturdy, and hypnotic as you would hope from the unit that invoked a sea change in techno and related club musicks during the 2000s and early 2010s
+In the wake of a reissued landmark debut album ‘Feed Forward’ (2011/2023) and the retrospective ‘Where Next?’ (2024), Sandwell District look ahead with...",,/products/end-beginnings,https://assets.boomkat.com/spree/products/984843/product/5400863174026.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+14622,rhythm-immortal,2,2,Carrier,Rhythm Immortal,Carrier — Rhythm Immortal (Modern Love),Modern Love,,"Carrier’s debut album features eight elegantly rude arrangements that dance in negative space between Photek’s frictional syncopations, Rhythm & Sound’s dubwise minimalism and Torsten Pröfrock’s fractured dynamics, bolstered on two tracks by contributions from Voice Actor & Memotone, summoning a noirish, jazzier frisson to his signature metrics and temporalities.
 
-In the wake of a reissued landmark debut album ‘Feed Forward’ (2011/2023) and the retrospective ‘Where Next?’ (2024), Sandwell District look ahead with... more",/products/end-beginnings,https://assets.boomkat.com/spree/products/984843/product/5400863174026.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-1,rhythm-immortal,2,Carrier,Rhythm Immortal,"Carrier
+Since hard-snagging our ears and feet in 2023 with 12”s for FELT and his own eponymous label, Guy Brewer’s Carrier has...",,/products/rhythm-immortal,https://assets.boomkat.com/spree/products/1011429/product/carrier_sticker.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+15198,clear-vortex-chamber,3,3,MICROCORPS,Clear Vortex Chamber,MICROCORPS — Clear Vortex Chamber (Downwards),Downwards,,"Downwards catch Alexander Tucker in metamorphosis from psych folk to techgnostic bard, aided by notable guests - Justin K Broadrick, Regis, Phew, Karl D’Silva, JJOWDY and Elvin Brandhi - in a quest for disordered convention and new thrills.
 
-              —
-              Rhythm Immortal
-            
-              (Modern Love)",Modern Love,"Carrier’s debut album features eight elegantly rude arrangements that dance in negative space between Photek’s frictional syncopations, Rhythm & Sound’s dubwise minimalism and Torsten Pröfrock’s fractured dynamics, bolstered on two tracks by contributions from Voice Actor & Memotone, summoning a noirish, jazzier frisson to his signature metrics and temporalities.
-
-Since hard-snagging our ears and feet in 2023 with 12”s for FELT and his own eponymous label, Guy Brewer’s Carrier has... more",/products/rhythm-immortal,https://assets.boomkat.com/spree/products/1011429/product/carrier_sticker.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-2,clear-vortex-chamber,3,MICROCORPS,Clear Vortex Chamber,"MICROCORPS
-
-              —
-              Clear Vortex Chamber
-            
-              (Downwards)",Downwards,"Downwards catch Alexander Tucker in metamorphosis from psych folk to techgnostic bard, aided by notable guests - Justin K Broadrick, Regis, Phew, Karl D’Silva, JJOWDY and Elvin Brandhi - in a quest for disordered convention and new thrills.
-
-One up to Tucker’s outings for Alter and The Tapeworm, and spiritual successor to his NONEXISTANT trio on Downwards, ‘Clear Vortex Chamber’ is an enigmatic take on the brownfield edgelands where the eldritch intersects electronic heck... more",/products/clear-vortex-chamber,https://assets.boomkat.com/spree/products/1004951/product/DNSMC01_distribution_preview.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-3,wino-e,4,WINO-E,WINO-E,"WINO-E
-
-              —
-              WINO-E
-            
-              (Wah Wah Wino)",Wah Wah Wino,"Wino, one of the best labels of our time; minimal fuss, zero promo, 100% fire.
+One up to Tucker’s outings for Alter and The Tapeworm, and spiritual successor to his NONEXISTANT trio on Downwards, ‘Clear Vortex Chamber’ is an enigmatic take on the brownfield edgelands where the eldritch intersects electronic heck...",,/products/clear-vortex-chamber,https://assets.boomkat.com/spree/products/1004951/product/DNSMC01_distribution_preview.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+14612,wino-e,4,4,WINO-E,WINO-E,WINO-E — WINO-E (Wah Wah Wino),Wah Wah Wino,,"Wino, one of the best labels of our time; minimal fuss, zero promo, 100% fire.
 
 WINO-E was a standout record in a standout year - an imperial 41 mins of asymmetric chicanery, with one track sounding like Phylyps Trak wafting over from another room at -8, another evoking imagery of Villalobos gurning in a tropical bird sanctuary.
 
@@ -36,56 +16,20 @@ as the label put it
 
 ""knucklebrain techno touched by the sidhe & fermented on a HD for 30 years.""
 
-One of the best of the year, back again in limited supply.
+One of the best of the year, back again in limited supply.",,/products/wino-e,https://assets.boomkat.com/spree/products/986996/product/WINO-E-distro-preview_3.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+16650,commandments-c4e8df75-a41e-4134-834c-62b94e54858c,5,5,Conrad Pack,Commandments,Conrad Pack — Commandments (Lost Domain),Lost Domain,,"On a mighty debut LP for Lost Domain, techno dub mutator Conrad Pack achieves an immaculate consolidation of deep techno, clandestine noise and steppers dub guided by the spirits of Jah Shaka as much as Chain Reaction, and comparable to underground streams of John T. Gast, via early AFX and Regis.
 
-            more",/products/wino-e,https://assets.boomkat.com/spree/products/986996/product/WINO-E-distro-preview_3.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-4,commandments-c4e8df75-a41e-4134-834c-62b94e54858c,5,Conrad Pack,Commandments,"Conrad Pack
+Under a title of biblical connotations, ‘Commandments’ taps hard into a vital vein that summons classic, rebel UK soundsystem pressures, from JA roots to free party offshoots...",,/products/commandments-c4e8df75-a41e-4134-834c-62b94e54858c,https://assets.boomkat.com/spree/products/980971/product/5056321644404_T10_Image.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+15372,airdrop-ii,6,6,Low End Activist,Airdrop II,Low End Activist — Airdrop II (Peak Oil),Peak Oil,,"Peak Oil host Low End Activist’s second incursion on darkside UK rave interzones, chasing a particular dragon of serotonin-depleted ambience, restless tech-step  and bombed-out subs after a first volume hailing his roots in the South West UK free party scene.
 
-              —
-              Commandments
-            
-              (Lost Domain)",Lost Domain,"On a mighty debut LP for Lost Domain, techno dub mutator Conrad Pack achieves an immaculate consolidation of deep techno, clandestine noise and steppers dub guided by the spirits of Jah Shaka as much as Chain Reaction, and comparable to underground streams of John T. Gast, via early AFX and Regis.
+The ‘Airdrop’ series opens space for Low End Activist to drill down to core inspirations. His 2nd volume shifts the timebar to ’96 and the following years of tech step D&B development, a key touchstone for some of the best contemporary...",,/products/airdrop-ii,https://assets.boomkat.com/spree/products/1034454/product/199806132753.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+16667,music-for-desert-reboot,7,7,TRii,Music For Desert Reboot,TRii — Music For Desert Reboot (World Of Echo),World Of Echo,,"World of Echo illuminate TRii’s absorbing, overlooked session of rain dance-like rhythmelodic rituals and enigmatic air, first issued in 2020 between two sides for Stroom, and advised to admirers of owt from Werkbund to Anthony Manning, Civilistjävel! or Guy Gormley.
 
-Under a title of biblical connotations, ‘Commandments’ taps hard into a vital vein that summons classic, rebel UK soundsystem pressures, from JA roots to free party offshoots... more",/products/commandments-c4e8df75-a41e-4134-834c-62b94e54858c,https://assets.boomkat.com/spree/products/980971/product/5056321644404_T10_Image.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-5,airdrop-ii,6,Low End Activist,Airdrop II,"Low End Activist
+As revealed since 2019 over a string of self-releases and Stroom titles, Max Stocklosa’s Berlin collective TRjj/TRii/TRj/TRi are masters of illusion. Their discrete world of invention webs loner songcraft to outernational rhythm...",,/products/music-for-desert-reboot,https://assets.boomkat.com/spree/products/1019753/product/f622e80e-059d-9481-0d0d-02dbe5cb10e6.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+16416,shell-wave,8,8,SURGEON,Shell~Wave,SURGEON — Shell~Wave (Tresor Records),Tresor Records,,"After 30 years up to the hilt in UK techno, Surgeon goes lounge jazz - nah we jest, it’s his answer to the question - what the fuck is techno? - and a resounding battery of variants on the Brum sound; from rolling girders to pounding meat motors and one shivering ambient piece.
 
-              —
-              Airdrop II
-            
-              (Peak Oil)",Peak Oil,"Peak Oil host Low End Activist’s second incursion on darkside UK rave interzones, chasing a particular dragon of serotonin-depleted ambience, restless tech-step  and bombed-out subs after a first volume hailing his roots in the South West UK free party scene.
+Nowadays more an album artist than a singles guy, Anthony Child aka Surgeon is exemplary of an artist who has stuck to his guns and gained a cult following in the process, making him the elder statesman for Proper UK...",,/products/shell-wave,https://assets.boomkat.com/spree/products/981585/product/4251804184021_2500.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+14536,the-return-of-the-durutti-column,9,9,THE DURUTTI COLUMN,The Return of The Durutti Column (45th Anniversary Edition),THE DURUTTI COLUMN — The Return of The Durutti Column (45th Anniversary Edition) (London Records),London Records,,"45th anniversary edition of The Durutti Column's timeless and beautiful debut LP on Factory Records - re-mastered for the first time since 1980, cut at 45rpm and housed in newly restored “second edition” artwork with brand new liner notes from James Nice.
 
-The ‘Airdrop’ series opens space for Low End Activist to drill down to core inspirations. His 2nd volume shifts the timebar to ’96 and the following years of tech step D&B development, a key touchstone for some of the best contemporary... more",/products/airdrop-ii,https://assets.boomkat.com/spree/products/1034454/product/199806132753.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-6,music-for-desert-reboot,7,TRii,Music For Desert Reboot,"TRii
-
-              —
-              Music For Desert Reboot
-            
-              (World Of Echo)",World Of Echo,"World of Echo illuminate TRii’s absorbing, overlooked session of rain dance-like rhythmelodic rituals and enigmatic air, first issued in 2020 between two sides for Stroom, and advised to admirers of owt from Werkbund to Anthony Manning, Civilistjävel! or Guy Gormley.
-
-As revealed since 2019 over a string of self-releases and Stroom titles, Max Stocklosa’s Berlin collective TRjj/TRii/TRj/TRi are masters of illusion. Their discrete world of invention webs loner songcraft to outernational rhythm... more",/products/music-for-desert-reboot,https://assets.boomkat.com/spree/products/1019753/product/f622e80e-059d-9481-0d0d-02dbe5cb10e6.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-7,shell-wave,8,SURGEON,Shell~Wave,"SURGEON
-
-              —
-              Shell~Wave
-            
-              (Tresor Records)",Tresor Records,"After 30 years up to the hilt in UK techno, Surgeon goes lounge jazz - nah we jest, it’s his answer to the question - what the fuck is techno? - and a resounding battery of variants on the Brum sound; from rolling girders to pounding meat motors and one shivering ambient piece.
-
-Nowadays more an album artist than a singles guy, Anthony Child aka Surgeon is exemplary of an artist who has stuck to his guns and gained a cult following in the process, making him the elder statesman for Proper UK... more",/products/shell-wave,https://assets.boomkat.com/spree/products/981585/product/4251804184021_2500.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-8,the-return-of-the-durutti-column,9,THE DURUTTI COLUMN,"The Return of The Durutti Column 
-            
-              (London Records)","THE DURUTTI COLUMN
-
-              —
-              The Return of The Durutti Column (45th Anniversary Edition)
-            
-              (London Records)",45th Anniversary Edition,"45th anniversary edition of The Durutti Column's timeless and beautiful debut LP on Factory Records - re-mastered for the first time since 1980, cut at 45rpm and housed in newly restored “second edition” artwork with brand new liner notes from James Nice.
-
-One of the most quietly influential records in the canon, The Durutti Column's first album is a prickly conclave of unfiltered emotion and visionary production processes. With Vini Reilly on guitar and Martin Hannett harnessing his arsenal of... more",/products/the-return-of-the-durutti-column,https://assets.boomkat.com/spree/products/1021044/product/book_1-1-2.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
-9,self-titled-1992,10,Mentocome,"Self-titled 
-            
-              (Amok Age)","Mentocome
-
-              —
-              Self-titled (1992)
-            
-              (Amok Age)",1992,"Well this is a bit special; an ostensibly lost album of prescient and unfathomable productions recorded in Düsseldorf, 1992, arcing from dankest post-industrial murk into elegiac chorales, damp rag dabs of bass and mildew electronics that have been more or less lost to the mists of time ever since. It comes highly recommended for anyone snagged by the deep & mysterious time-dilations of Werkbund or Konrad Becker’s Monotonprodukt, or if you’re just obsessed with that lost pocket of time... more",/products/self-titled-1992,https://assets.boomkat.com/spree/products/995672/product/cover.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+One of the most quietly influential records in the canon, The Durutti Column's first album is a prickly conclave of unfiltered emotion and visionary production processes. With Vini Reilly on guitar and Martin Hannett harnessing his arsenal of...",,/products/the-return-of-the-durutti-column,https://assets.boomkat.com/spree/products/1021044/product/book_1-1-2.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076
+14519,self-titled-1992,10,10,Mentocome,Self-titled (1992),Mentocome — Self-titled (1992) (Amok Age),Amok Age,,"Well this is a bit special; an ostensibly lost album of prescient and unfathomable productions recorded in Düsseldorf, 1992, arcing from dankest post-industrial murk into elegiac chorales, damp rag dabs of bass and mildew electronics that have been more or less lost to the mists of time ever since. It comes highly recommended for anyone snagged by the deep & mysterious time-dilations of Werkbund or Konrad Becker’s Monotonprodukt, or if you’re just obsessed with that lost pocket of time...",,/products/self-titled-1992,https://assets.boomkat.com/spree/products/995672/product/cover.jpg,3076,Owen Kiernan,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3076

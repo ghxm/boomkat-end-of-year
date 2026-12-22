@@ -1,63 +1,17 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,l-tryptophan,1,Delta-Sleep-Inducing Peptide,L-Tryptophan,"Delta-Sleep-Inducing Peptide
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16365,l-tryptophan,1,1,Delta-Sleep-Inducing Peptide,L-Tryptophan,Delta-Sleep-Inducing Peptide — L-Tryptophan (Holuzam),Holuzam,,,,/products/l-tryptophan,https://assets.boomkat.com/spree/products/1035054/product/880918278858.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16366,somnosections,2,2,Delta-Sleep-Inducing Peptide,Somnosections,Delta-Sleep-Inducing Peptide — Somnosections (Holuzam),Holuzam,,,,/products/somnosections,https://assets.boomkat.com/spree/products/1035053/product/880918278865.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16367,pre-natal,3,3,Delta-Sleep-Inducing Peptide,Pre-Natal,Delta-Sleep-Inducing Peptide — Pre-Natal (Holuzam),Holuzam,,,,/products/pre-natal,https://assets.boomkat.com/spree/products/1035057/product/880918278872.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16043,musica-de-baixa-fidelidade,4,4,Tózé Ferreira,Música De Baixa Fidelidade,Tózé Ferreira — Música De Baixa Fidelidade (Holuzam),Holuzam,,"Holuzam re-masters and re-issues Tózé Ferreira's watershed sound art LP from late 80s Portugal.
 
-              —
-              L-Tryptophan
-            
-              (Holuzam)",Holuzam,,/products/l-tryptophan,https://assets.boomkat.com/spree/products/1035054/product/880918278858.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-1,somnosections,2,Delta-Sleep-Inducing Peptide,Somnosections,"Delta-Sleep-Inducing Peptide
+""Two records came out in 1988 that forever changed the perception of ""experimental"" or ""serious"" music produced in Portugal. These were ""Plux Quba"" by Nuno Canavarro and ""Música de Baixa Fidelidade"" by Tózé (António ) Ferreira. Both were released by the same label - Ama Romanta -, an influential independent imprint closely linked to avantgarde pop band Pop Dell'Arte. Because those records...",,/products/musica-de-baixa-fidelidade,https://assets.boomkat.com/spree/products/974255/product/880918271217.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16368,,5,5,Instant House / Joe Claussell,"Hat Hat - 7"" (reissued by Jungle Sounds, 2025)","Instant House / Joe Claussell — Hat Hat - 7"" (reissued by Jungle Sounds, 2025)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16369,,6,6,Elodie Lauten,"No Man's Land / Sunrise - 7"" (Cat Records, 1980)","Elodie Lauten — No Man's Land / Sunrise - 7"" (Cat Records, 1980)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16370,,7,7,Jah Wobble,"Dan MacArthur - 7"" (Virgin, 1979)","Jah Wobble — Dan MacArthur - 7"" (Virgin, 1979)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16371,,8,8,V/A,"Palace of Lights - 7"" (Palace of Lights, 1981)","V/A — Palace of Lights - 7"" (Palace of Lights, 1981)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16372,,9,9,Max Watts,"Black Elements EP - 12"" (Limited Networking, 2025)","Max Watts — Black Elements EP - 12"" (Limited Networking, 2025)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16373,,10,10,SnP 500,"Unrolled - 12"" (Doo, 2025)","SnP 500 — Unrolled - 12"" (Doo, 2025)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16374,,11,11,Continuous Mode,"Direct Out / Direct Drive - 12"" (Chain Reaction, 1997)","Continuous Mode — Direct Out / Direct Drive - 12"" (Chain Reaction, 1997)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+16375,psychic-resynthesis,12,12,MARK FELL,Psychic Resynthesis,MARK FELL — Psychic Resynthesis (FROZEN REEDS),FROZEN REEDS,,"Performed by acclaimed London-based new music group Explore Ensemble, last seen in collab with Beatrice Dillon, Mark Fell's latest labyrinthine mind trick trades FM synthesis and knotted polyrhythms for contemplative, roughly textured minimalism over a 90 minute session of algo-acoustic expressionism, beautifully mastered by Jim O’Rourke, and tipped if yr on the line from Morton Feldman to Iannis Xenakis. 
 
-              —
-              Somnosections
-            
-              (Holuzam)",Holuzam,,/products/somnosections,https://assets.boomkat.com/spree/products/1035053/product/880918278865.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-2,pre-natal,3,Delta-Sleep-Inducing Peptide,Pre-Natal,"Delta-Sleep-Inducing Peptide
-
-              —
-              Pre-Natal
-            
-              (Holuzam)",Holuzam,,/products/pre-natal,https://assets.boomkat.com/spree/products/1035057/product/880918278872.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-3,musica-de-baixa-fidelidade,4,Tózé Ferreira,Música De Baixa Fidelidade,"Tózé Ferreira
-
-              —
-              Música De Baixa Fidelidade
-            
-              (Holuzam)",Holuzam,"Holuzam re-masters and re-issues Tózé Ferreira's watershed sound art LP from late 80s Portugal.
-
-""Two records came out in 1988 that forever changed the perception of ""experimental"" or ""serious"" music produced in Portugal. These were ""Plux Quba"" by Nuno Canavarro and ""Música de Baixa Fidelidade"" by Tózé (António ) Ferreira. Both were released by the same label - Ama Romanta -, an influential independent imprint closely linked to avantgarde pop band Pop Dell'Arte. Because those records... more",/products/musica-de-baixa-fidelidade,https://assets.boomkat.com/spree/products/974255/product/880918271217.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-4,hathat7reissuedbyjunglesounds2025,5,Instant House / Joe Claussell,"Hat Hat - 7"" (reissued by Jungle Sounds, 2025)","Instant House / Joe Claussell
-
-            —
-            Hat Hat - 7"" (reissued by Jungle Sounds, 2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-5,nomanslandsunrise7catrecords1980,6,Elodie Lauten,"No Man's Land / Sunrise - 7"" (Cat Records, 1980)","Elodie Lauten
-
-            —
-            No Man's Land / Sunrise - 7"" (Cat Records, 1980)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-6,danmacarthur7virgin1979,7,Jah Wobble,"Dan MacArthur - 7"" (Virgin, 1979)","Jah Wobble
-
-            —
-            Dan MacArthur - 7"" (Virgin, 1979)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-7,palaceoflights7palaceoflights1981,8,V/A,"Palace of Lights - 7"" (Palace of Lights, 1981)","V/A
-
-            —
-            Palace of Lights - 7"" (Palace of Lights, 1981)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-8,blackelementsep12limitednetworking2025,9,Max Watts,"Black Elements EP - 12"" (Limited Networking, 2025)","Max Watts
-
-            —
-            Black Elements EP - 12"" (Limited Networking, 2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-9,unrolled12doo2025,10,SnP 500,"Unrolled - 12"" (Doo, 2025)","SnP 500
-
-            —
-            Unrolled - 12"" (Doo, 2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-10,directoutdirectdrive12chainreaction1997,11,Continuous Mode,"Direct Out / Direct Drive - 12"" (Chain Reaction, 1997)","Continuous Mode
-
-            —
-            Direct Out / Direct Drive - 12"" (Chain Reaction, 1997)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
-11,psychic-resynthesis,12,MARK FELL,Psychic Resynthesis,"MARK FELL
-
-              —
-              Psychic Resynthesis
-            
-              (FROZEN REEDS)",FROZEN REEDS,"Performed by acclaimed London-based new music group Explore Ensemble, last seen in collab with Beatrice Dillon, Mark Fell's latest labyrinthine mind trick trades FM synthesis and knotted polyrhythms for contemplative, roughly textured minimalism over a 90 minute session of algo-acoustic expressionism, beautifully mastered by Jim O’Rourke, and tipped if yr on the line from Morton Feldman to Iannis Xenakis. 
-
-With only eight releases (including this one) in 13 years, frozen reeds demonstrate... more",/products/psychic-resynthesis,https://assets.boomkat.com/spree/products/1007646/product/FR40V_Cover.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038
+With only eight releases (including this one) in 13 years, frozen reeds demonstrate...",,/products/psychic-resynthesis,https://assets.boomkat.com/spree/products/1007646/product/FR40V_Cover.jpg,3038,José Moura,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3038

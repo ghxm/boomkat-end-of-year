@@ -1,55 +1,18 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,sama-a-audition,1,[Ahmed],"Sama'a 
-            
-              (OTOROKU)","[Ahmed]
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14680,sama-a-audition,1,1,[Ahmed],Sama'a (Audition),[Ahmed] — Sama'a (Audition) (OTOROKU),OTOROKU,,"Following their jaw-dropping run of live documents, innovative modern jazz quartet [Ahmed] head into the studio for the first time, imagining Ahmed Abdul-Malik's under-sung North African folk fusion milestone 'Jazz Sahara' as a set of euphoric and meticulous grooves that fluctuate between hard bop, spiritual weightlessness and free jazz.
 
-              —
-              Sama'a (Audition)
-            
-              (OTOROKU)",Audition,"Following their jaw-dropping run of live documents, innovative modern jazz quartet [Ahmed] head into the studio for the first time, imagining Ahmed Abdul-Malik's under-sung North African folk fusion milestone 'Jazz Sahara' as a set of euphoric and meticulous grooves that fluctuate between hard bop, spiritual weightlessness and free jazz.
+If you copped last year's four-hour epic 'Giant Beauty', you'll already know how well this one's gonna land. But to recap, [Ahmed] was put together over a...",,/products/sama-a-audition,https://assets.boomkat.com/spree/products/1023642/product/5056688852917_T5_Image.jpg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+16304,,2,2,Fred Moten & Brandon Lopez,Revision (Tao Forms),Fred Moten & Brandon Lopez — Revision (Tao Forms),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+16305,,3,3,Thelonious Monk,"Mysterioso (Riverside, 1958)","Thelonious Monk — Mysterioso (Riverside, 1958)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+14613,goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,4,4,feeo,Goodness,feeo — Goodness (AD 93),AD 93,,"London-based producer and songwriter feeo impresses on her poetic, impeccably shaped debut album, layering powerful Beth Gibbons-esque vocals over muggy, quietly psychedelic noise and ambience. RIYL Niecy Blues, Tirzah, rest symbol, Klein, Kate Bush, Nearly God.
 
-If you copped last year's four-hour epic 'Giant Beauty', you'll already know how well this one's gonna land. But to recap, [Ahmed] was put together over a... more",/products/sama-a-audition,https://assets.boomkat.com/spree/products/1023642/product/5056688852917_T5_Image.jpg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-1,revisiontaoforms,2,Fred Moten & Brandon Lopez,Revision (Tao Forms),"Fred Moten & Brandon Lopez
+Operating just beneath the surface of London's underground, feeo, aka Theodora Laird has for some time now exhibited a level of chameleon-like individuality that we get to witness in all its glory on 'Goodness', her first...",,/products/goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,https://assets.boomkat.com/spree/products/1004506/product/feeo_sticker.jpg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+16138,moodboard,5,5,@xcrswx,MOODBOARD,@xcrswx — MOODBOARD (Feedback Moves),Feedback Moves,,"Percussionist Crystabel Efemena Riley and saxophonist Seymour Wright's first @xcrswx full-length is a radical fusion of analog and digital technologies that imagines the duo's passionate improvisations as the fuel for a sequence of glitchy, overdriven studio experiments. 
 
-            —
-            Revision (Tao Forms)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-2,mysteriosoriverside1958,3,Thelonious Monk,"Mysterioso (Riverside, 1958)","Thelonious Monk
+It was only a couple of months back when we copped Riley's 'Live at Ormside' session, a mindboggling examination of skin patterns and skins/patterns that had us reeling. And 'MOODBOARD' is even more anarchic and inspired...",,/products/moodboard,https://assets.boomkat.com/spree/products/1032648/product/xcrswxMOODBOARD.jpg_JPG.jpeg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+15875,traces-e757890b-ea1c-4101-8648-42cba317ceab,6,6,Cosmic Ear,TRACES,Cosmic Ear — TRACES (We Jazz),We Jazz,,"LP from the new Jazz five-piece Cosmic Ear, ""tracking down the ""traces"" of the legendary Don Cherry's legacy"" for We Jazz.
 
-            —
-            Mysterioso (Riverside, 1958)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-3,goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,4,feeo,Goodness,"feeo
-
-              —
-              Goodness
-            
-              (AD 93)",AD 93,"London-based producer and songwriter feeo impresses on her poetic, impeccably shaped debut album, layering powerful Beth Gibbons-esque vocals over muggy, quietly psychedelic noise and ambience. RIYL Niecy Blues, Tirzah, rest symbol, Klein, Kate Bush, Nearly God.
-
-Operating just beneath the surface of London's underground, feeo, aka Theodora Laird has for some time now exhibited a level of chameleon-like individuality that we get to witness in all its glory on 'Goodness', her first... more",/products/goodness-05b81edf-afdc-40aa-8fcb-8e4e8a688bab,https://assets.boomkat.com/spree/products/1004506/product/feeo_sticker.jpg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-4,moodboard,5,@xcrswx,MOODBOARD,"@xcrswx
-
-              —
-              MOODBOARD
-            
-              (Feedback Moves)",Feedback Moves,"Percussionist Crystabel Efemena Riley and saxophonist Seymour Wright's first @xcrswx full-length is a radical fusion of analog and digital technologies that imagines the duo's passionate improvisations as the fuel for a sequence of glitchy, overdriven studio experiments. 
-
-It was only a couple of months back when we copped Riley's 'Live at Ormside' session, a mindboggling examination of skin patterns and skins/patterns that had us reeling. And 'MOODBOARD' is even more anarchic and inspired... more",/products/moodboard,https://assets.boomkat.com/spree/products/1032648/product/xcrswxMOODBOARD.jpg_JPG.jpeg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-5,traces-e757890b-ea1c-4101-8648-42cba317ceab,6,Cosmic Ear,TRACES,"Cosmic Ear
-
-              —
-              TRACES
-            
-              (We Jazz)",We Jazz,"LP from the new Jazz five-piece Cosmic Ear, ""tracking down the ""traces"" of the legendary Don Cherry's legacy"" for We Jazz.
-
-""Cosmic Ear is a new group bringing together Christer Bothén, Mats Gustafsson, Goran Kajfeš, Kansan Zetterberg and Juan Romero. Their debut album TRACES is released by We Jazz Records on 23rd of May, 2025. Including 6 deep cuts, TRACES is an album that sees Cosmic Ear tracking down the ""traces"" of the legendary Don Cherry's legacy while paving their own way in... more",/products/traces-e757890b-ea1c-4101-8648-42cba317ceab,https://assets.boomkat.com/spree/products/980962/product/4062548111910_T7_Image.jpg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-6,gombertanothertimbre2025,7,James Weeks,"Gombert (Another Timbre, 2025)","James Weeks
-
-            —
-            Gombert (Another Timbre, 2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-7,thequietsundinzuartefacts2025,8,Sarah Hennies & Tristan Kasten-Krause,"The Quiet Sun (Dinzu Artefacts, 2025)","Sarah Hennies & Tristan Kasten-Krause
-
-            —
-            The Quiet Sun (Dinzu Artefacts, 2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
-8,earlhinesplaysdukeellingtonnewworldrecords1988,9,Earl Hines,"Earl Hines plays Duke Ellington (New World Records, 1988)","Earl Hines
-
-            —
-            Earl Hines plays Duke Ellington (New World Records, 1988)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+""Cosmic Ear is a new group bringing together Christer Bothén, Mats Gustafsson, Goran Kajfeš, Kansan Zetterberg and Juan Romero. Their debut album TRACES is released by We Jazz Records on 23rd of May, 2025. Including 6 deep cuts, TRACES is an album that sees Cosmic Ear tracking down the ""traces"" of the legendary Don Cherry's legacy while paving their own way in...",,/products/traces-e757890b-ea1c-4101-8648-42cba317ceab,https://assets.boomkat.com/spree/products/980962/product/4062548111910_T7_Image.jpg,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+16306,,7,7,James Weeks,"Gombert (Another Timbre, 2025)","James Weeks — Gombert (Another Timbre, 2025)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+16307,,8,8,Sarah Hennies & Tristan Kasten-Krause,"The Quiet Sun (Dinzu Artefacts, 2025)","Sarah Hennies & Tristan Kasten-Krause — The Quiet Sun (Dinzu Artefacts, 2025)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029
+16308,,9,9,Earl Hines,"Earl Hines plays Duke Ellington (New World Records, 1988)","Earl Hines — Earl Hines plays Duke Ellington (New World Records, 1988)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3029,John Chantler,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3029

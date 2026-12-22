@@ -1,61 +1,21 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,ghost-note-ddca52fb-580f-41c5-9c65-7dae73534cc4,1,Kim Hiorthøy,Ghost Note,"Kim Hiorthøy
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14625,ghost-note-ddca52fb-580f-41c5-9c65-7dae73534cc4,1,1,Kim Hiorthøy,Ghost Note,Kim Hiorthøy — Ghost Note (blickwinkel),blickwinkel,,"Real special this one, pretty hard to categorise too, a future-primitivist fantasy from cult graphic designer, illustrator, filmmaker and sometime musician Kim Hiorthøy. It’s a brilliantly evocative sleight of hand that could have been recorded 40 years ago or just last week, sounding like the DIY private press of our dreams but also somehow reminding us of Aphex Twin in mechanical music box/Nannou mode. Yeah it’s a really gorgeous thing, tipped if yr into anything from those genius...",,/products/ghost-note-ddca52fb-580f-41c5-9c65-7dae73534cc4,https://assets.boomkat.com/spree/products/981411/product/Kim-Hiorth%C3%B8y_sticker.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14979,irish-silver-mist,2,2,Jenny Hval,Iris Silver Mist,Jenny Hval — Iris Silver Mist (4AD),4AD,,"Named after Serge Lutens' iconic fragrance 'Iris Silver Mist', composed by Maurice Roucel, Jenny Hval's second 4AD full-length brings out the aromatic base notes from its predecessor, balancing out tactile, exotica-hued art-pop with ASMR experiments and spritzed ambience.
 
-              —
-              Ghost Note
-            
-              (blickwinkel)",blickwinkel,"Real special this one, pretty hard to categorise too, a future-primitivist fantasy from cult graphic designer, illustrator, filmmaker and sometime musician Kim Hiorthøy. It’s a brilliantly evocative sleight of hand that could have been recorded 40 years ago or just last week, sounding like the DIY private press of our dreams but also somehow reminding us of Aphex Twin in mechanical music box/Nannou mode. Yeah it’s a really gorgeous thing, tipped if yr into anything from those genius... more",/products/ghost-note-ddca52fb-580f-41c5-9c65-7dae73534cc4,https://assets.boomkat.com/spree/products/981411/product/Kim-Hiorth%C3%B8y_sticker.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-1,irish-silver-mist,2,Jenny Hval,Iris Silver Mist,"Jenny Hval
+'Iris Silver Mist' is fixated on longing, but this is Hval we're talking about - any feeling is always going to be embodied somehow. 2019's 'Classic Objects' dissected the anxiety of self-awareness during lockdown, while her...",,/products/irish-silver-mist,https://assets.boomkat.com/spree/products/993312/product/191400081451_T14_Image.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14980,,3,3,Thomas Strønen & Maria Kannegaard,Time to Crystallize,Thomas Strønen & Maria Kannegaard — Time to Crystallize,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14662,changes-in-air,4,4,Kara-Lis Coverdale,Changes in Air,Kara-Lis Coverdale — Changes in Air (Smalltown Supersound),Smalltown Supersound,,"On her third (!) full-length this year, Kara-Lis Coverdale comes closest to the minimalist magic conjured on her hyper-influential 'Grafts' side, playing electronic organ, modular and piano to soundtrack her installation for a Norwegian floating sauna. Gorgeous, hypnotic material - RIYL Philip Glass, Alice Coltrane, Arvo Pärt.
 
-              —
-              Iris Silver Mist
-            
-              (4AD)",4AD,"Named after Serge Lutens' iconic fragrance 'Iris Silver Mist', composed by Maurice Roucel, Jenny Hval's second 4AD full-length brings out the aromatic base notes from its predecessor, balancing out tactile, exotica-hued art-pop with ASMR experiments and spritzed ambience.
+'Changes in Air' is adapted from a suite of compositions Coverdale wrote for an installation at Skarven in Oslo, a fjord-top sauna heated by solar radiation and a wood fire...",,/products/changes-in-air,https://assets.boomkat.com/spree/products/1015708/product/7072822453008.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14981,,5,5,"Sidsel Endresen, Jan Bang, Erik Honoré",PUNKT Live Remixes vol. 2,"Sidsel Endresen, Jan Bang, Erik Honoré — PUNKT Live Remixes vol. 2",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14982,,6,6,Mikoo,It Floats,Mikoo — It Floats,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+12753,black-blues,7,7,KEIJI HAINO,Black Blues,KEIJI HAINO — Black Blues (Room 40),Room 40,,"One of Keiji Haino's most radical projects, 'Black Blues' features the same set of songs recorded twice using just voice and guitar; the 'soft' version catches him at his most soothing, wailing and whispering ghosted, brokenhearted lullabies over almost inaudible reverberating strums., while the ‘violent’ version finds Haino at his fanged best, growling, gurgling and stabbing at his guitar to render fierce, energetic interpretations of The Blues. 
 
-'Iris Silver Mist' is fixated on longing, but this is Hval we're talking about - any feeling is always going to be embodied somehow. 2019's 'Classic Objects' dissected the anxiety of self-awareness during lockdown, while her... more",/products/irish-silver-mist,https://assets.boomkat.com/spree/products/993312/product/191400081451_T14_Image.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-2,timetocrystallize,3,Thomas Strønen & Maria Kannegaard,Time to Crystallize,"Thomas Strønen & Maria Kannegaard
-
-            —
-            Time to Crystallize",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-3,changes-in-air,4,Kara-Lis Coverdale,Changes in Air,"Kara-Lis Coverdale
-
-              —
-              Changes in Air
-            
-              (Smalltown Supersound)",Smalltown Supersound,"On her third (!) full-length this year, Kara-Lis Coverdale comes closest to the minimalist magic conjured on her hyper-influential 'Grafts' side, playing electronic organ, modular and piano to soundtrack her installation for a Norwegian floating sauna. Gorgeous, hypnotic material - RIYL Philip Glass, Alice Coltrane, Arvo Pärt.
-
-'Changes in Air' is adapted from a suite of compositions Coverdale wrote for an installation at Skarven in Oslo, a fjord-top sauna heated by solar radiation and a wood fire... more",/products/changes-in-air,https://assets.boomkat.com/spree/products/1015708/product/7072822453008.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-4,punktliveremixesvol2,5,"Sidsel Endresen, Jan Bang, Erik Honoré",PUNKT Live Remixes vol. 2,"Sidsel Endresen, Jan Bang, Erik Honoré
-
-            —
-            PUNKT Live Remixes vol. 2",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-5,itfloats,6,Mikoo,It Floats,"Mikoo
-
-            —
-            It Floats",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-6,black-blues,7,KEIJI HAINO,Black Blues,"KEIJI HAINO
-
-              —
-              Black Blues
-            
-              (Room 40)",Room 40,"One of Keiji Haino's most radical projects, 'Black Blues' features the same set of songs recorded twice using just voice and guitar; the 'soft' version catches him at his most soothing, wailing and whispering ghosted, brokenhearted lullabies over almost inaudible reverberating strums., while the ‘violent’ version finds Haino at his fanged best, growling, gurgling and stabbing at his guitar to render fierce, energetic interpretations of The Blues. 
-
-'Black Blues' was originally released in 2004, and split... more",/products/black-blues,https://assets.boomkat.com/spree/products/950279/product/image_0.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-7,thepianomusicofhenrycowell,8,Henry Cowell,The Piano Music Of Henry Cowell,"Henry Cowell
-
-            —
-            The Piano Music Of Henry Cowell",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-8,polycrisisyes,9,Jessica Slighter,Polycrisis:yes!,"Jessica Slighter
-
-            —
-            Polycrisis:yes!",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
-9,soundtracks-for-the-blind-3e77c949-bccb-4054-b3d5-8a86565c17bd,10,SWANS,Soundtracks for the Blind,"SWANS
-
-              —
-              Soundtracks for the Blind
-            
-              (Mute / Young God)",Mute / Young God,"Soundtracks For The Blind was intended to be the final studio album by Swans, released as a double disc epic in 1996. 
+'Black Blues' was originally released in 2004, and split...",,/products/black-blues,https://assets.boomkat.com/spree/products/950279/product/image_0.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14983,,8,8,Henry Cowell,The Piano Music Of Henry Cowell,Henry Cowell — The Piano Music Of Henry Cowell,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14984,,9,9,Jessica Slighter,Polycrisis:yes!,Jessica Slighter — Polycrisis:yes!,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+14985,soundtracks-for-the-blind-3e77c949-bccb-4054-b3d5-8a86565c17bd,10,10,SWANS,Soundtracks for the Blind,SWANS — Soundtracks for the Blind (Mute / Young God),Mute / Young God,,"Soundtracks For The Blind was intended to be the final studio album by Swans, released as a double disc epic in 1996. 
 
 The album finds the band's sound taking various disparate forms, from the droning ambient tones of opener 'Red Velvet Corridor', to the odd pulsing techno of 'Volcano' via more conventional (if that's even a word that can be associated with Swans) song-based recordings.
 
-This is an album that's all over the place in stylistic terms, but given the volume of material, it takes on... more",/products/soundtracks-for-the-blind-3e77c949-bccb-4054-b3d5-8a86565c17bd,https://assets.boomkat.com/spree/products/21235/product/original.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876
+This is an album that's all over the place in stylistic terms, but given the volume of material, it takes on...",,/products/soundtracks-for-the-blind-3e77c949-bccb-4054-b3d5-8a86565c17bd,https://assets.boomkat.com/spree/products/21235/product/original.jpg,2876,Deathprod,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2876

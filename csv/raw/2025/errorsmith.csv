@@ -1,97 +1,26 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,ikation,1,Kraff Gad,IKATION,"Kraff Gad
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14845,,1,1,Kraff Gad,IKATION,Kraff Gad — IKATION,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14846,,2,2,"Ayetian, Shenseea, Nvtzz, DJ MAC",Tip (Remix),"Ayetian, Shenseea, Nvtzz, DJ MAC — Tip (Remix)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14847,,3,3,Omo Ebira Beatz,Lambo Lamba,Omo Ebira Beatz — Lambo Lamba,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14848,,4,4,Omo Ebira Beatz,Truth or Dare,Omo Ebira Beatz — Truth or Dare,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14849,,5,5,De Schuurman,Original Badman,De Schuurman — Original Badman,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14317,bikini-9cca4a66-9b2b-4d89-8815-01fa8f3897fc,6,6,Nick León & Erika de Casier,Bikini,Nick León & Erika de Casier — Bikini (TraTraTrax),TraTraTrax,,"Nick León scratches his pop itch on this hybrid funk-trance anthem featuring Erika De Casier. 
 
-            —
-            IKATION",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-1,tipremix,2,"Ayetian, Shenseea, Nvtzz, DJ MAC",Tip (Remix),"Ayetian, Shenseea, Nvtzz, DJ MAC
+León's been notching up the production credits recently, and De Casier returns the favor after he contributed to her recent 'Still', whispering over his pacy dancefloor shuffle. He's on top form, and manages to harness the playfulness of early PC Music (that plasticky neo-trance arpeggio), the kinetic bounce of Brazilian funk and the propulsive oomph of raptor house simultaneously. If that sounds like...",,/products/bikini-9cca4a66-9b2b-4d89-8815-01fa8f3897fc,https://assets.boomkat.com/spree/products/1012703/product/4062548094510_T2_Image.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14850,,7,7,Amaarae,S.M.O.,Amaarae — S.M.O.,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14851,mam-pe-ela-su-ure,8,8,Florence Adooni,Mam Pe'ela Su'ure,Florence Adooni — Mam Pe'ela Su'ure (Philophon),Philophon,,,,/products/mam-pe-ela-su-ure,https://assets.boomkat.com/spree/products/964515/product/5050580753419.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14695,10-x-10-great-hits,9,9,Various Artists,10 x 10 = Great Hits,Various Artists — 10 x 10 = Great Hits (Electronic Music Club),Electronic Music Club,,"Yeah this is the kinda madness we live for; Rian Treanor and Mark Fell’s Electronic Music Club follow that incredible ‘Action Potential’ album of Autechre-ish shenanigans made by a trio of visually impaired pensioners with this collection of weird/sad/happy/mad bangers made by a group of kids attending Rian’s after-school music club where they got an intro to noise making and DJ’ing by  - wait for it - RP Boo, DJ Sprinkles, YPY, Beatrice Dillon, Cara Tolmie, Gavsborg, Lord Spike Heart, Elvin...",,/products/10-x-10-great-hits,https://assets.boomkat.com/spree/products/1015647/product/cover.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14852,,10,10,Prettybwoy,Puff,Prettybwoy — Puff,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14853,,11,11,"Meta, Henry Greenleaf",Fault Line VIP,"Meta, Henry Greenleaf — Fault Line VIP",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14854,,12,12,Sharks,Heart Stab,Sharks — Heart Stab,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14855,,13,13,"Moore Kismet, Lunnari, kyva",BLUE2TH,"Moore Kismet, Lunnari, kyva — BLUE2TH",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14856,,14,14,Moore Kismet,hollowmind,Moore Kismet — hollowmind,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14857,,15,15,"Moore Kismet, Locksi",kk.,"Moore Kismet, Locksi — kk.",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14858,,16,16,"EsDeeKid, fakemink, Rico Ace",LV Sandals,"EsDeeKid, fakemink, Rico Ace — LV Sandals",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14859,,17,17,Mel V,I get sad too,Mel V — I get sad too,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14860,,18,18,"MC Caja, MC BN, MC BF, DJ YUZAK",Montagem Totally Strange,"MC Caja, MC BN, MC BF, DJ YUZAK — Montagem Totally Strange",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14861,,19,19,"ShadowZN, Mc Vick, DJ MENOR C15",Slide Transferência Anomalia,"ShadowZN, Mc Vick, DJ MENOR C15 — Slide Transferência Anomalia",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14862,lagos-city-unloaded,20,20,DJ Tobzy Imole Giwa,Lagos City Unloaded,DJ Tobzy Imole Giwa — Lagos City Unloaded (Nyege Nyege Tapes),Nyege Nyege Tapes,,"The unstoppable DJ Tobzy returns to Nyege Nyege Tapes with a hi-octane fusion of acid synths, manic chat and syncopated hand drums, often sat over brilliantly incongruous ambient harmonies and swelling chorales, opening a wormhole from TikTok straight to Lagos. Sick, sick gear.
 
-            —
-            Tip (Remix)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-2,lambolamba,3,Omo Ebira Beatz,Lambo Lamba,"Omo Ebira Beatz
-
-            —
-            Lambo Lamba",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-3,truthordare,4,Omo Ebira Beatz,Truth or Dare,"Omo Ebira Beatz
-
-            —
-            Truth or Dare",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-4,originalbadman,5,De Schuurman,Original Badman,"De Schuurman
-
-            —
-            Original Badman",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-5,bikini-9cca4a66-9b2b-4d89-8815-01fa8f3897fc,6,Nick León & Erika de Casier,Bikini,"Nick León & Erika de Casier
-
-              —
-              Bikini
-            
-              (TraTraTrax)",TraTraTrax,"Nick León scratches his pop itch on this hybrid funk-trance anthem featuring Erika De Casier. 
-
-León's been notching up the production credits recently, and De Casier returns the favor after he contributed to her recent 'Still', whispering over his pacy dancefloor shuffle. He's on top form, and manages to harness the playfulness of early PC Music (that plasticky neo-trance arpeggio), the kinetic bounce of Brazilian funk and the propulsive oomph of raptor house simultaneously. If that sounds like... more",/products/bikini-9cca4a66-9b2b-4d89-8815-01fa8f3897fc,https://assets.boomkat.com/spree/products/1012703/product/4062548094510_T2_Image.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-6,smo,7,Amaarae,S.M.O.,"Amaarae
-
-            —
-            S.M.O.",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-7,mam-pe-ela-su-ure,8,Florence Adooni,Mam Pe'ela Su'ure,"Florence Adooni
-
-              —
-              Mam Pe'ela Su'ure
-            
-              (Philophon)",Philophon,,/products/mam-pe-ela-su-ure,https://assets.boomkat.com/spree/products/964515/product/5050580753419.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-8,10-x-10-great-hits,9,Various Artists,10 x 10 = Great Hits,"Various Artists
-
-              —
-              10 x 10 = Great Hits
-            
-              (Electronic Music Club)",Electronic Music Club,"Yeah this is the kinda madness we live for; Rian Treanor and Mark Fell’s Electronic Music Club follow that incredible ‘Action Potential’ album of Autechre-ish shenanigans made by a trio of visually impaired pensioners with this collection of weird/sad/happy/mad bangers made by a group of kids attending Rian’s after-school music club where they got an intro to noise making and DJ’ing by  - wait for it - RP Boo, DJ Sprinkles, YPY, Beatrice Dillon, Cara Tolmie, Gavsborg, Lord Spike Heart, Elvin... more",/products/10-x-10-great-hits,https://assets.boomkat.com/spree/products/1015647/product/cover.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-9,puff,10,Prettybwoy,Puff,"Prettybwoy
-
-            —
-            Puff",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-10,faultlinevip,11,"Meta, Henry Greenleaf",Fault Line VIP,"Meta, Henry Greenleaf
-
-            —
-            Fault Line VIP",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-11,heartstab,12,Sharks,Heart Stab,"Sharks
-
-            —
-            Heart Stab",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-12,blue2th,13,"Moore Kismet, Lunnari, kyva",BLUE2TH,"Moore Kismet, Lunnari, kyva
-
-            —
-            BLUE2TH",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-13,hollowmind,14,Moore Kismet,hollowmind,"Moore Kismet
-
-            —
-            hollowmind",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-14,kk,15,"Moore Kismet, Locksi",kk.,"Moore Kismet, Locksi
-
-            —
-            kk.",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-15,lvsandals,16,"EsDeeKid, fakemink, Rico Ace",LV Sandals,"EsDeeKid, fakemink, Rico Ace
-
-            —
-            LV Sandals",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-16,igetsadtoo,17,Mel V,I get sad too,"Mel V
-
-            —
-            I get sad too",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-17,montagemtotallystrange,18,"MC Caja, MC BN, MC BF, DJ YUZAK",Montagem Totally Strange,"MC Caja, MC BN, MC BF, DJ YUZAK
-
-            —
-            Montagem Totally Strange",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-18,slidetransfernciaanomalia,19,"ShadowZN, Mc Vick, DJ MENOR C15",Slide Transferência Anomalia,"ShadowZN, Mc Vick, DJ MENOR C15
-
-            —
-            Slide Transferência Anomalia",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-19,lagos-city-unloaded,20,DJ Tobzy Imole Giwa,Lagos City Unloaded,"DJ Tobzy Imole Giwa
-
-              —
-              Lagos City Unloaded
-            
-              (Nyege Nyege Tapes)",Nyege Nyege Tapes,"The unstoppable DJ Tobzy returns to Nyege Nyege Tapes with a hi-octane fusion of acid synths, manic chat and syncopated hand drums, often sat over brilliantly incongruous ambient harmonies and swelling chorales, opening a wormhole from TikTok straight to Lagos. Sick, sick gear.
-
-If you thought his batshit 'Cruise Beat Album' was intense, young Nigerian ""freebeat"" architect DJ Tobzy ups the ante on 'Lagos City Unloaded', jacking the tempo on two hyperactive side-long mixes that... more",/products/lagos-city-unloaded,https://assets.boomkat.com/spree/products/973024/product/NNT069_Cover.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
-20,topologiesvol1mix,21,Swarm Of Bees (I-Sound),Topologies-Vol.1 Mix,"Swarm Of Bees (I-Sound)
-
-            —
-            Topologies-Vol.1 Mix",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+If you thought his batshit 'Cruise Beat Album' was intense, young Nigerian ""freebeat"" architect DJ Tobzy ups the ante on 'Lagos City Unloaded', jacking the tempo on two hyperactive side-long mixes that...",,/products/lagos-city-unloaded,https://assets.boomkat.com/spree/products/973024/product/NNT069_Cover.jpg,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862
+14863,,21,21,Swarm Of Bees (I-Sound),Topologies-Vol.1 Mix,Swarm Of Bees (I-Sound) — Topologies-Vol.1 Mix,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2862,Errorsmith,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2862

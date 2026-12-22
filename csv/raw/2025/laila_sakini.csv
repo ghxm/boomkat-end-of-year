@@ -1,49 +1,15 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,bellsringacousticversion,1,Mazzy Star,Bells Ring (Acoustic Version),"Mazzy Star
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+13103,,1,1,Mazzy Star,Bells Ring (Acoustic Version),Mazzy Star — Bells Ring (Acoustic Version),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15763,,2,2,Clara Rock,Music and Memories,Clara Rock — Music and Memories,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15764,,3,3,Javier Segura,Malagueñas 2,Javier Segura — Malagueñas 2,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15765,,4,4,Gonçalo Neto,Portal,Gonçalo Neto — Portal,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15766,doomed-3,5,5,Doomed,DOOMED 3,Doomed — DOOMED 3 (Lost Domain),Lost Domain,,"Kiran Sande’s Lost Domain - successor of sorts to BEB/Low Company - unveil a 3rd suite of brittle, minimalist warehouse techno trotters in the ‘Doomed’ series, all edited by Guy Gormley (Enchante) in Leeway mode.
 
-            —
-            Bells Ring (Acoustic Version)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-1,musicandmemories,2,Clara Rock,Music and Memories,"Clara Rock
+A constant in the Lost Domain catalogue, Leeway leads on from 2023’s ‘Hypoxia’ LP and cuts on the ‘Dear Ghod’ comp - also featuring a Nebuchadnezzar ace - with edits of as-yet-unidentified artists, all defined by a tense sense of restraint and hypnotic purpose. ‘Save Your Soul’...",,/products/doomed-3,https://assets.boomkat.com/spree/products/940980/product/1-22.jpg,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15767,,6,6,Medical Music,Hospital,Medical Music — Hospital,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15768,,7,7,The Puddle Parade,High Water,The Puddle Parade — High Water,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15769,going-back-to-sleep,8,8,Various Artists,Going Back to Sleep...,Various Artists — Going Back to Sleep... (A Colourful Storm),A Colourful Storm,,"Featuring Carla dal Forno, The Reds, Pinks and Purples, Drunk Elk, The Gabys and many others, 'Going Back to Sleep' is a set of contemporary DIY indie, dream pop and gonzo folk oddities, imagining a diverse international underground on the horizon.
 
-            —
-            Music and Memories",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-2,malagueas2,3,Javier Segura,Malagueñas 2,"Javier Segura
-
-            —
-            Malagueñas 2",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-3,portal,4,Gonçalo Neto,Portal,"Gonçalo Neto
-
-            —
-            Portal",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-4,doomed-3,5,Doomed,DOOMED 3,"Doomed
-
-              —
-              DOOMED 3
-            
-              (Lost Domain)",Lost Domain,"Kiran Sande’s Lost Domain - successor of sorts to BEB/Low Company - unveil a 3rd suite of brittle, minimalist warehouse techno trotters in the ‘Doomed’ series, all edited by Guy Gormley (Enchante) in Leeway mode.
-
-A constant in the Lost Domain catalogue, Leeway leads on from 2023’s ‘Hypoxia’ LP and cuts on the ‘Dear Ghod’ comp - also featuring a Nebuchadnezzar ace - with edits of as-yet-unidentified artists, all defined by a tense sense of restraint and hypnotic purpose. ‘Save Your Soul’... more",/products/doomed-3,https://assets.boomkat.com/spree/products/940980/product/1-22.jpg,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-5,hospital,6,Medical Music,Hospital,"Medical Music
-
-            —
-            Hospital",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-6,highwater,7,The Puddle Parade,High Water,"The Puddle Parade
-
-            —
-            High Water",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-7,going-back-to-sleep,8,Various Artists,Going Back to Sleep...,"Various Artists
-
-              —
-              Going Back to Sleep...
-            
-              (A Colourful Storm)",A Colourful Storm,"Featuring Carla dal Forno, The Reds, Pinks and Purples, Drunk Elk, The Gabys and many others, 'Going Back to Sleep' is a set of contemporary DIY indie, dream pop and gonzo folk oddities, imagining a diverse international underground on the horizon.
-
-A Colourful Storm isn't an easy label to pigeonhole - it's gradually evolved into a space where dusty indie-pop reissues, psych-folk, Preisner scores and vaporous electronics from the high avant-garde can flourish side-by-side. Their latest... more",/products/going-back-to-sleep,https://assets.boomkat.com/spree/products/1014608/product/ACOLOUR053.jpg.jpeg,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-8,lailasakinifeatgrahamlambkintext,9,The Birthday Party,Laila sakini feat Graham Lambkin (text),"The Birthday Party
-
-            —
-            Laila sakini feat Graham Lambkin (text)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
-9,lailasakinifeatgrahamlambkinjacksonburtondominicgoodmanflorayinwong,10,The Birthday Party (full sound event),"Laila Sakini feat Graham Lambkin, Jackson Burton, Dominic Goodman, Flora Yin Wong","The Birthday Party (full sound event)
-
-            —
-            Laila Sakini feat Graham Lambkin, Jackson Burton, Dominic Goodman, Flora Yin Wong",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+A Colourful Storm isn't an easy label to pigeonhole - it's gradually evolved into a space where dusty indie-pop reissues, psych-folk, Preisner scores and vaporous electronics from the high avant-garde can flourish side-by-side. Their latest...",,/products/going-back-to-sleep,https://assets.boomkat.com/spree/products/1014608/product/ACOLOUR053.jpg.jpeg,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15770,,9,9,The Birthday Party,Laila sakini feat Graham Lambkin (text),The Birthday Party — Laila sakini feat Graham Lambkin (text),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962
+15771,,10,10,The Birthday Party (full sound event),"Laila Sakini feat Graham Lambkin, Jackson Burton, Dominic Goodman, Flora Yin Wong","The Birthday Party (full sound event) — Laila Sakini feat Graham Lambkin, Jackson Burton, Dominic Goodman, Flora Yin Wong",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2962,Laila Sakini,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2962

@@ -1,47 +1,13 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,siersiersier2015,1,ierść,Sierść Sierść Sierść (2015),"ierść
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15923,,1,1,ierść,Sierść Sierść Sierść (2015),ierść — Sierść Sierść Sierść (2015),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15924,,2,2,Rắn Cạp Đuôi,*1 (2023),Rắn Cạp Đuôi — *1 (2023),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15925,the-hard-quartet,3,3,The Hard Quartet,The Hard Quartet,The Hard Quartet — The Hard Quartet (Matador),Matador,,,,/products/the-hard-quartet,https://assets.boomkat.com/spree/products/959916/product/191401209359_T16_Image.jpg,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15926,,4,4,They Are Gutting a Body of Water,Lotto (2025),They Are Gutting a Body of Water — Lotto (2025),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15927,,5,5,KURUUCREW,KURUUCREW (2026),KURUUCREW — KURUUCREW (2026),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15928,,6,6,uami,Composition baby exercise book (five) (2019),uami — Composition baby exercise book (five) (2019),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15929,,7,7,Credit Electric,SALVATION (2025),Credit Electric — SALVATION (2025),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15930,,8,8,Clarence Carter,Patches (1970),Clarence Carter — Patches (1970),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15931,,9,9,Virus,Locura (1985),Virus — Locura (1985),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+15932,comin-real-wit-it-66ca99d6-d03a-4bb2-97a8-ad75304aa52f,10,10,Shawty Pimp,Comin' Real Wit It,Shawty Pimp — Comin' Real Wit It (L.A. Club Resource),L.A. Club Resource,,"Classic Memphis rap reissue on Delroy Edwards’ L.A. Club Resource, back in vinyl circulation due to popular demand from the sound’s ever increasing number of fiends
 
-            —
-            Sierść Sierść Sierść (2015)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-1,12023,2,Rắn Cạp Đuôi,*1 (2023),"Rắn Cạp Đuôi
-
-            —
-            *1 (2023)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-2,the-hard-quartet,3,The Hard Quartet,The Hard Quartet,"The Hard Quartet
-
-              —
-              The Hard Quartet
-            
-              (Matador)",Matador,,/products/the-hard-quartet,https://assets.boomkat.com/spree/products/959916/product/191401209359_T16_Image.jpg,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-3,lotto2025,4,They Are Gutting a Body of Water,Lotto (2025),"They Are Gutting a Body of Water
-
-            —
-            Lotto (2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-4,kuruucrew2026,5,KURUUCREW,KURUUCREW (2026),"KURUUCREW
-
-            —
-            KURUUCREW (2026)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-5,compositionbabyexercisebookfive2019,6,uami,Composition baby exercise book (five) (2019),"uami
-
-            —
-            Composition baby exercise book (five) (2019)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-6,salvation2025,7,Credit Electric,SALVATION (2025),"Credit Electric
-
-            —
-            SALVATION (2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-7,patches1970,8,Clarence Carter,Patches  (1970),"Clarence Carter
-
-            —
-            Patches  (1970)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-8,locura1985,9,Virus,Locura (1985),"Virus
-
-            —
-            Locura (1985)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
-9,comin-real-wit-it-66ca99d6-d03a-4bb2-97a8-ad75304aa52f,10,Shawty Pimp,Comin' Real Wit It,"Shawty Pimp
-
-              —
-              Comin' Real Wit It
-            
-              (L.A. Club Resource)",L.A. Club Resource,"Classic Memphis rap reissue on Delroy Edwards’ L.A. Club Resource, back in vinyl circulation due to popular demand from the sound’s ever increasing number of fiends
-
-Previously availably only on tape in 1995, Red Dog’s Shawty Pimp-produced ‘Comin’ Real Wit It’ became L.A. Club Resource’s first foray into reissuing gems from this influential golden era of Memphis’ slowed-down slant on ‘90s rap. With the tape practically impossible-to-find, and the 2014 vinyl repress now trading for triple... more",/products/comin-real-wit-it-66ca99d6-d03a-4bb2-97a8-ad75304aa52f,https://assets.boomkat.com/spree/products/26187/product/original.jpg,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983
+Previously availably only on tape in 1995, Red Dog’s Shawty Pimp-produced ‘Comin’ Real Wit It’ became L.A. Club Resource’s first foray into reissuing gems from this influential golden era of Memphis’ slowed-down slant on ‘90s rap. With the tape practically impossible-to-find, and the 2014 vinyl repress now trading for triple...",,/products/comin-real-wit-it-66ca99d6-d03a-4bb2-97a8-ad75304aa52f,https://assets.boomkat.com/spree/products/26187/product/original.jpg,2983,evicshen,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2983

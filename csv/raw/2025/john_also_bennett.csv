@@ -1,50 +1,17 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,surfsupsong1971,1,The Beach Boys,Surf’s Up (Song) (1971),"The Beach Boys
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15788,,1,1,The Beach Boys,Surf’s Up (Song) (1971),The Beach Boys — Surf’s Up (Song) (1971),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15789,,2,2,Christina Vantzou,"Songs of the Night Library (Cassette, 2024)","Christina Vantzou — Songs of the Night Library (Cassette, 2024)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+14795,riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,3,3,EYVIND KANG,Riparian,EYVIND KANG — Riparian (Kou Records),Kou Records,,"Composer and multi-instrumentalist Eyvind Kang's first completely solo release, 'Riparian' is a stark, intimate pair of long-form improvisations on viola d'amore that plays like a galaxy-brained meditation on folk music and classical forms from across the known world.
 
-            —
-            Surf’s Up (Song) (1971)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-1,songsofthenightlibrarycassette2024,2,Christina Vantzou,"Songs of the Night Library (Cassette, 2024)","Christina Vantzou
+It's hard to believe that it's taken Kang this long to record something so sublimely simple. He's best known for his work with other people, like his contributions to Sunn O)))'s 'Monoliths & Dimensions' or Mr. Bungle's...",,/products/riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,https://assets.boomkat.com/spree/products/1006976/product/850077743092.jpg,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15790,8-automated-works,4,4,Componium Ensemble,8 Automated Works,Componium Ensemble — 8 Automated Works (EM Records),EM Records,,"8 Automated Works is the first full release by Componium Ensemble, an indeterminate chamber music ensemble helmed by Spencer Doran of Visible Cloaks.
 
-            —
-            Songs of the Night Library (Cassette, 2024)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-2,riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,3,EYVIND KANG,Riparian,"EYVIND KANG
+""The project is inspired by the long history of automated musical instruments, beginning with the ancient Greek Archimedes and further developed by the Banū Mūsā brothers in 9th century Baghdad, who ""first perfected the concept of a programmable, automated musician: a mechanically controlled flute which used hydraulic water...",,/products/8-automated-works,https://assets.boomkat.com/spree/products/1011131/product/Componium-Ensemble-8-Automated-Works-EM-Records.jpg,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15791,,5,5,Yannis Xenakis,Polytope Mycenae-Alpha (1978 Film: https://www.youtube.com/watch?v=C2o224WhJF4),Yannis Xenakis — Polytope Mycenae-Alpha (1978 Film: https://www.youtube.com/watch?v=C2o224WhJF4),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15792,,6,6,Clara Levy,13 Visions (2022),Clara Levy — 13 Visions (2022),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15793,,7,7,Ben Bennett,Answers (2025),Ben Bennett — Answers (2025),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15794,,8,8,Spencer Clark Tape Club,,Spencer Clark Tape Club,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+15795,,9,9,Luke Calzonetti,Blue Voice (2025),Luke Calzonetti — Blue Voice (2025),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+14641,blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,10,10,Lucy Railton,Blue Veil,Lucy Railton — Blue Veil (Ideologic Organ),Ideologic Organ,,"Lucy Railton's first (!) solo cello album is a mind-rinsing study of harmonics and texture that uses bowed phrases to provoke spine-tingling sonic illusions. Meditative and shockingly intimate, it's peak deep-listening gear that'll be crucial for anyone into Morton Feldman, Maryanne Amacher or even Ideologic Organ boss Stephen O'Malley.
 
-              —
-              Riparian
-            
-              (Kou Records)",Kou Records,"Composer and multi-instrumentalist Eyvind Kang's first completely solo release, 'Riparian' is a stark, intimate pair of long-form improvisations on viola d'amore that plays like a galaxy-brained meditation on folk music and classical forms from across the known world.
-
-It's hard to believe that it's taken Kang this long to record something so sublimely simple. He's best known for his work with other people, like his contributions to Sunn O)))'s 'Monoliths & Dimensions' or Mr. Bungle's... more",/products/riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,https://assets.boomkat.com/spree/products/1006976/product/850077743092.jpg,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-3,8-automated-works,4,Componium Ensemble,8 Automated Works,"Componium Ensemble
-
-              —
-              8 Automated Works
-            
-              (EM Records)",EM Records,"8 Automated Works is the first full release by Componium Ensemble, an indeterminate chamber music ensemble helmed by Spencer Doran of Visible Cloaks.
-
-""The project is inspired by the long history of automated musical instruments, beginning with the ancient Greek Archimedes and further developed by the Banū Mūsā brothers in 9th century Baghdad, who ""first perfected the concept of a programmable, automated musician: a mechanically controlled flute which used hydraulic water... more",/products/8-automated-works,https://assets.boomkat.com/spree/products/1011131/product/Componium-Ensemble-8-Automated-Works-EM-Records.jpg,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-4,polytopemycenaealpha1978filmhttpswwwyoutubecomwatchvc2o224whjf4,5,Yannis Xenakis,Polytope Mycenae-Alpha (1978 Film: https://www.youtube.com/watch?v=C2o224WhJF4),"Yannis Xenakis
-
-            —
-            Polytope Mycenae-Alpha (1978 Film: https://www.youtube.com/watch?v=C2o224WhJF4)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-5,13visions2022,6,Clara Levy,13 Visions (2022),"Clara Levy
-
-            —
-            13 Visions (2022)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-6,answers2025,7,Ben Bennett,Answers (2025),"Ben Bennett
-
-            —
-            Answers (2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-7,spencerclarktapeclub,8,,Spencer Clark Tape Club,Spencer Clark Tape Club,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-8,bluevoice2025,9,Luke Calzonetti,Blue Voice (2025),"Luke Calzonetti
-
-            —
-            Blue Voice (2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
-9,blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,10,Lucy Railton,Blue Veil,"Lucy Railton
-
-              —
-              Blue Veil
-            
-              (Ideologic Organ)",Ideologic Organ,"Lucy Railton's first (!) solo cello album is a mind-rinsing study of harmonics and texture that uses bowed phrases to provoke spine-tingling sonic illusions. Meditative and shockingly intimate, it's peak deep-listening gear that'll be crucial for anyone into Morton Feldman, Maryanne Amacher or even Ideologic Organ boss Stephen O'Malley.
-
-Anyone who's been following Railton's movements over the years will already know that she's carved out a unique space for herself as a player, collaborator and... more",/products/blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,https://assets.boomkat.com/spree/products/973948/product/647581408278.jpg,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965
+Anyone who's been following Railton's movements over the years will already know that she's carved out a unique space for herself as a player, collaborator and...",,/products/blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,https://assets.boomkat.com/spree/products/973948/product/647581408278.jpg,2965,John Also Bennett,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2965

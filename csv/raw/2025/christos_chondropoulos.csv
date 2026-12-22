@@ -1,41 +1,11 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,blastbeatsfirmware61,1,Twisted Electrons,BlastBeats Firmware 6.1,"Twisted Electrons
-
-            —
-            BlastBeats Firmware 6.1",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-1,modelq2,2,Destiny Plus,Model-Q-2,"Destiny Plus
-
-            —
-            Model-Q-2",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-2,arcc,3,Destiny Plus,Arc*C,"Destiny Plus
-
-            —
-            Arc*C",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-3,osmose61,4,Expressive E,Osmose 61,"Expressive E
-
-            —
-            Osmose 61",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-4,phase8,5,Korg,Phase8,"Korg
-
-            —
-            Phase8",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-5,hexdrums,6,Erica Synths,HexDrums,"Erica Synths
-
-            —
-            HexDrums",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-6,pikocorexl,7,Erica Synths,Pikocore XL,"Erica Synths
-
-            —
-            Pikocore XL",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-7,teo5desktopmodule,8,Oberheim,TEO-5 desktop module,"Oberheim
-
-            —
-            TEO-5 desktop module",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-8,thebumblebee,9,Baloran,The BumBleBee,"Baloran
-
-            —
-            The BumBleBee",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
-9,tr1000,10,Roland,TR 1000,"Roland
-
-            —
-            TR 1000",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16205,,1,1,Twisted Electrons,BlastBeats Firmware 6.1,Twisted Electrons — BlastBeats Firmware 6.1,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16206,,2,2,Destiny Plus,Model-Q-2,Destiny Plus — Model-Q-2,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16207,,3,3,Destiny Plus,Arc*C,Destiny Plus — Arc*C,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16208,,4,4,Expressive E,Osmose 61,Expressive E — Osmose 61,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16209,,5,5,Korg,Phase8,Korg — Phase8,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16210,,6,6,Erica Synths,HexDrums,Erica Synths — HexDrums,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16211,,7,7,Erica Synths,Pikocore XL,Erica Synths — Pikocore XL,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16212,,8,8,Oberheim,TEO-5 desktop module,Oberheim — TEO-5 desktop module,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16213,,9,9,Baloran,The BumBleBee,Baloran — The BumBleBee,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018
+16214,,10,10,Roland,TR 1000,Roland — TR 1000,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3018,Christos Chondropoulos,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3018

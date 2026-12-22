@@ -1,57 +1,19 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,waywardjustanotherlifetoliveaudiobook,1,Vashti Bunyan,Wayward: Just Another Life to Live (audiobook),"Vashti Bunyan
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16174,,1,1,Vashti Bunyan,Wayward: Just Another Life to Live (audiobook),Vashti Bunyan — Wayward: Just Another Life to Live (audiobook),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+14638,choke-enough,2,2,Oklou,choke enough,Oklou — choke enough (Because Music),Because Music,,"Oklou's proper debut album augments the sci-fi AOR waves of 2020's 'Galore' with strangled prog-trance arpeggios, 16-bit electro-medieval fanfares and rusty industrial remnants, co-produced by A.G. Cook and Danny L Harle. Unique, surprisingly subtle modern pop - RIYL FKA twigs, Erika de Casier, Imogen Heap, Björk.
 
-            —
-            Wayward: Just Another Life to Live (audiobook)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-1,choke-enough,2,Oklou,choke enough,"Oklou
+It's tempting for artists to interpret the streaming era's data-dump mentality as a vindication of maximalism - if everything's available at the touch of a screen, why restrict...",,/products/choke-enough,https://assets.boomkat.com/spree/products/975038/product/a2662516338_10.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+14836,a-tropical-entropy,3,3,Nick León,A Tropical Entropy,Nick León — A Tropical Entropy (TraTraTrax / Tra Tra Trax),TraTraTrax / Tra Tra Trax,,"Following the world-beating Erika de Casier vehicle 'Bikini', Nick León fleshes out his freewheeling debut album with glossy, genre-mangled post-hyperpop lullabies and features from Colombian synth nerd Ela Minus, Ghostly's Casey MQ, LAVYRN (aka Cassius Select), Jonny from Space, singer-songwriter Esty and Dominican producer mediopicky. RIYL DJ Plead, 96 Back, DJ Python, Loraine James or Florentino.
 
-              —
-              choke enough
-            
-              (Because Music)",Because Music,"Oklou's proper debut album augments the sci-fi AOR waves of 2020's 'Galore' with strangled prog-trance arpeggios, 16-bit electro-medieval fanfares and rusty industrial remnants, co-produced by A.G. Cook and Danny L Harle. Unique, surprisingly subtle modern pop - RIYL FKA twigs, Erika de Casier, Imogen Heap, Björk.
+When 'Bikini' was named Resident Advisor's best track of 2024, the pressure was on...",,/products/a-tropical-entropy,https://assets.boomkat.com/spree/products/994257/product/4062548116038_T12_Image.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16175,the-last-sound-on-earth,4,4,Helado Negro,The Last Sound On Earth,Helado Negro — The Last Sound On Earth (Big Dada),Big Dada,,"Roberto Carlos Lange shuffles from 4AD to Big Dada, deploying a tight, tidy EP of beat-heavy, electro-tinged psychedelic pop. RIYL Bibio, Panda Bear or Loraine James.
 
-It's tempting for artists to interpret the streaming era's data-dump mentality as a vindication of maximalism - if everything's available at the touch of a screen, why restrict... more",/products/choke-enough,https://assets.boomkat.com/spree/products/975038/product/a2662516338_10.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-2,a-tropical-entropy,3,Nick León,A Tropical Entropy,"Nick León
+Barely a year goes by when we don't hear from Lange. He's been carving out his own niche since the early '00s, first releasing downtempo experimental biz and twisted hip-hop on the sorely-missed Botanico Del Jibaro label as Boom & Birds and Epstein, and then finding his footing in the underground pop universe as Helado...",,/products/the-last-sound-on-earth,https://assets.boomkat.com/spree/products/1016210/product/5054429207248_T6_Image.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16176,,5,5,Benjamin Booker,LOWER,Benjamin Booker — LOWER,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16177,,6,6,Kishori Amonkar,Raga Gaud Sarang,Kishori Amonkar — Raga Gaud Sarang,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16178,,7,7,Hood Rave,Rhythm 2 Revolt Solidarity Compilation,Hood Rave — Rhythm 2 Revolt Solidarity Compilation,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16179,i-was-put-on-this-earth,8,8,DJ Python,i was put on this earth,DJ Python — i was put on this earth (XL Recordings),XL Recordings,,"At nearly a decade deep into his ambient club thing, DJ Python deftly balances diverse urges in his hypnagogic first solo move since 2022, and his first for XL, with extra bars from Jawnino & Isabella Lovestory.
 
-              —
-              A Tropical Entropy
-            
-              (TraTraTrax / Tra Tra Trax)",TraTraTrax / Tra Tra Trax,"Following the world-beating Erika de Casier vehicle 'Bikini', Nick León fleshes out his freewheeling debut album with glossy, genre-mangled post-hyperpop lullabies and features from Colombian synth nerd Ela Minus, Ghostly's Casey MQ, LAVYRN (aka Cassius Select), Jonny from Space, singer-songwriter Esty and Dominican producer mediopicky. RIYL DJ Plead, 96 Back, DJ Python, Loraine James or Florentino.
-
-When 'Bikini' was named Resident Advisor's best track of 2024, the pressure was on... more",/products/a-tropical-entropy,https://assets.boomkat.com/spree/products/994257/product/4062548116038_T12_Image.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-3,the-last-sound-on-earth,4,Helado Negro,The Last Sound On Earth,"Helado Negro
-
-              —
-              The Last Sound On Earth
-            
-              (Big Dada)",Big Dada,"Roberto Carlos Lange shuffles from 4AD to Big Dada, deploying a tight, tidy EP of beat-heavy, electro-tinged psychedelic pop. RIYL Bibio, Panda Bear or Loraine James.
-
-Barely a year goes by when we don't hear from Lange. He's been carving out his own niche since the early '00s, first releasing downtempo experimental biz and twisted hip-hop on the sorely-missed Botanico Del Jibaro label as Boom & Birds and Epstein, and then finding his footing in the underground pop universe as Helado... more",/products/the-last-sound-on-earth,https://assets.boomkat.com/spree/products/1016210/product/5054429207248_T6_Image.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-4,lower,5,Benjamin Booker,LOWER,"Benjamin Booker
-
-            —
-            LOWER",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-5,ragagaudsarang,6,Kishori Amonkar,Raga Gaud Sarang,"Kishori Amonkar
-
-            —
-            Raga Gaud Sarang",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-6,rhythm2revoltsolidaritycompilation,7,Hood Rave,Rhythm 2 Revolt Solidarity Compilation,"Hood Rave
-
-            —
-            Rhythm 2 Revolt Solidarity Compilation",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-7,i-was-put-on-this-earth,8,DJ Python,i was put on this earth,"DJ Python
-
-              —
-              i was put on this earth
-            
-              (XL Recordings)",XL Recordings,"At nearly a decade deep into his ambient club thing, DJ Python deftly balances diverse urges in his hypnagogic first solo move since 2022, and his first for XL, with extra bars from Jawnino & Isabella Lovestory.
-
-Dovetailing prevailing streams of club heat on XL’s 12” club series from the likes of Arca and his Sangre Nueva bandmate, Florentino, Python allows circles of ambient dembow and cloudrap to beautifully blur and ease off into blissed states on this first outing in three years. His... more",/products/i-was-put-on-this-earth,https://assets.boomkat.com/spree/products/987429/product/191404150757_T6_Image.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-8,delkashgoldensongs,9,Delkash,Delkash Golden Songs,"Delkash
-
-            —
-            Delkash Golden Songs",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
-9,golhayetazehno56afshari,10,"Golpa, Parviz Yahaghi, Jalil Shahnaz",Golhaye Tazeh No. 56: Afshari,"Golpa, Parviz Yahaghi, Jalil Shahnaz
-
-            —
-            Golhaye Tazeh No. 56: Afshari",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+Dovetailing prevailing streams of club heat on XL’s 12” club series from the likes of Arca and his Sangre Nueva bandmate, Florentino, Python allows circles of ambient dembow and cloudrap to beautifully blur and ease off into blissed states on this first outing in three years. His...",,/products/i-was-put-on-this-earth,https://assets.boomkat.com/spree/products/987429/product/191404150757_T6_Image.jpg,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16180,,9,9,Delkash,Delkash Golden Songs,Delkash — Delkash Golden Songs,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014
+16181,,10,10,"Golpa, Parviz Yahaghi, Jalil Shahnaz",Golhaye Tazeh No. 56: Afshari,"Golpa, Parviz Yahaghi, Jalil Shahnaz — Golhaye Tazeh No. 56: Afshari",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3014,Maral,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3014

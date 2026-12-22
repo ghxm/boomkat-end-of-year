@@ -1,69 +1,23 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,aunes,1,Judith Hamann,Aunes,"Judith Hamann
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+14792,aunes,1,1,Judith Hamann,Aunes,Judith Hamann — Aunes (Shelter Press),Shelter Press,,"'Aunes' is a special record, a collection of modest, intimate collages made from synth, voice, organ, environmental recordings and of course cello that impressionistically memorialize the times and places that prompted their creation. Gorgeous, softly-spoken stuff - RIYL Moniek Darge, Alvin Curran, Graham Lambkin, Félicia Atkinson or Delphine Dora.
 
-              —
-              Aunes
-            
-              (Shelter Press)",Shelter Press,"'Aunes' is a special record, a collection of modest, intimate collages made from synth, voice, organ, environmental recordings and of course cello that impressionistically memorialize the times and places that prompted their creation. Gorgeous, softly-spoken stuff - RIYL Moniek Darge, Alvin Curran, Graham Lambkin, Félicia Atkinson or Delphine Dora.
+Usually spotted behind the scenes, working with everyone from Alvin Lucier and Oren Ambarchi to Jules Reidy and CS + Kreme, Berlin-based...",,/products/aunes,https://assets.boomkat.com/spree/products/968735/product/788362411473.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14641,blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,2,2,Lucy Railton,Blue Veil,Lucy Railton — Blue Veil (Ideologic Organ),Ideologic Organ,,"Lucy Railton's first (!) solo cello album is a mind-rinsing study of harmonics and texture that uses bowed phrases to provoke spine-tingling sonic illusions. Meditative and shockingly intimate, it's peak deep-listening gear that'll be crucial for anyone into Morton Feldman, Maryanne Amacher or even Ideologic Organ boss Stephen O'Malley.
 
-Usually spotted behind the scenes, working with everyone from Alvin Lucier and Oren Ambarchi to Jules Reidy and CS + Kreme, Berlin-based... more",/products/aunes,https://assets.boomkat.com/spree/products/968735/product/788362411473.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-1,blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,2,Lucy Railton,Blue Veil,"Lucy Railton
+Anyone who's been following Railton's movements over the years will already know that she's carved out a unique space for herself as a player, collaborator and...",,/products/blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,https://assets.boomkat.com/spree/products/973948/product/647581408278.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14793,,3,3,Laura Steenberge,Piriforms – Sacred Realism (2025),Laura Steenberge — Piriforms – Sacred Realism (2025),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14794,dizzy-magic,4,4,Syko Friend,Dizzy Magic,Syko Friend — Dizzy Magic (Post Present Medium),Post Present Medium,,,,/products/dizzy-magic,https://assets.boomkat.com/spree/products/1001330/product/795853951790.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14690,the-leopard-c320767d-d916-4566-bd05-3c699bf26ceb,5,5,SEAN MCCANN,The Leopard,SEAN MCCANN — The Leopard (Recital),Recital,,"Sean McCann's first album since 2019, 'The Leopard' is also his first opera, an ambitious and genuinely exploratory muddle of drama, sound design, field recording and modern composition that's among the best releases on Recital. Essential listening if you're into Henning Christiansen's 'OP.176 PENTHESILEA', Robert Ashley's 'Perfect Lives' or Philip Glass's 'Einstein on the Beach'.
 
-              —
-              Blue Veil
-            
-              (Ideologic Organ)",Ideologic Organ,"Lucy Railton's first (!) solo cello album is a mind-rinsing study of harmonics and texture that uses bowed phrases to provoke spine-tingling sonic illusions. Meditative and shockingly intimate, it's peak deep-listening gear that'll be crucial for anyone into Morton Feldman, Maryanne Amacher or even Ideologic Organ boss Stephen O'Malley.
+It's easy to say you're going to write an opera, but who's got the stones to actually do it, let alone put it together...",,/products/the-leopard-c320767d-d916-4566-bd05-3c699bf26ceb,https://assets.boomkat.com/spree/products/1019731/product/880918277646.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14795,riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,6,6,EYVIND KANG,Riparian,EYVIND KANG — Riparian (Kou Records),Kou Records,,"Composer and multi-instrumentalist Eyvind Kang's first completely solo release, 'Riparian' is a stark, intimate pair of long-form improvisations on viola d'amore that plays like a galaxy-brained meditation on folk music and classical forms from across the known world.
 
-Anyone who's been following Railton's movements over the years will already know that she's carved out a unique space for herself as a player, collaborator and... more",/products/blue-veil-a04fd434-899d-4c46-b2e2-f770f36665f8,https://assets.boomkat.com/spree/products/973948/product/647581408278.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-2,piriformssacredrealism2025,3,Laura Steenberge,Piriforms – Sacred Realism (2025),"Laura Steenberge
+It's hard to believe that it's taken Kang this long to record something so sublimely simple. He's best known for his work with other people, like his contributions to Sunn O)))'s 'Monoliths & Dimensions' or Mr. Bungle's...",,/products/riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,https://assets.boomkat.com/spree/products/1006976/product/850077743092.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14796,uranian-void,7,7,Jessika Kenney,Uranian Void,Jessika Kenney — Uranian Void (Kou Records),Kou Records,,"Meditating on the sounds at the edges of perception, vocalist, multi-instrumentalist and composer Jessika Kenney uses hydrophone recordings, sine tones, various solo instruments and her own voice to search out spaces between tangible sound.
 
-            —
-            Piriforms – Sacred Realism (2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-3,dizzy-magic,4,Syko Friend,Dizzy Magic,"Syko Friend
+There's a chilling emptiness to the title track on Kenney's latest solo album, that becomes more evident as the composition develops and her voice slips away into the negative space, revealing the delicate piano's reverb trails and the bubbling waters...",,/products/uranian-void,https://assets.boomkat.com/spree/products/1006966/product/850077743122.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14797,victual-vittle-bottle-cunt,8,8,Iris Our,Victual Vittle Bottle Cunt,Iris Our — Victual Vittle Bottle Cunt (Recital),Recital,,"Dream-weft enigmas organically melding poetry with collaged field recordings and surreal, free folk and entheogenic drone composition from the noumenal loom of Kiera Mulhern & Sydney Spann, debuting as Iris Our for Sean McCann’s consistently beguiling Recital.
 
-              —
-              Dizzy Magic
-            
-              (Post Present Medium)",Post Present Medium,,/products/dizzy-magic,https://assets.boomkat.com/spree/products/1001330/product/795853951790.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-4,the-leopard-c320767d-d916-4566-bd05-3c699bf26ceb,5,SEAN MCCANN,The Leopard,"SEAN MCCANN
-
-              —
-              The Leopard
-            
-              (Recital)",Recital,"Sean McCann's first album since 2019, 'The Leopard' is also his first opera, an ambitious and genuinely exploratory muddle of drama, sound design, field recording and modern composition that's among the best releases on Recital. Essential listening if you're into Henning Christiansen's 'OP.176 PENTHESILEA', Robert Ashley's 'Perfect Lives' or Philip Glass's 'Einstein on the Beach'.
-
-It's easy to say you're going to write an opera, but who's got the stones to actually do it, let alone put it together... more",/products/the-leopard-c320767d-d916-4566-bd05-3c699bf26ceb,https://assets.boomkat.com/spree/products/1019731/product/880918277646.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-5,riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,6,EYVIND KANG,Riparian,"EYVIND KANG
-
-              —
-              Riparian
-            
-              (Kou Records)",Kou Records,"Composer and multi-instrumentalist Eyvind Kang's first completely solo release, 'Riparian' is a stark, intimate pair of long-form improvisations on viola d'amore that plays like a galaxy-brained meditation on folk music and classical forms from across the known world.
-
-It's hard to believe that it's taken Kang this long to record something so sublimely simple. He's best known for his work with other people, like his contributions to Sunn O)))'s 'Monoliths & Dimensions' or Mr. Bungle's... more",/products/riparian-028c5ae3-7c89-4c9a-ac05-4c6111e618f2,https://assets.boomkat.com/spree/products/1006976/product/850077743092.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-6,uranian-void,7,Jessika Kenney,Uranian Void,"Jessika Kenney
-
-              —
-              Uranian Void
-            
-              (Kou Records)",Kou Records,"Meditating on the sounds at the edges of perception, vocalist, multi-instrumentalist and composer Jessika Kenney uses hydrophone recordings, sine tones, various solo instruments and her own voice to search out spaces between tangible sound.
-
-There's a chilling emptiness to the title track on Kenney's latest solo album, that becomes more evident as the composition develops and her voice slips away into the negative space, revealing the delicate piano's reverb trails and the bubbling waters... more",/products/uranian-void,https://assets.boomkat.com/spree/products/1006966/product/850077743122.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-7,victual-vittle-bottle-cunt,8,Iris Our,Victual Vittle Bottle Cunt,"Iris Our
-
-              —
-              Victual Vittle Bottle Cunt
-            
-              (Recital)",Recital,"Dream-weft enigmas organically melding poetry with collaged field recordings and surreal, free folk and entheogenic drone composition from the noumenal loom of Kiera Mulhern & Sydney Spann, debuting as Iris Our for Sean McCann’s consistently beguiling Recital.
-
-“Both Mulhern and Spann have released celebrated solo works on Recital: Mulhern’s De ossibus 20 (2020) and Spann’s Sending Up A Spiral Of (2023). Close friends, they would meet up weekly on Saturdays to record; channeling... more",/products/victual-vittle-bottle-cunt,https://assets.boomkat.com/spree/products/1027964/product/880918277653.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-8,is-this-the-land-i-wish-death-to-find-me,9,Mattie Barbier,Is This The Land I Wish Death To Find Me,"Mattie Barbier
-
-              —
-              Is This The Land I Wish Death To Find Me
-            
-              (Discreet Archive)",Discreet Archive,,/products/is-this-the-land-i-wish-death-to-find-me,https://assets.boomkat.com/spree/products/1033962/product/880918278834.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
-9,interiusexteriusgreyfade2025,10,Catherine Lamb & Ghost Ensemble,interius/exterius – Grey Fade (2025),"Catherine Lamb & Ghost Ensemble
-
-            —
-            interius/exterius – Grey Fade (2025)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+“Both Mulhern and Spann have released celebrated solo works on Recital: Mulhern’s De ossibus 20 (2020) and Spann’s Sending Up A Spiral Of (2023). Close friends, they would meet up weekly on Saturdays to record; channeling...",,/products/victual-vittle-bottle-cunt,https://assets.boomkat.com/spree/products/1027964/product/880918277653.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14798,is-this-the-land-i-wish-death-to-find-me,9,9,Mattie Barbier,Is This The Land I Wish Death To Find Me,Mattie Barbier — Is This The Land I Wish Death To Find Me (Discreet Archive),Discreet Archive,,,,/products/is-this-the-land-i-wish-death-to-find-me,https://assets.boomkat.com/spree/products/1033962/product/880918278834.jpg,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857
+14799,,10,10,Catherine Lamb & Ghost Ensemble,interius/exterius – Grey Fade (2025),Catherine Lamb & Ghost Ensemble — interius/exterius – Grey Fade (2025),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2857,Sarah Davachi,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2857

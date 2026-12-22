@@ -1,59 +1,18 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,theartoffallingapartboxset,1,Soft Cell,The Art of Falling Apart (Box set),"Soft Cell
-
-            —
-            The Art of Falling Apart (Box set)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-1,ouroborosparts13cdr,2,Annie Hogan,Ouroboros parts 1-3 CDR,"Annie Hogan
-
-            —
-            Ouroboros parts 1-3 CDR",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-2,halt,3,Foetus,HALT,"Foetus
-
-            —
-            HALT",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-3,shipwreckradioboxset,4,Nurse with Wound,Shipwreck Radio. (Box set),"Nurse with Wound
-
-            —
-            Shipwreck Radio. (Box set)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-4,my-winter,5,STEVE JANSEN,My Winter,"STEVE JANSEN
-
-              —
-              My Winter
-            
-              (Headcount Records)",Headcount Records,"Headcount Records presents the third vinyl collaboration with renowned composer and multi-instrumentalist Steve Jansen.
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16654,,1,1,Soft Cell,The Art of Falling Apart (Box set),Soft Cell — The Art of Falling Apart (Box set),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16655,,2,2,Annie Hogan,Ouroboros parts 1-3 CDR,Annie Hogan — Ouroboros parts 1-3 CDR,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+15197,,3,3,Foetus,HALT,Foetus — HALT,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16656,,4,4,Nurse with Wound,Shipwreck Radio. (Box set),Nurse with Wound — Shipwreck Radio. (Box set),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16657,my-winter,5,5,STEVE JANSEN,My Winter,STEVE JANSEN — My Winter (Headcount Records),Headcount Records,,"Headcount Records presents the third vinyl collaboration with renowned composer and multi-instrumentalist Steve Jansen.
 
 ""‘My Winter’ is a specially curated 4-track EP exploring ambient, cinematic, and experimental textures – showcasing Jansen's signature melodic sense, rhythmic restraint, and atmospheric depth.
 
-Side A includes a newly recorded version of 'My Winter' and a brand new 9-minute composition, and there's a David Sylvian collaboration on Side B.""
+Side A includes a newly recorded version of 'My Winter' and a brand new 9-minute composition, and there's a David Sylvian collaboration on Side B.""",,/products/my-winter,https://assets.boomkat.com/spree/products/1019659/product/Steve_Jansen_-_My_Winter_HC083.jpg,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16658,,6,6,Various Artists,Joe Meek: A Curious Mind (Box set),Various Artists — Joe Meek: A Curious Mind (Box set),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16659,,7,7,Tim Hall,Leviathan Whispers,Tim Hall — Leviathan Whispers,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16660,live-at-the-horse-hospital,8,8,Eve Libertine and Eva Leblanc,Live at the Horse Hospital,Eve Libertine and Eva Leblanc — Live at the Horse Hospital (Caliban Sounds),Caliban Sounds,,,,/products/live-at-the-horse-hospital,https://assets.boomkat.com/spree/products/1014754/product/5016958108090_T10_Image.jpg,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16661,,9,9,Laibach,40,Laibach — 40,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16662,,10,10,Minimum Sentence,A Beginner's Guide To Modern Bioethics,Minimum Sentence — A Beginner's Guide To Modern Bioethics,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+16663,singing-vessels,11,11,Nervio Cosmico,Singing Vessels,Nervio Cosmico — Singing Vessels (Accidental Meetings),Accidental Meetings,,"Anyone fascinated by Debit or Elysia Crampton’s Chuquimamani-Condori investigation of South American folk heritages or even The Haxan Cloak are advised to check Nervio Cosmico’s electro-acoustic spirit quest, notably recorded at Peter Gabriel’s Real World studios.
 
-            more",/products/my-winter,https://assets.boomkat.com/spree/products/1019659/product/Steve_Jansen_-_My_Winter_HC083.jpg,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-5,joemeekacuriousmindboxset,6,Various Artists,Joe Meek: A Curious Mind (Box set),"Various Artists
-
-            —
-            Joe Meek: A Curious Mind (Box set)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-6,leviathanwhispers,7,Tim Hall,Leviathan Whispers,"Tim Hall
-
-            —
-            Leviathan Whispers",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-7,live-at-the-horse-hospital,8,Eve Libertine and Eva Leblanc,Live at the Horse Hospital,"Eve Libertine and Eva Leblanc
-
-              —
-              Live at the Horse Hospital
-            
-              (Caliban Sounds)",Caliban Sounds,,/products/live-at-the-horse-hospital,https://assets.boomkat.com/spree/products/1014754/product/5016958108090_T10_Image.jpg,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-8,40,9,Laibach,40,"Laibach
-
-            —
-            40",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-9,abeginnersguidetomodernbioethics,10,Minimum Sentence,A Beginner's Guide To Modern Bioethics,"Minimum Sentence
-
-            —
-            A Beginner's Guide To Modern Bioethics",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
-10,singing-vessels,11,Nervio Cosmico,Singing Vessels,"Nervio Cosmico
-
-              —
-              Singing Vessels
-            
-              (Accidental Meetings)",Accidental Meetings,"Anyone fascinated by Debit or Elysia Crampton’s Chuquimamani-Condori investigation of South American folk heritages or even The Haxan Cloak are advised to check Nervio Cosmico’s electro-acoustic spirit quest, notably recorded at Peter Gabriel’s Real World studios.
-
-““Singing Vessels” draws inspiration from the sonorities and aesthetics of Amazonian medicine ceremonies and traditional Andean music. At its heart is a collection of clay whistles from ancient South America, whose... more",/products/singing-vessels,https://assets.boomkat.com/spree/products/1029728/product/8718723303774.jpg,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074
+““Singing Vessels” draws inspiration from the sonorities and aesthetics of Amazonian medicine ceremonies and traditional Andean music. At its heart is a collection of clay whistles from ancient South America, whose...",,/products/singing-vessels,https://assets.boomkat.com/spree/products/1029728/product/8718723303774.jpg,3074,Mark Farmer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3074

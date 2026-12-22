@@ -1,59 +1,19 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,darren,1,Henny Moan,Darren,"Henny Moan
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16573,,1,1,Henny Moan,Darren,Henny Moan — Darren,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16574,,2,2,DJ Spanish Fly,Cement Shoes,DJ Spanish Fly — Cement Shoes,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16575,,3,3,Margaret Young,Fairy Tales,Margaret Young — Fairy Tales,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16576,,4,4,Triple Six Mafia,Underground Vol. 1,Triple Six Mafia — Underground Vol. 1,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+6765,bach-goldberg-variations,5,5,Glenn Gould,Bach: Goldberg Variations,Glenn Gould — Bach: Goldberg Variations (Trunk Records),Trunk Records,,,,/products/bach-goldberg-variations,https://assets.boomkat.com/spree/products/88649/product/original.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16577,watching-heat-on-mute,6,6,TORN HAWK,Watching Heat On Mute,TORN HAWK — Watching Heat On Mute (Not Not Fun),Not Not Fun,,"Vaporwave and lo-fi H-pop phantom Luke Wyatt is at his best on this doozy for NNF, smudging aspects of ‘90s LA thriller scores and memorex-dredged grooves in flashback to previous lives RIYL 0PN’s Eccojams, Actress, Andy Stott
 
-            —
-            Darren",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-1,cementshoes,2,DJ Spanish Fly,Cement Shoes,"DJ Spanish Fly
+A leading, if overlooked, figure, pivotal to the strange, soupy flux of a haunted early 2010s, Luke Wyatt lingers in the imagaintiomn as a sort of psychopomp bridging eras of pre- and post internet vibes and lores. With dozens of 12”s & LPs to his name for...",,/products/watching-heat-on-mute,https://assets.boomkat.com/spree/products/986203/product/657628452904.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16578,,7,7,Petre Inspirescu,Fabric 68,Petre Inspirescu — Fabric 68,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+13430,volcanic-tongue,8,8,Various Artists,Volcanic Tongue,Various Artists — Volcanic Tongue (Disciples),Disciples,,"David Keenan and Heather Leigh's perennially influential Volcanic Tongue gets its flowers on this long overdue anthology that plucks 20 misunderstood outsider excursions from across the musical spectrum. Featuring tracks from JD Emmanuel, Christina Carter, Circuit Des Yeux, Vox Populi!, Ashtray Navigations and more.
 
-            —
-            Cement Shoes",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-2,fairytales,3,Margaret Young,Fairy Tales,"Margaret Young
+From 2005 until 2015, music journo Keenan and ""drone shredder"" Leigh headed up Volcanic Tongue, a record shop, label and distro based in Glasgow that helped to...",,/products/volcanic-tongue,https://assets.boomkat.com/spree/products/982400/product/5056818801167_T21_Image.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16579,effroyables-jardins,9,9,ZBIGNIEW PREISNER,Effroyables Jardins,ZBIGNIEW PREISNER — Effroyables Jardins (A Colourful Storm),A Colourful Storm,,"A Colourful Storm unearths this lesser-known soundtrack from Polish icon Zbigniew Preisner, a suite of sparse, delicate neo-Romantic themes that highlight Preisner's poetic, melancholy magic.
 
-            —
-            Fairy Tales",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-3,undergroundvol1,4,Triple Six Mafia,Underground Vol. 1,"Triple Six Mafia
+Best known for his work with celebrated Polish auteur Krzysztof Kieślowski on classic scores for films such as 'The Double Life of Véronique' and the legendary Three Colours trilogy, Preisner has penned countless more recordings that have slipped under the radar. Directed by Jean Becker, 'Effroyables...",,/products/effroyables-jardins,https://assets.boomkat.com/spree/products/951563/product/4251804193597_2500.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+16064,burn-4289ae7e-56c9-484f-9c48-c82ad1ecf922,10,10,YS.,BURN,YS. — BURN (Pace Yourself),Pace Yourself,,"The brooding trip hop hints given in YS’s upful ’23 debut take precedence on this evil twin of a 2nd album for Berlin’s Pace Yourself, channelling ‘Blue Lines’ Massive Attack, DJ Shadow and Urban Tribe with a more strung out slant a la John T Gast or Hysterical Love Project.
 
-            —
-            Underground Vol. 1",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-4,bach-goldberg-variations,5,Glenn Gould,Bach: Goldberg Variations,"Glenn Gould
-
-              —
-              Bach: Goldberg Variations
-            
-              (Trunk Records)",Trunk Records,,/products/bach-goldberg-variations,https://assets.boomkat.com/spree/products/88649/product/original.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-5,watching-heat-on-mute,6,TORN HAWK,Watching Heat On Mute,"TORN HAWK
-
-              —
-              Watching Heat On Mute
-            
-              (Not Not Fun)",Not Not Fun,"Vaporwave and lo-fi H-pop phantom Luke Wyatt is at his best on this doozy for NNF, smudging aspects of ‘90s LA thriller scores and memorex-dredged grooves in flashback to previous lives RIYL 0PN’s Eccojams, Actress, Andy Stott
-
-A leading, if overlooked, figure, pivotal to the strange, soupy flux of a haunted early 2010s, Luke Wyatt lingers in the imagaintiomn as a sort of psychopomp bridging eras of pre- and post internet vibes and lores. With dozens of 12”s & LPs to his name for... more",/products/watching-heat-on-mute,https://assets.boomkat.com/spree/products/986203/product/657628452904.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-6,fabric68,7,Petre Inspirescu,Fabric 68,"Petre Inspirescu
-
-            —
-            Fabric 68",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-7,volcanic-tongue,8,Various Artists,Volcanic Tongue,"Various Artists
-
-              —
-              Volcanic Tongue
-            
-              (Disciples)",Disciples,"David Keenan and Heather Leigh's perennially influential Volcanic Tongue gets its flowers on this long overdue anthology that plucks 20 misunderstood outsider excursions from across the musical spectrum. Featuring tracks from JD Emmanuel, Christina Carter, Circuit Des Yeux, Vox Populi!, Ashtray Navigations and more.
-
-From 2005 until 2015, music journo Keenan and ""drone shredder"" Leigh headed up Volcanic Tongue, a record shop, label and distro based in Glasgow that helped to... more",/products/volcanic-tongue,https://assets.boomkat.com/spree/products/982400/product/5056818801167_T21_Image.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-8,effroyables-jardins,9,ZBIGNIEW PREISNER,Effroyables Jardins,"ZBIGNIEW PREISNER
-
-              —
-              Effroyables Jardins
-            
-              (A Colourful Storm)",A Colourful Storm,"A Colourful Storm unearths this lesser-known soundtrack from Polish icon Zbigniew Preisner, a suite of sparse, delicate neo-Romantic themes that highlight Preisner's poetic, melancholy magic.
-
-Best known for his work with celebrated Polish auteur Krzysztof Kieślowski on classic scores for films such as 'The Double Life of Véronique' and the legendary Three Colours trilogy, Preisner has penned countless more recordings that have slipped under the radar. Directed by Jean Becker, 'Effroyables... more",/products/effroyables-jardins,https://assets.boomkat.com/spree/products/951563/product/4251804193597_2500.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
-9,burn-4289ae7e-56c9-484f-9c48-c82ad1ecf922,10,YS.,BURN,"YS.
-
-              —
-              BURN
-            
-              (Pace Yourself)",Pace Yourself,"The brooding trip hop hints given in YS’s upful ’23 debut take precedence on this evil twin of a 2nd album for Berlin’s Pace Yourself, channelling ‘Blue Lines’ Massive Attack, DJ Shadow and Urban Tribe with a more strung out slant a la John T Gast or Hysterical Love Project.
-
-“Splice the Seattle slacker scene with the spliffhead soundsystem culture of the 90s Bristol trip-hop scene, then cross-breed that with the DIY optimism and glee in creation found in the cut-and-paste worlds of... more",/products/burn-4289ae7e-56c9-484f-9c48-c82ad1ecf922,https://assets.boomkat.com/spree/products/1010704/product/FRONT_BC.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063
+“Splice the Seattle slacker scene with the spliffhead soundsystem culture of the 90s Bristol trip-hop scene, then cross-breed that with the DIY optimism and glee in creation found in the cut-and-paste worlds of...",,/products/burn-4289ae7e-56c9-484f-9c48-c82ad1ecf922,https://assets.boomkat.com/spree/products/1010704/product/FRONT_BC.jpg,3063,Florence,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3063

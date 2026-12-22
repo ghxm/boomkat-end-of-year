@@ -1,124 +1,43 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,nightguardmixtape,1,James Pants,Night Guard Mixtape,"James Pants
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15484,,1,1,James Pants,Night Guard Mixtape,James Pants — Night Guard Mixtape,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+13787,light-decline,2,2,great area,light decline,great area — light decline (Relaxin Records),Relaxin Records,,"Playing bass and singing capriciously over a sequence of sample-heavy productions, London's enigmatic great area muddles trip-hop, psychedelia and ferric C86 pop on 'light decline', released via Lolina's Relaxin label and tipped if yr into Broadcast, Sarah Records, Hydroplane, HTRK or Carla Dal Forno.
 
-            —
-            Night Guard Mixtape",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-1,light-decline,2,great area,light decline,"great area
+We were charmed by last year's elegant and brief 'Follow Your Nature', and 'light decline' - again issued via Lolina's label- sails into the same cool waters. There's still no hint at who great area...",,/products/light-decline,https://assets.boomkat.com/spree/products/930566/product/4062548087413_T8_Image.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15485,,3,3,Torso,Faces (Orzo),Torso — Faces (Orzo),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15486,,4,4,John T. Gast,Infant (5 Gate Temple),John T. Gast — Infant (5 Gate Temple),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15487,,5,5,Sil Town Cryer,,Sil Town Cryer,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15488,,6,6,Earth & Stone,Three Wise Men (Well Charge / Archive),Earth & Stone — Three Wise Men (Well Charge / Archive),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+14532,courtesy-of-choice-asides-and-besides,7,7,LEILA,Courtesy of Choice ۲۵... asides and besides (25th anniversary),LEILA — Courtesy of Choice ۲۵... asides and besides (25th anniversary) (XL Recordings),XL Recordings,,"Leila Arab's second album, originally released in 2000, finally gets a much needed reissue, beefed up with an entire extra record's worth of unreleased archival material from the same period. What was originally a tightly packed, psychotropic follow-up to the iconic 'Like Weather' is now 34 cuts of genius, loosely woven synth splatter, beatbox experimentation, sound collage and waterlogged soul of the highest calibre.
 
-              —
-              light decline
-            
-              (Relaxin Records)",Relaxin Records,"Playing bass and singing capriciously over a sequence of sample-heavy productions, London's enigmatic great area muddles trip-hop, psychedelia and ferric C86 pop on 'light decline', released via Lolina's Relaxin label and tipped if yr into Broadcast, Sarah Records, Hydroplane, HTRK or Carla Dal Forno.
+Leila's 1998 debut 'Like Weather' has already been featured extensively on...",,/products/courtesy-of-choice-asides-and-besides,https://assets.boomkat.com/spree/products/1029932/product/191404157169_T35_Image.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15489,emo-inhaler,8,8,Hiele,Emo Inhaler,Hiele — Emo Inhaler (STROOM),STROOM,,"Brussels operative Roman Hiele returns to STROOM with a crepuscular set of frosted OST-adjacent surrealism and wyrd folk abstractions that neatly follows on from his work with Clodagh Kinsella. RIYL Milan W., Jean-Claude Vannier, Broadcast and The Focus Group or even ssabæ.
 
-We were charmed by last year's elegant and brief 'Follow Your Nature', and 'light decline' - again issued via Lolina's label- sails into the same cool waters. There's still no hint at who great area... more",/products/light-decline,https://assets.boomkat.com/spree/products/930566/product/4062548087413_T8_Image.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-2,facesorzo,3,Torso,Faces (Orzo),"Torso
-
-            —
-            Faces (Orzo)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-3,infant5gatetemple,4,John T. Gast,Infant (5 Gate Temple),"John T. Gast
-
-            —
-            Infant (5 Gate Temple)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-4,siltowncryer,5,,Sil Town Cryer,Sil Town Cryer,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-5,threewisemenwellchargearchive,6,Earth & Stone,Three Wise Men (Well Charge  / Archive),"Earth & Stone
-
-            —
-            Three Wise Men (Well Charge  / Archive)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-6,courtesy-of-choice-asides-and-besides,7,LEILA,"Courtesy of Choice ۲۵... asides and besides 
-            
-              (XL Recordings)","LEILA
-
-              —
-              Courtesy of Choice ۲۵... asides and besides (25th anniversary)
-            
-              (XL Recordings)",25th anniversary,"Leila Arab's second album, originally released in 2000, finally gets a much needed reissue, beefed up with an entire extra record's worth of unreleased archival material from the same period. What was originally a tightly packed, psychotropic follow-up to the iconic 'Like Weather' is now 34 cuts of genius, loosely woven synth splatter, beatbox experimentation, sound collage and waterlogged soul of the highest calibre.
-
-Leila's 1998 debut 'Like Weather' has already been featured extensively on... more",/products/courtesy-of-choice-asides-and-besides,https://assets.boomkat.com/spree/products/1029932/product/191404157169_T35_Image.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-7,emo-inhaler,8,Hiele,Emo Inhaler,"Hiele
-
-              —
-              Emo Inhaler
-            
-              (STROOM)",STROOM,"Brussels operative Roman Hiele returns to STROOM with a crepuscular set of frosted OST-adjacent surrealism and wyrd folk abstractions that neatly follows on from his work with Clodagh Kinsella. RIYL Milan W., Jean-Claude Vannier, Broadcast and The Focus Group or even ssabæ.
-
-'Emo Inhaler' is one of those records that quite accurately plays as a summation of the artist's career so far. Hiele's been at it for a while, too, engineering batshit sides for labels like Entr'acte and Ultra... more",/products/emo-inhaler,https://assets.boomkat.com/spree/products/1028527/product/199538602609.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-8,handdaradance,9,Element,Handdara Dance,"Element
-
-            —
-            Handdara Dance",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-9,sweetleafatcolorsmixcd,10,DJ Pin,Sweet Leaf At Colors MIX CD,"DJ Pin
-
-            —
-            Sweet Leaf At Colors MIX CD",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-10,bw06,11,Beau Wanzer,"Untitled 
-            
-              (B.W.)","Beau Wanzer
-
-              —
-              Untitled (BW06)
-            
-              (B.W.)",BW06,"Pure jakbeat filth by Chicago’s voivod of mucky knocks on a club-ready solo mission for his private folio 
+'Emo Inhaler' is one of those records that quite accurately plays as a summation of the artist's career so far. Hiele's been at it for a while, too, engineering batshit sides for labels like Entr'acte and Ultra...",,/products/emo-inhaler,https://assets.boomkat.com/spree/products/1028527/product/199538602609.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15490,,9,9,Element,Handdara Dance,Element — Handdara Dance,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15491,,10,10,DJ Pin,Sweet Leaf At Colors MIX CD,DJ Pin — Sweet Leaf At Colors MIX CD,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15492,bw06,11,11,Beau Wanzer,Untitled (BW06),Beau Wanzer — Untitled (BW06) (B.W.),B.W.,,"Pure jakbeat filth by Chicago’s voivod of mucky knocks on a club-ready solo mission for his private folio 
 
 Beau Wanzer’s 1st foray (outside of that Borez hookup with Rezzet for TTT) of ’25 reliably sticks to tried and tested methods of gritty club hypnosis on six parts in half an hour of sludgy bangers that leave bits between the teeth. Call it dancefloor plaque, rhythmic noise, or industrial club musick; from whatever angle it is proper cruddy gear for those that know.
 
-The spirits of Chicago’s Wax... more",/products/bw06,https://assets.boomkat.com/spree/products/988019/product/beau-wanzer-bw06-flat.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-11,la-rat,12,La Rat,La Rat,"La Rat
+The spirits of Chicago’s Wax...",,/products/bw06,https://assets.boomkat.com/spree/products/988019/product/beau-wanzer-bw06-flat.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+14990,la-rat,12,12,La Rat,La Rat,La Rat — La Rat (South Of North),South Of North,,"La Rat come like Madlib’s Quasimoto on a spangled ‘dam bender with their debut skew of rap, beatdown and weirdo sampledelia for the guess-again South of North label, behind border-smudging gear by Monel Palmer, Miradasvacas, Fizzy Veins.
 
-              —
-              La Rat
-            
-              (South Of North)",South Of North,"La Rat come like Madlib’s Quasimoto on a spangled ‘dam bender with their debut skew of rap, beatdown and weirdo sampledelia for the guess-again South of North label, behind border-smudging gear by Monel Palmer, Miradasvacas, Fizzy Veins.
+“La Rat steps up to the center circle with a collection of funk and soul-soaked loops and bars, soundtracks for a late night drive through a rainy city. The La Rat aesthetic weaves wider than a drunken cyclist on a busy gracht, delivering ripostes to the...",,/products/la-rat,https://assets.boomkat.com/spree/products/998969/product/SONLP018.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+12384,,13,13,Big Toilet,,Big Toilet,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+14616,luster-9a5a88e0-5e29-471a-913d-a3182f843b78,14,14,Maria Somerville,Luster,Maria Somerville — Luster (4AD),4AD,,"Maria Somerville fully asserts her status as one of the era's most promising nu-gazers on her 4AD debut full-length, emulsifying Cocteaus-y guitar washes with gauzy ambient textures, reverb-soaked vocals and oily, slowcore rhythms. Utterly heart-melting gear - RIYL Mazzy Star, Jonnine, Hilary Woods, Princ€ss.
 
-“La Rat steps up to the center circle with a collection of funk and soul-soaked loops and bars, soundtracks for a late night drive through a rainy city. The La Rat aesthetic weaves wider than a drunken cyclist on a busy gracht, delivering ripostes to the... more",/products/la-rat,https://assets.boomkat.com/spree/products/998969/product/SONLP018.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-12,bigtoilet,13,,Big Toilet,Big Toilet,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-13,luster-9a5a88e0-5e29-471a-913d-a3182f843b78,14,Maria Somerville,Luster,"Maria Somerville
+We had a pretty good indication that 'Luster' was gonna be special; Somerville's early albums - 2018's 'The Man Called Stone In My Shoe' and 2019's 'All My People' - revealed a rare...",,/products/luster-9a5a88e0-5e29-471a-913d-a3182f843b78,https://assets.boomkat.com/spree/products/991942/product/Maria-Somerville_sticker.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15493,,15,15,DJ Grazzhoppa,"27 Years, A Celebration (Ultra Eczema)","DJ Grazzhoppa — 27 Years, A Celebration (Ultra Eczema)",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15494,,16,16,Plastic Bag,Live At Occii,Plastic Bag — Live At Occii,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15495,muluken-mellesse-with-the-dahlak-band-ethiopiques,17,17,Muluken Mellesse,Muluken Mellesse With The Dahlak Band (Ethiopiques),Muluken Mellesse — Muluken Mellesse With The Dahlak Band (Ethiopiques) (Heavenly Sweetness),Heavenly Sweetness,,"Properly mesmerising, inimitable jazz-soul-funk, Éthiopiques style, by the late, great Muluken Mellesse (1954-2024), whose distinctive vocal melisma headed up the inspirational 1st ‘Éthiopiques’ volume in ’97 - the series which really piqued keenest international interest in this utterly unique vein of incomparably sophisticated music that would, tragically, practically vanish by the end of the ‘70s. Unmissable if you know what’s good!
 
-              —
-              Luster
-            
-              (4AD)",4AD,"Maria Somerville fully asserts her status as one of the era's most promising nu-gazers on her 4AD debut full-length, emulsifying Cocteaus-y guitar washes with gauzy ambient textures, reverb-soaked vocals and oily, slowcore rhythms. Utterly heart-melting gear - RIYL Mazzy Star, Jonnine, Hilary Woods, Princ€ss.
+""The vinyl LP at the heart of this éthiopiques 31 [tracks 2 to...",,/products/muluken-mellesse-with-the-dahlak-band-ethiopiques,https://assets.boomkat.com/spree/products/1028179/product/3663729411426.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15496,mirages-904913da-1078-4f6b-b494-d7d61bae2c47,18,18,Razen,Mirages,Razen — Mirages (KRAAK),KRAAK,,"Deeply weird and engrossing album of hectic turntablist malfunctions clashing with supremely evocative Vietnamese flute - a sort of ultimate multiple-tab style listening experience tipped if yr into I-Sound, Christian Marclay,  Mariam Rezaei, JAB​, Spencer Clark, Philip Jeck, Delia Derbyshire and Lukas De Clerck.
 
-We had a pretty good indication that 'Luster' was gonna be special; Somerville's early albums - 2018's 'The Man Called Stone In My Shoe' and 2019's 'All My People' - revealed a rare... more",/products/luster-9a5a88e0-5e29-471a-913d-a3182f843b78,https://assets.boomkat.com/spree/products/991942/product/Maria-Somerville_sticker.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-14,27yearsacelebrationultraeczema,15,DJ Grazzhoppa,"27 Years, A Celebration (Ultra Eczema)","DJ Grazzhoppa
+Last time we heard from Razen they had decamped to Düsseldorf for a session in an abandoned tunnel with To Rococo Rot's Stefan Schneider, working with just a recorder and an...",,/products/mirages-904913da-1078-4f6b-b494-d7d61bae2c47,https://assets.boomkat.com/spree/products/1023327/product/a3017694315_10.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+14652,occii-dokie,19,19,Dean Spunt,OCCII Dokie,Dean Spunt — OCCII Dokie (Drag City),Drag City,,"Recorded straight from the desk at a show in Amsterdam, 'OCCII Dokie' fills out the Fourth World shovelwave sound of last year's astonishing 'Basic Editions' with a triptych of zingy live improvisations and two brand new tracks. Necessary gear if you're still chewing thru OPN's 'Tranquilizer' or wanna know how Nuno Canavarro's 'Plux Quba' might sound like if it was remade on an E-MU Mo'Phatt module.
 
-            —
-            27 Years, A Celebration (Ultra Eczema)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-15,liveatoccii,16,Plastic Bag,Live At Occii,"Plastic Bag
-
-            —
-            Live At Occii",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-16,muluken-mellesse-with-the-dahlak-band-ethiopiques,17,Muluken Mellesse,"Muluken Mellesse With The Dahlak Band 
-            
-              (Heavenly Sweetness)","Muluken Mellesse
-
-              —
-              Muluken Mellesse With The Dahlak Band (Ethiopiques)
-            
-              (Heavenly Sweetness)",Ethiopiques,"Properly mesmerising, inimitable jazz-soul-funk, Éthiopiques style, by the late, great Muluken Mellesse (1954-2024), whose distinctive vocal melisma headed up the inspirational 1st ‘Éthiopiques’ volume in ’97 - the series which really piqued keenest international interest in this utterly unique vein of incomparably sophisticated music that would, tragically, practically vanish by the end of the ‘70s. Unmissable if you know what’s good!
-
-""The vinyl LP at the heart of this éthiopiques 31 [tracks 2 to... more",/products/muluken-mellesse-with-the-dahlak-band-ethiopiques,https://assets.boomkat.com/spree/products/1028179/product/3663729411426.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-17,mirages-904913da-1078-4f6b-b494-d7d61bae2c47,18,Razen,Mirages,"Razen
-
-              —
-              Mirages
-            
-              (KRAAK)",KRAAK,"Deeply weird and engrossing album of hectic turntablist malfunctions clashing with supremely evocative Vietnamese flute - a sort of ultimate multiple-tab style listening experience tipped if yr into I-Sound, Christian Marclay,  Mariam Rezaei, JAB​, Spencer Clark, Philip Jeck, Delia Derbyshire and Lukas De Clerck.
-
-Last time we heard from Razen they had decamped to Düsseldorf for a session in an abandoned tunnel with To Rococo Rot's Stefan Schneider, working with just a recorder and an... more",/products/mirages-904913da-1078-4f6b-b494-d7d61bae2c47,https://assets.boomkat.com/spree/products/1023327/product/a3017694315_10.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-18,occii-dokie,19,Dean Spunt,OCCII Dokie,"Dean Spunt
-
-              —
-              OCCII Dokie
-            
-              (Drag City)",Drag City,"Recorded straight from the desk at a show in Amsterdam, 'OCCII Dokie' fills out the Fourth World shovelwave sound of last year's astonishing 'Basic Editions' with a triptych of zingy live improvisations and two brand new tracks. Necessary gear if you're still chewing thru OPN's 'Tranquilizer' or wanna know how Nuno Canavarro's 'Plux Quba' might sound like if it was remade on an E-MU Mo'Phatt module.
-
-A full year before Daniel Lopatin set his sights on archive.org's deleted collection of... more",/products/occii-dokie,https://assets.boomkat.com/spree/products/1024471/product/781484097921.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-19,winogdubplate,20,WINO-G,WINO-G Dubplate,"WINO-G
-
-            —
-            WINO-G Dubplate",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-20,tourplates,21,Tapes,Tour Plates,"Tapes
-
-            —
-            Tour Plates",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
-21,vptexi,22,,VP.TEXI,VP.TEXI,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+A full year before Daniel Lopatin set his sights on archive.org's deleted collection of...",,/products/occii-dokie,https://assets.boomkat.com/spree/products/1024471/product/781484097921.jpg,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15497,,20,20,WINO-G,WINO-G Dubplate,WINO-G — WINO-G Dubplate,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15498,,21,21,Tapes,Tour Plates,Tapes — Tour Plates,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926
+15499,,22,22,VP.TEXI,,VP.TEXI,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2926,Mark Cremins,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2926

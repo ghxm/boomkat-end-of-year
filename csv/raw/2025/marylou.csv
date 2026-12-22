@@ -1,65 +1,21 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,gueixa,1,Akira Umeda,Gueixa,"Akira Umeda
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+12842,gueixa,1,1,Akira Umeda,Gueixa,Akira Umeda — Gueixa (Lugar Alto),Lugar Alto,,"São Paolo’s genius/crackshot Lugar Alto label never miss - they’ve already given us the only DJ Ramon Sucesso record in existence, as well as that amazing 1987 album of Serbian exotic-bird ambience by Mitar Subotić & Goran Vejvoda, plus a set of killer DIY works by São Paolo’s maverick Akira Umeda, who now mints the label’s first ever tape with a richly unpredictable tapestry of hallucinatory fragments and sensorial chicanery, landing somewhere between Dome, Voice Actor, Bryn Jones’ E.g...",,/products/gueixa,https://assets.boomkat.com/spree/products/960323/product/cover.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15330,,2,2,Pak Yan Lau,"The Days Of The Weak, Chinese Wisdom - Holidays Records","Pak Yan Lau — The Days Of The Weak, Chinese Wisdom - Holidays Records",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15331,my-brothel-the-wind,3,3,DJ Die Soon,My Brothel The Wind,DJ Die Soon — My Brothel The Wind (Drowned By Locals),Drowned By Locals,,"Returning to Drowned By Locals, Berlin-based producer DJ DIE SOON lines up Senyawa's Rully Shabara, Sara Persico, Laure Boer and King Midas Sound's Kiki Hitomi to flesh out his noisy, eccentric tribute to Sun Ra. Well good - one for fans of anything from Puce Mary to Dis Fig.
 
-              —
-              Gueixa
-            
-              (Lugar Alto)",Lugar Alto,"São Paolo’s genius/crackshot Lugar Alto label never miss - they’ve already given us the only DJ Ramon Sucesso record in existence, as well as that amazing 1987 album of Serbian exotic-bird ambience by Mitar Subotić & Goran Vejvoda, plus a set of killer DIY works by São Paolo’s maverick Akira Umeda, who now mints the label’s first ever tape with a richly unpredictable tapestry of hallucinatory fragments and sensorial chicanery, landing somewhere between Dome, Voice Actor, Bryn Jones’ E.g... more",/products/gueixa,https://assets.boomkat.com/spree/products/960323/product/cover.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-1,thedaysoftheweakchinesewisdomholidaysrecords,2,Pak Yan Lau,"The Days Of The Weak, Chinese Wisdom - Holidays Records","Pak Yan Lau
+Like so many records on DBL, 'My Brothel The Wind' defies simple classification. Daisuke Imamura's last DJ DIE SOON transmission, 2022's 'CHEB TERRO VS DJ DIE SOON', was still shaped by the underground hip-hop...",,/products/my-brothel-the-wind,https://assets.boomkat.com/spree/products/1004727/product/5050580855908.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15332,saul-williams-meets-carlos-nino-friends-at-treepeople,4,4,"Saul Williams, Carlos Niño & Friends",Saul Williams meets Carlos Niño & Friends at Treepeople,"Saul Williams, Carlos Niño & Friends — Saul Williams meets Carlos Niño & Friends at Treepeople (International Anthem)",International Anthem,,"Guiding Carlos Niño & Friends' ""electro-acoustic ecosystem"", rapper, poet, writer, actor and film director Saul Williams reflects on colonization and capitalism, performing on the grounds of conservationist organization TreePeople.
 
-            —
-            The Days Of The Weak, Chinese Wisdom - Holidays Records",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-2,my-brothel-the-wind,3,DJ Die Soon,My Brothel The Wind,"DJ Die Soon
+Williams sounds surprisingly sedate on this special performance, recorded at Los Angeles' Coldwater Canyon Park in December last year. His material is, as usual, fanged - there's a monologue about the Dutch East India Company's ""purchase"" of...",,/products/saul-williams-meets-carlos-nino-friends-at-treepeople,https://assets.boomkat.com/spree/products/1012086/product/789993995608_T6_Image.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15333,without-references-cindy-van-acker,5,5,goat (JP),Without References / Cindy Van Acker,goat (JP) — Without References / Cindy Van Acker (LATENCY),LATENCY,,"Peerless man-machine outfit goat(jp) return with a brittle contemporary dance soundtrack that locks into the pointillist rhythmic micro-precision of the now classic 'Joy In Fear'. Directing an IRL physical performance, the band totter between rhythmelodic, ritualistic minimalism and intricate, pneumatic beat music - if you need a link between Daniel Schmidt, Autechre, 'On The Corner'-era Miles and Midori Takada, this is it.
 
-              —
-              My Brothel The Wind
-            
-              (Drowned By Locals)",Drowned By Locals,"Returning to Drowned By Locals, Berlin-based producer DJ DIE SOON lines up Senyawa's Rully Shabara, Sara Persico, Laure Boer and King Midas Sound's Kiki Hitomi to flesh out his noisy, eccentric tribute to Sun Ra. Well good - one for fans of anything from Puce Mary to Dis Fig.
+The six parts to ‘Without References’ perfectly highlight the...",,/products/without-references-cindy-van-acker,https://assets.boomkat.com/spree/products/979058/product/4062548111675_T7_Image.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15334,,6,6,Troupe Asnimer & JH Burch,Troupe Asnimer & JH Burch - Black Sweat Records,Troupe Asnimer & JH Burch — Troupe Asnimer & JH Burch - Black Sweat Records,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15335,might-be-the-one,7,7,James Massiah meets Lord Tusk,Might Be The One,James Massiah meets Lord Tusk — Might Be The One (Accidental Meetings),Accidental Meetings,,"Big people steppers by a man-of-the-moment James Massiah, spurred by the ever-reliable Lord Tusk, both members of Babyfather.
 
-Like so many records on DBL, 'My Brothel The Wind' defies simple classification. Daisuke Imamura's last DJ DIE SOON transmission, 2022's 'CHEB TERRO VS DJ DIE SOON', was still shaped by the underground hip-hop... more",/products/my-brothel-the-wind,https://assets.boomkat.com/spree/products/1004727/product/5050580855908.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-3,saul-williams-meets-carlos-nino-friends-at-treepeople,4,"Saul Williams, Carlos Niño & Friends",Saul Williams meets Carlos Niño & Friends at Treepeople,"Saul Williams, Carlos Niño & Friends
+Sustaining momentum from their ‘Open Up’ drop of ’24, Massiah x Tusk measure out a trim but big boned bit of sound system pressure with ‘Might Be The One’, with the poet/MC telling the tale of romantic dancefloor dalliance over irresistibly infectious bass pound and crinkled percussion that comes dipped in more lysergic sauce on the flip side version...",,/products/might-be-the-one,https://assets.boomkat.com/spree/products/1002392/product/8718723292719.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15336,cryptic-ass-whale-ep,8,8,Rips,Cryptic Ass Whale EP,Rips — Cryptic Ass Whale EP (Sector 7 Sounds),Sector 7 Sounds,,,,/products/cryptic-ass-whale-ep,https://assets.boomkat.com/spree/products/1010037/product/5056686334262.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15337,,9,9,Fellsius,Fellsius Rhythm Lab vol 2 - Trekkie Trax,Fellsius — Fellsius Rhythm Lab vol 2 - Trekkie Trax,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+15338,spilla,10,10,ENSEMBLE NIST-NAH,Spilla,ENSEMBLE NIST-NAH — Spilla (BLACK TRUFFLE),BLACK TRUFFLE,,"On the second Ensemble Nist-Nah album, Will Guthrie's nine-piece percussion group transcend their influences, using their Javanese gamelan set, gongs and drum kits to shadow Squarepusher-inspired shredded breaks, Miles Davis's 'On The Corner', contemporary hip-hop and microtonal ambient music. Astonishing (and deeply original) stuff, whether you're into free-improv or backroom club currents.
 
-              —
-              Saul Williams meets Carlos Niño & Friends at Treepeople
-            
-              (International Anthem)",International Anthem,"Guiding Carlos Niño & Friends' ""electro-acoustic ecosystem"", rapper, poet, writer, actor and film director Saul Williams reflects on colonization and capitalism, performing on the grounds of conservationist organization TreePeople.
-
-Williams sounds surprisingly sedate on this special performance, recorded at Los Angeles' Coldwater Canyon Park in December last year. His material is, as usual, fanged - there's a monologue about the Dutch East India Company's ""purchase"" of... more",/products/saul-williams-meets-carlos-nino-friends-at-treepeople,https://assets.boomkat.com/spree/products/1012086/product/789993995608_T6_Image.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-4,without-references-cindy-van-acker,5,goat (JP),Without References / Cindy Van Acker,"goat (JP)
-
-              —
-              Without References / Cindy Van Acker
-            
-              (LATENCY)",LATENCY,"Peerless man-machine outfit goat(jp) return with a brittle contemporary dance soundtrack that locks into the pointillist rhythmic micro-precision of the now classic 'Joy In Fear'. Directing an IRL physical performance, the band totter between rhythmelodic, ritualistic minimalism and intricate, pneumatic beat music - if you need a link between Daniel Schmidt, Autechre, 'On The Corner'-era Miles and Midori Takada, this is it.
-
-The six parts to ‘Without References’ perfectly highlight the... more",/products/without-references-cindy-van-acker,https://assets.boomkat.com/spree/products/979058/product/4062548111675_T7_Image.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-5,troupeasnimerjhburchblacksweatrecords,6,Troupe Asnimer & JH Burch,Troupe Asnimer & JH Burch - Black Sweat Records,"Troupe Asnimer & JH Burch
-
-            —
-            Troupe Asnimer & JH Burch - Black Sweat Records",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-6,might-be-the-one,7,James Massiah meets Lord Tusk,Might Be The One,"James Massiah meets Lord Tusk
-
-              —
-              Might Be The One
-            
-              (Accidental Meetings)",Accidental Meetings,"Big people steppers by a man-of-the-moment James Massiah, spurred by the ever-reliable Lord Tusk, both members of Babyfather.
-
-Sustaining momentum from their ‘Open Up’ drop of ’24, Massiah x Tusk measure out a trim but big boned bit of sound system pressure with ‘Might Be The One’, with the poet/MC telling the tale of romantic dancefloor dalliance over irresistibly infectious bass pound and crinkled percussion that comes dipped in more lysergic sauce on the flip side version... more",/products/might-be-the-one,https://assets.boomkat.com/spree/products/1002392/product/8718723292719.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-7,cryptic-ass-whale-ep,8,Rips,Cryptic Ass Whale EP,"Rips
-
-              —
-              Cryptic Ass Whale EP
-            
-              (Sector 7 Sounds)",Sector 7 Sounds,,/products/cryptic-ass-whale-ep,https://assets.boomkat.com/spree/products/1010037/product/5056686334262.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-8,fellsiusrhythmlabvol2trekkietrax,9,Fellsius,Fellsius Rhythm Lab vol 2 - Trekkie Trax,"Fellsius
-
-            —
-            Fellsius Rhythm Lab vol 2 - Trekkie Trax",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
-9,spilla,10,ENSEMBLE NIST-NAH,Spilla,"ENSEMBLE NIST-NAH
-
-              —
-              Spilla
-            
-              (BLACK TRUFFLE)",BLACK TRUFFLE,"On the second Ensemble Nist-Nah album, Will Guthrie's nine-piece percussion group transcend their influences, using their Javanese gamelan set, gongs and drum kits to shadow Squarepusher-inspired shredded breaks, Miles Davis's 'On The Corner', contemporary hip-hop and microtonal ambient music. Astonishing (and deeply original) stuff, whether you're into free-improv or backroom club currents.
-
-Although Nantes-based Aussie drummer Guthrie established Ensemble Nist-Nah in... more",/products/spilla,https://assets.boomkat.com/spree/products/986625/product/4250101483264.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911
+Although Nantes-based Aussie drummer Guthrie established Ensemble Nist-Nah in...",,/products/spilla,https://assets.boomkat.com/spree/products/986625/product/4250101483264.jpg,2911,Marylou,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2911

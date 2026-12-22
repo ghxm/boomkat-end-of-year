@@ -1,143 +1,46 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,dem-rude-hush-up,1,Amit,Dem Rude / Hush Up,"Amit
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15520,dem-rude-hush-up,1,1,Amit,Dem Rude / Hush Up,Amit — Dem Rude / Hush Up (AMAR),AMAR,,,,/products/dem-rude-hush-up,https://assets.boomkat.com/spree/products/1024695/product/5054289390418.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15521,,2,2,BEAK>,"Live at Zebulon, Los Angeles, April 2nd 2025","BEAK> — Live at Zebulon, Los Angeles, April 2nd 2025",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15522,the-revolving-star-archive-practice-002,3,3,Cities Aviv,The Revolving Star : Archive & Practice 002,Cities Aviv — The Revolving Star : Archive & Practice 002 (Black Iron Gate / BIG Records.),Black Iron Gate / BIG Records.,,,,/products/the-revolving-star-archive-practice-002,https://assets.boomkat.com/spree/products/1027814/product/0840200575133.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15523,private-view,4,4,London Clay,Private View,London Clay — Private View (La Vida Es Un Mus Discos),La Vida Es Un Mus Discos,,,,/products/private-view,https://assets.boomkat.com/spree/products/1021670/product/5056688852603_T10_Image.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15524,grave-new-world,5,5,Nuke Watch,Grave New World,Nuke Watch — Grave New World (Post Present Medium),Post Present Medium,,"Surrealist psych-dub collagists Nuke Watch deftly embrace the dematerialisation and hybridisation of the modern world with a wickedly frayed, personalised sort of chronic tumult knit with wigged-out bass by Otto Willberg, who brings a lysergic fresh vibrancy to their crooked sampler chops - RIYL Spencer Clark, Lagoss, Pekka Airaksinen, John Zorn.
 
-              —
-              Dem Rude / Hush Up
-            
-              (AMAR)",AMAR,,/products/dem-rude-hush-up,https://assets.boomkat.com/spree/products/1024695/product/5054289390418.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-1,liveatzebulonlosangelesapril2nd2025,2,BEAK>,"Live at Zebulon, Los Angeles, April 2nd 2025","BEAK>
+“Chris Hontos and Aaron Anderson do business both as Nuke Watch and as their sampled-based cousins, Beat Detectives. The Detectives...",,/products/grave-new-world,https://assets.boomkat.com/spree/products/1008405/product/784300942252.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15525,pipistrella,6,6,Nicolini,Pipistrella,Nicolini — Pipistrella (South Of North),South Of North,,"Amsterdam’s charmingly playful South of North label shot dancehall-skewed curveballs by key player Nicolini, sluiced from 2024’s ‘Japan Tape’
 
-            —
-            Live at Zebulon, Los Angeles, April 2nd 2025",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-2,the-revolving-star-archive-practice-002,3,Cities Aviv,The Revolving Star : Archive & Practice 002,"Cities Aviv
+Three originals, plus an instrumental, register an instant ace session clocking up the bantam-weight dancehall dub pugilism of ‘Sharp Skin’ with its nimbly severed ragga chat and bubbling drum machine also featured as a sparring, sparky version, beside the Lenky-styled wine of a ‘Chissa’ riddled with wicked vocal motifs, and the moodier ‘Tie It Up’...",,/products/pipistrella,https://assets.boomkat.com/spree/products/975684/product/SON07004.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15526,,7,7,LQ / Midnight Dubs / Pugilist / Kloke,Echo 11 EP - Echo Chamber Sound,LQ / Midnight Dubs / Pugilist / Kloke — Echo 11 EP - Echo Chamber Sound,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15527,,8,8,FaltyDL,By Your Side - Planet Mu,FaltyDL — By Your Side - Planet Mu,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15528,,9,9,Budde & Osti,Budde & Osti's Experimental Playground From The Trash Archives - Acido Records,Budde & Osti — Budde & Osti's Experimental Playground From The Trash Archives - Acido Records,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15529,,10,10,Madteo,NTS Show - 2 hours of unreleased MADTEO HARBIENT productions & MADTEO live from Spread Tokyo for Betamax (2nd hour),Madteo — NTS Show - 2 hours of unreleased MADTEO HARBIENT productions & MADTEO live from Spread Tokyo for Betamax (2nd hour),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15016,sorry-no-silence,11,11,DJ Marcelle / Another Nice Mess,"Sorry, No Silence","DJ Marcelle / Another Nice Mess — Sorry, No Silence (Cortizona)",Cortizona,,"Sorry, No Silence from DJ Marcelle and Another Nice Mess.
 
-              —
-              The Revolving Star : Archive & Practice 002
-            
-              (Black Iron Gate / BIG Records.)",Black Iron Gate / BIG Records.,,/products/the-revolving-star-archive-practice-002,https://assets.boomkat.com/spree/products/1027814/product/0840200575133.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-3,private-view,4,London Clay,Private View,"London Clay
-
-              —
-              Private View
-            
-              (La Vida Es Un Mus Discos)",La Vida Es Un Mus Discos,,/products/private-view,https://assets.boomkat.com/spree/products/1021670/product/5056688852603_T10_Image.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-4,grave-new-world,5,Nuke Watch,Grave New World,"Nuke Watch
-
-              —
-              Grave New World
-            
-              (Post Present Medium)",Post Present Medium,"Surrealist psych-dub collagists Nuke Watch deftly embrace the dematerialisation and hybridisation of the modern world with a wickedly frayed, personalised sort of chronic tumult knit with wigged-out bass by Otto Willberg, who brings a lysergic fresh vibrancy to their crooked sampler chops - RIYL Spencer Clark, Lagoss, Pekka Airaksinen, John Zorn.
-
-“Chris Hontos and Aaron Anderson do business both as Nuke Watch and as their sampled-based cousins, Beat Detectives. The Detectives... more",/products/grave-new-world,https://assets.boomkat.com/spree/products/1008405/product/784300942252.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-5,pipistrella,6,Nicolini,Pipistrella,"Nicolini
-
-              —
-              Pipistrella
-            
-              (South Of North)",South Of North,"Amsterdam’s charmingly playful South of North label shot dancehall-skewed curveballs by key player Nicolini, sluiced from 2024’s ‘Japan Tape’
-
-Three originals, plus an instrumental, register an instant ace session clocking up the bantam-weight dancehall dub pugilism of ‘Sharp Skin’ with its nimbly severed ragga chat and bubbling drum machine also featured as a sparring, sparky version, beside the Lenky-styled wine of a ‘Chissa’ riddled with wicked vocal motifs, and the moodier ‘Tie It Up’... more",/products/pipistrella,https://assets.boomkat.com/spree/products/975684/product/SON07004.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-6,echo11epechochambersound,7,LQ / Midnight Dubs / Pugilist / Kloke,Echo 11 EP - Echo Chamber Sound,"LQ / Midnight Dubs / Pugilist / Kloke
-
-            —
-            Echo 11 EP - Echo Chamber Sound",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-7,byyoursideplanetmu,8,FaltyDL,By Your Side - Planet Mu,"FaltyDL
-
-            —
-            By Your Side - Planet Mu",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-8,buddeostisexperimentalplaygroundfromthetrasharchivesacidorecords,9,Budde & Osti,Budde & Osti's Experimental Playground From The Trash Archives - Acido Records,"Budde & Osti
-
-            —
-            Budde & Osti's Experimental Playground From The Trash Archives - Acido Records",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-9,ntsshow2hoursofunreleasedmadteoharbientproductionsmadteolivefromspreadtokyoforbetamax2ndhour,10,Madteo,NTS Show - 2 hours of unreleased MADTEO HARBIENT productions & MADTEO live from Spread Tokyo for Betamax (2nd hour),"Madteo
-
-            —
-            NTS Show - 2 hours of unreleased MADTEO HARBIENT productions & MADTEO live from Spread Tokyo for Betamax (2nd hour)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-10,sorry-no-silence,11,DJ Marcelle / Another Nice Mess,"Sorry, No Silence","DJ Marcelle / Another Nice Mess
-
-              —
-              Sorry, No Silence
-            
-              (Cortizona)",Cortizona,"Sorry, No Silence from DJ Marcelle and Another Nice Mess.
-
-""'Sorry, No Silence' resonates feelings of global despair over the genocide in Gaza and the moral and political bankruptcy of 'western values'. It does so over a repetitive, militant tribal beat, complete with heavy basslines. The spirits of Mark Stewart, On-U Sound and Muslimgauze loom over the track, but as is always the case with Marcelle, both ‘Live’ and in the studio: she has an authentic style of her own, where playfulness meets courage... more",/products/sorry-no-silence,https://assets.boomkat.com/spree/products/998996/product/a0061209560_10.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-11,i-heard-it-s-a-mess-there-too,12,AESOP ROCK,I Heard It's A Mess There Too,"AESOP ROCK
-
-              —
-              I Heard It's A Mess There Too
-            
-              (Rhymesayers Entertainment)",Rhymesayers Entertainment,,/products/i-heard-it-s-a-mess-there-too,https://assets.boomkat.com/spree/products/1027003/product/826257042750.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-12,faith-elsewhere,13,Kinlaw & Franco Franco,Faith Elsewhere,"Kinlaw & Franco Franco
-
-              —
-              Faith Elsewhere
-            
-              (Drowned By Locals)",Drowned By Locals,"Faith Elsewhere from Kinlaw & Franco Franco, on Drowned By Locals.
+""'Sorry, No Silence' resonates feelings of global despair over the genocide in Gaza and the moral and political bankruptcy of 'western values'. It does so over a repetitive, militant tribal beat, complete with heavy basslines. The spirits of Mark Stewart, On-U Sound and Muslimgauze loom over the track, but as is always the case with Marcelle, both ‘Live’ and in the studio: she has an authentic style of her own, where playfulness meets courage...",,/products/sorry-no-silence,https://assets.boomkat.com/spree/products/998996/product/a0061209560_10.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15530,i-heard-it-s-a-mess-there-too,12,12,AESOP ROCK,I Heard It's A Mess There Too,AESOP ROCK — I Heard It's A Mess There Too (Rhymesayers Entertainment),Rhymesayers Entertainment,,,,/products/i-heard-it-s-a-mess-there-too,https://assets.boomkat.com/spree/products/1027003/product/826257042750.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15093,faith-elsewhere,13,13,Kinlaw & Franco Franco,Faith Elsewhere,Kinlaw & Franco Franco — Faith Elsewhere (Drowned By Locals),Drowned By Locals,,"Faith Elsewhere from Kinlaw & Franco Franco, on Drowned By Locals.
 
  ""Kinlaw & Franco Franco. ATC's original prodigal sons. A two-headed nephilim with an ever-growing tally of near-biblical performances – leaving shook audiences coughing dust for months after. Resurrected for 2025.
 
-Those familiar know their hallowed-dogma – brimming with cyberpunk prophetics, surveillance state paranoia and rusted gothic futurism. Each chilling sermon accompanied by a bespoke blend of crusted... more",/products/faith-elsewhere,https://assets.boomkat.com/spree/products/1009428/product/5050580857582.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-13,remixed-2887fe99-5802-4a59-ab30-70c10f01ba70,14,Bendik Giske,Remixed,"Bendik Giske
+Those familiar know their hallowed-dogma – brimming with cyberpunk prophetics, surveillance state paranoia and rusted gothic futurism. Each chilling sermon accompanied by a bespoke blend of crusted...",,/products/faith-elsewhere,https://assets.boomkat.com/spree/products/1009428/product/5050580857582.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15531,remixed-2887fe99-5802-4a59-ab30-70c10f01ba70,14,14,Bendik Giske,Remixed,Bendik Giske — Remixed (Smalltown Supersound),Smalltown Supersound,,"Bendik Giske's killer Beatrice Dillon-produced 2023 album gets a well-deserved addendum with this suite of all-killer-no-filler reworks from Carmen Villain, aya, Hanne Lippard, Hieroglyphic Being, Wacław Zimpel and Dillon herself. 
 
-              —
-              Remixed
-            
-              (Smalltown Supersound)",Smalltown Supersound,"Bendik Giske's killer Beatrice Dillon-produced 2023 album gets a well-deserved addendum with this suite of all-killer-no-filler reworks from Carmen Villain, aya, Hanne Lippard, Hieroglyphic Being, Wacław Zimpel and Dillon herself. 
+Giske's clearly got his ear to the ground; his last remix record was an invitation for Laurel Halo to put her stamp on 'Cruising', while 2018's 'Adjust EP' roped in Deathprod, Total Freedom, Lotic and Rezzett. Now comes this new LP of remixes and it's one of the best...",,/products/remixed-2887fe99-5802-4a59-ab30-70c10f01ba70,https://assets.boomkat.com/spree/products/1010587/product/7072822444006.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+14654,radio-libertadora,15,15,DJ K,RADIO LIBERTADORA!,DJ K — RADIO LIBERTADORA! (Nyege Nyege Tapes),Nyege Nyege Tapes,,"DJ K started producing music at 17, diving deep into FL Studio tutorials and honing his craft. Now at 24, he’s emerged as one of the most daring and inventive voices in contemporary Brazilian funk. Hailing from Diadema, on the outskirts of São Paulo, he quickly rose to prominence with his creation of bruxaria—a dark, noisy, and psychedelic spin on baile funk that redefines the genre’s boundaries.
 
-Giske's clearly got his ear to the ground; his last remix record was an invitation for Laurel Halo to put her stamp on 'Cruising', while 2018's 'Adjust EP' roped in Deathprod, Total Freedom, Lotic and Rezzett. Now comes this new LP of remixes and it's one of the best... more",/products/remixed-2887fe99-5802-4a59-ab30-70c10f01ba70,https://assets.boomkat.com/spree/products/1010587/product/7072822444006.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-14,radio-libertadora,15,DJ K,RADIO LIBERTADORA!,"DJ K
+Frankly some of the rudest dance music you’ll hear in 2025, ’Radio Libertadora!’ sustains the...",,/products/radio-libertadora,https://assets.boomkat.com/spree/products/999271/product/644134954466.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15532,rescue-at-sw4,16,16,Toru,Rescue at SW4,Toru — Rescue at SW4 (The Trilogy Tapes),The Trilogy Tapes,,"TTT grip Reckless Records don and record collecting heavyweight Toru Yoneyama on a mad cosmic noise mission sparked off with bony dancehall and mutant tekno-electro pulses - think Conrad Schnitzler meets Jeff Mills at Heinrich Mueller’s lab after hours, it’s that wild.
 
-              —
-              RADIO LIBERTADORA!
-            
-              (Nyege Nyege Tapes)",Nyege Nyege Tapes,"DJ K started producing music at 17, diving deep into FL Studio tutorials and honing his craft. Now at 24, he’s emerged as one of the most daring and inventive voices in contemporary Brazilian funk. Hailing from Diadema, on the outskirts of São Paulo, he quickly rose to prominence with his creation of bruxaria—a dark, noisy, and psychedelic spin on baile funk that redefines the genre’s boundaries.
+The 92 minute ‘Rescue at SW4’ is among the best of TTT’s already deadly run of 2025 so far. Toru’s eight trax take all the time needed to work out unpredictable permutations of spiny machine rhythms and rudely activated...",,/products/rescue-at-sw4,https://assets.boomkat.com/spree/products/1004125/product/5050580853560.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15533,asuma-e73e4907-22e8-479d-9b14-ae38b381679a,17,17,Ilpo Vaisanen,Asuma,Ilpo Vaisanen — Asuma (Editions Mego),Editions Mego,,"Maiden vinyl voyage of the first solo excursion by Pan Sonic’s Ilpo Väisänen, newly remastered by Rashad Becker and primed to be filed with Ilpo’s squashed electro-dubs as Liima and Piiri, or his partner’s astringent Ø works, for that matter
 
-Frankly some of the rudest dance music you’ll hear in 2025, ’Radio Libertadora!’ sustains the... more",/products/radio-libertadora,https://assets.boomkat.com/spree/products/999271/product/644134954466.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-15,rescue-at-sw4,16,Toru,Rescue at SW4,"Toru
+‘Asuma’ was first issued on CD in 2001 as the first solo work, proper, by an artist who had helped shape contemporary electronic music in the ‘90s as part of Pan(a)Sonic with Mika Vainio. Whilst his bandmate by then was renowned for his solo work as Ø, Ilpo...",,/products/asuma-e73e4907-22e8-479d-9b14-ae38b381679a,https://assets.boomkat.com/spree/products/983401/product/full-8.jpeg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+14990,la-rat,18,18,La Rat,La Rat,La Rat — La Rat (South Of North),South Of North,,"La Rat come like Madlib’s Quasimoto on a spangled ‘dam bender with their debut skew of rap, beatdown and weirdo sampledelia for the guess-again South of North label, behind border-smudging gear by Monel Palmer, Miradasvacas, Fizzy Veins.
 
-              —
-              Rescue at SW4
-            
-              (The Trilogy Tapes)",The Trilogy Tapes,"TTT grip Reckless Records don and record collecting heavyweight Toru Yoneyama on a mad cosmic noise mission sparked off with bony dancehall and mutant tekno-electro pulses - think Conrad Schnitzler meets Jeff Mills at Heinrich Mueller’s lab after hours, it’s that wild.
+“La Rat steps up to the center circle with a collection of funk and soul-soaked loops and bars, soundtracks for a late night drive through a rainy city. The La Rat aesthetic weaves wider than a drunken cyclist on a busy gracht, delivering ripostes to the...",,/products/la-rat,https://assets.boomkat.com/spree/products/998969/product/SONLP018.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15534,rivers-of-the-red-planet-anniversary-edition,19,19,Max Graef,Rivers of the Red Planet (Anniversary Edition),Max Graef — Rivers of the Red Planet (Anniversary Edition) (Tartelet Records),Tartelet Records,,,,/products/rivers-of-the-red-planet-anniversary-edition,https://assets.boomkat.com/spree/products/1010439/product/4062548124323_T28_Image.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15370,the-fan-dance,20,20,Carrier,The Fan Dance,Carrier — The Fan Dance (Modern Love),Modern Love,,"For Modern Love’s fantasy jukebox series, Equiknoxx captain Gavsborg lends the sickest vox to Carrier’s obsessively modernist steppers production - a masterful twist of low-end futurism that’s a huge tip if yr into Rhythm & Sound, T++, Tricky, Burial, Photek.
 
-The 92 minute ‘Rescue at SW4’ is among the best of TTT’s already deadly run of 2025 so far. Toru’s eight trax take all the time needed to work out unpredictable permutations of spiny machine rhythms and rudely activated... more",/products/rescue-at-sw4,https://assets.boomkat.com/spree/products/1004125/product/5050580853560.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-16,asuma-e73e4907-22e8-479d-9b14-ae38b381679a,17,Ilpo Vaisanen,Asuma,"Ilpo Vaisanen
+Preceded by a reputation as this decade’s leading innovator of dub techno x D&B hybrids, Carrier takes his debut Modern Love bow as an opportunity to fully lean into the dubwise fundamentals that link his variegated but tightly themed work as...",,/products/the-fan-dance,https://assets.boomkat.com/spree/products/1007447/product/LOVE142_distro-preview_1.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+15535,as-above-so-below-ed0fafbd-ba56-427f-8755-259bac7cdadc,21,21,OKO DJ,"As Above, So Below","OKO DJ — As Above, So Below (STROOM)",STROOM,,"Like Massive Attack's 'Mezzanine' if it had been produced by Jean-Claude Vannier, OKO DJ's debut is a spiral of smoked-out voices, tape-dubbed basslines, eccentric percussive vamps, soundsystem-bothering subs and eldritch oscillations - the best STROOM deployment since Voice Actor's debut, no doubt.
 
-              —
-              Asuma
-            
-              (Editions Mego)",Editions Mego,"Maiden vinyl voyage of the first solo excursion by Pan Sonic’s Ilpo Väisänen, newly remastered by Rashad Becker and primed to be filed with Ilpo’s squashed electro-dubs as Liima and Piiri, or his partner’s astringent Ø works, for that matter
-
-‘Asuma’ was first issued on CD in 2001 as the first solo work, proper, by an artist who had helped shape contemporary electronic music in the ‘90s as part of Pan(a)Sonic with Mika Vainio. Whilst his bandmate by then was renowned for his solo work as Ø, Ilpo... more",/products/asuma-e73e4907-22e8-479d-9b14-ae38b381679a,https://assets.boomkat.com/spree/products/983401/product/full-8.jpeg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-17,la-rat,18,La Rat,La Rat,"La Rat
-
-              —
-              La Rat
-            
-              (South Of North)",South Of North,"La Rat come like Madlib’s Quasimoto on a spangled ‘dam bender with their debut skew of rap, beatdown and weirdo sampledelia for the guess-again South of North label, behind border-smudging gear by Monel Palmer, Miradasvacas, Fizzy Veins.
-
-“La Rat steps up to the center circle with a collection of funk and soul-soaked loops and bars, soundtracks for a late night drive through a rainy city. The La Rat aesthetic weaves wider than a drunken cyclist on a busy gracht, delivering ripostes to the... more",/products/la-rat,https://assets.boomkat.com/spree/products/998969/product/SONLP018.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-18,rivers-of-the-red-planet-anniversary-edition,19,Max Graef,"Rivers of the Red Planet 
-            
-              (Tartelet Records)","Max Graef
-
-              —
-              Rivers of the Red Planet (Anniversary Edition)
-            
-              (Tartelet Records)",Anniversary Edition,,/products/rivers-of-the-red-planet-anniversary-edition,https://assets.boomkat.com/spree/products/1010439/product/4062548124323_T28_Image.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-19,the-fan-dance,20,Carrier,The Fan Dance,"Carrier
-
-              —
-              The Fan Dance
-            
-              (Modern Love)",Modern Love,"For Modern Love’s fantasy jukebox series, Equiknoxx captain Gavsborg lends the sickest vox to Carrier’s obsessively modernist steppers production - a masterful twist of low-end futurism that’s a huge tip if yr into Rhythm & Sound, T++, Tricky, Burial, Photek.
-
-Preceded by a reputation as this decade’s leading innovator of dub techno x D&B hybrids, Carrier takes his debut Modern Love bow as an opportunity to fully lean into the dubwise fundamentals that link his variegated but tightly themed work as... more",/products/the-fan-dance,https://assets.boomkat.com/spree/products/1007447/product/LOVE142_distro-preview_1.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
-20,as-above-so-below-ed0fafbd-ba56-427f-8755-259bac7cdadc,21,OKO DJ,"As Above, So Below","OKO DJ
-
-              —
-              As Above, So Below
-            
-              (STROOM)",STROOM,"Like Massive Attack's 'Mezzanine' if it had been produced by Jean-Claude Vannier, OKO DJ's debut is a spiral of smoked-out voices, tape-dubbed basslines, eccentric percussive vamps, soundsystem-bothering subs and eldritch oscillations - the best STROOM deployment since Voice Actor's debut, no doubt.
-
-A digger's digger who's able to balance out her passion for library music, dub, synth-pop and downtempo sounds with an innate understanding of the dancefloor and a parallel thirst for... more",/products/as-above-so-below-ed0fafbd-ba56-427f-8755-259bac7cdadc,https://assets.boomkat.com/spree/products/1022130/product/199538581102.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930
+A digger's digger who's able to balance out her passion for library music, dub, synth-pop and downtempo sounds with an innate understanding of the dancefloor and a parallel thirst for...",,/products/as-above-so-below-ed0fafbd-ba56-427f-8755-259bac7cdadc,https://assets.boomkat.com/spree/products/1022130/product/199538581102.jpg,2930,Annabel Fraser,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2930

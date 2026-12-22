@@ -1,83 +1,31 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,a-sky-cold-as-clay,1,Rory Salter,a sky cold as clay,"Rory Salter
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15131,a-sky-cold-as-clay,1,1,Rory Salter,a sky cold as clay,Rory Salter — a sky cold as clay (Infant Tree),Infant Tree,,"Oozing from London’s experimental underbelly, keen-eared Rory Salter (Malvern Brume, collaborator of Ecka Mordecai) ushers a suite of smudged lower case drone wheezing with uncanny fidelity and marbled by a searching spirit that offers a more oblique, quieter, liminal POV on life in the big smirk, reminding of Graham Lambkin, Mark Harwood, Thought Broadcast.
 
-              —
-              a sky cold as clay
-            
-              (Infant Tree)",Infant Tree,"Oozing from London’s experimental underbelly, keen-eared Rory Salter (Malvern Brume, collaborator of Ecka Mordecai) ushers a suite of smudged lower case drone wheezing with uncanny fidelity and marbled by a searching spirit that offers a more oblique, quieter, liminal POV on life in the big smirk, reminding of Graham Lambkin, Mark Harwood, Thought Broadcast.
-
-“a sky cold as clay is a record of traces, where sounds exist as palimpsests rather than clearly delineated entities. The... more",/products/a-sky-cold-as-clay,https://assets.boomkat.com/spree/products/1032647/product/RorySaskycoldasclaySQimage.jpg_jpg.jpeg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-1,plaguedbythebastard,2,Norman Church,Plagued by the Bastard,"Norman Church
-
-            —
-            Plagued by the Bastard",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-2,listless-intertext,3,fka boursin,Listless Intertext,"fka boursin
-
-              —
-              Listless Intertext
-            
-              (Scissor & Thread)",Scissor & Thread,"Avon’s deep house producer Henry Murray, fka boursin rolls out a beatdown gem on NYC’s Scissor & Thread, teamed with strutting remix by label bosses Frank & Tony.
+“a sky cold as clay is a record of traces, where sounds exist as palimpsests rather than clearly delineated entities. The...",,/products/a-sky-cold-as-clay,https://assets.boomkat.com/spree/products/1032647/product/RorySaskycoldasclaySQimage.jpg_jpg.jpeg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15132,,2,2,Norman Church,Plagued by the Bastard,Norman Church — Plagued by the Bastard,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15133,listless-intertext,3,3,fka boursin,Listless Intertext,fka boursin — Listless Intertext (Scissor & Thread),Scissor & Thread,,"Avon’s deep house producer Henry Murray, fka boursin rolls out a beatdown gem on NYC’s Scissor & Thread, teamed with strutting remix by label bosses Frank & Tony.
 
 ‘Listless Intertext’ flows forth from a pair of 12”s for local Bristol labels Few & Far Between and Accidental Meetings, and a delicious Berceuse Heroique mixtape, to explore a typically widescreen yet intimate sound on the calmer peripheries of deep house and beatdown.
 
-It feels to our ears like Terre Thaemlitz finding a... more",/products/listless-intertext,https://assets.boomkat.com/spree/products/1007049/product/SATLTD007.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-3,archenfield,4,U.,Archenfield,"U.
+It feels to our ears like Terre Thaemlitz finding a...",,/products/listless-intertext,https://assets.boomkat.com/spree/products/1007049/product/SATLTD007.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15134,archenfield,4,4,U.,Archenfield,U. — Archenfield (Lex Records),Lex Records,,"U gently rustles olde Albion’s bush of ghosts to harvest folkloric spirits in a patchwork collage woven with film, TV and Youtube samples on a hauntological, noumenal loom - think The Caretaker, Stone Circle Sampler, Laura Cannell, Mark Leckey, Lucy Duncombe
 
-              —
-              Archenfield
-            
-              (Lex Records)",Lex Records,"U gently rustles olde Albion’s bush of ghosts to harvest folkloric spirits in a patchwork collage woven with film, TV and Youtube samples on a hauntological, noumenal loom - think The Caretaker, Stone Circle Sampler, Laura Cannell, Mark Leckey, Lucy Duncombe
+Nearly 10 years since his sampledelic debut album ‘Vienna Orchestra’ (Where To Now?, 2016), U has maintained a veil of enigma over their music as it moves elegantly and rudely between the ‘floor and more fanciful flights of...",,/products/archenfield,https://assets.boomkat.com/spree/products/1014468/product/U_Archenfield_Cover_lowerqual.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15135,,5,5,A Happy Return,Hamewith,A Happy Return — Hamewith,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15136,,6,6,Magnus Gransberg & Skogen,The Willow Bends and So Do I,Magnus Gransberg & Skogen — The Willow Bends and So Do I,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+14709,rage-love-strange-love,7,7,Ugnė Uma,Rage Love Strange Love / Someone Call Donna,Ugnė Uma — Rage Love Strange Love / Someone Call Donna (Somewhere Press),Somewhere Press,,"Somewhere Press unveil the smouldering label debut of Ugnė Uma, a fleshy double A that marries smoked-out vocals with blunted drum machine loops x jazz piano - a perfect companion to recent melters from Eliana Glass, Emer, False Aralia, Salenta + Topu.
 
-Nearly 10 years since his sampledelic debut album ‘Vienna Orchestra’ (Where To Now?, 2016), U has maintained a veil of enigma over their music as it moves elegantly and rudely between the ‘floor and more fanciful flights of... more",/products/archenfield,https://assets.boomkat.com/spree/products/1014468/product/U_Archenfield_Cover_lowerqual.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-4,hamewith,5,A Happy Return,Hamewith,"A Happy Return
+A product of Lithuania's underground jazz and folk scenes who’s also dabbled with experimental poetry, Uma has previously been spotted working with Sam Gendel, though this is her solo debut, proper. It’s a gorgeous, fully memorable...",,/products/rage-love-strange-love,https://assets.boomkat.com/spree/products/1024147/product/SP07_Cover.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15137,chamber-music-12dc5b05-0e3f-4d0d-ad6d-a673109b401d,8,8,Esse Pi Enne,Chamber Music,Esse Pi Enne — Chamber Music (All Night Flight),All Night Flight,,"Faded, strung-out DIY bedsit-chamber whimsy by a Turin-based spectre, shades away from Rat Heart’s most indulgent whimpers, The Fall grog, and Graham Lambkin's sputter.
 
-            —
-            Hamewith",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-5,thewillowbendsandsodoi,6,Magnus Gransberg & Skogen,The Willow Bends and So Do I,"Magnus Gransberg & Skogen
+“Mysterious transmissions from Turinese dilettante Esse Pi Enne. Turin is a city of crumbing facades and fading surfaces. A memorial to regal splendour and industrial boom. Behind every door is a different world. Pass through a grand double-door in the southern part of the city into a quiet courtyard, through into a...",,/products/chamber-music-12dc5b05-0e3f-4d0d-ad6d-a673109b401d,https://assets.boomkat.com/spree/products/1032646/product/ANF008_front_JPG.jpeg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+14870,,9,9,Torso,Faces,Torso — Faces,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+15138,guu-ed73f2f3-d6d0-4884-a98c-f844fb4cb755,10,10,Guu,Guu,Guu — Guu (Tax Free Records),Tax Free Records,,"Guu gather Berlin pals on Tax Free Records for a groggy session of grooving backyard free jazz and skewed fourth world-type improvisations.
 
-            —
-            The Willow Bends and So Do I",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-6,rage-love-strange-love,7,Ugnė Uma,Rage Love Strange Love / Someone Call Donna,"Ugnė Uma
+This one goes right down the rabbit hole in 11 mostly vignette-scale snapshots of their ritualistic practice, bringing what sounds like a kitchen-worth of pots, pans and crockery to the table, along with woodwind, synths, and strings. It feels unbuckled, free, but hingeing to a thread of puttering percussive logic that keeps it on course to particular 2nd half...",,/products/guu-ed73f2f3-d6d0-4884-a98c-f844fb4cb755,https://assets.boomkat.com/spree/products/1014414/product/a3727487745_10.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+14841,things-gone-and-things-here-still,11,11,Mister Water Wet,Things Gone and Things Here Still,Mister Water Wet — Things Gone and Things Here Still (Soda Gong),Soda Gong,,"Influential node of the West Mineral Ltd. microcosm, Iggy Romeu aka Mister Water Wet allows his distinct electro-acoustic style to sprawl lusher than ever on a 5th solo suite benefiting from instrumental touches by Memotone, Ben Bondy, K. Freund, and more, incurring post-rock, folk and jazz terrain of Tortoise, Vincent Gallo, Scott Herren.
 
-              —
-              Rage Love Strange Love / Someone Call Donna
-            
-              (Somewhere Press)",Somewhere Press,"Somewhere Press unveil the smouldering label debut of Ugnė Uma, a fleshy double A that marries smoked-out vocals with blunted drum machine loops x jazz piano - a perfect companion to recent melters from Eliana Glass, Emer, False Aralia, Salenta + Topu.
+“Mister Water Wet returns to Soda Gong with ""Things Gone and Things Here Still,"" an album that radically expands the project’s purview while preserving...",,/products/things-gone-and-things-here-still,https://assets.boomkat.com/spree/products/1028889/product/880918275130.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+14622,rhythm-immortal,12,12,Carrier,Rhythm Immortal,Carrier — Rhythm Immortal (Modern Love),Modern Love,,"Carrier’s debut album features eight elegantly rude arrangements that dance in negative space between Photek’s frictional syncopations, Rhythm & Sound’s dubwise minimalism and Torsten Pröfrock’s fractured dynamics, bolstered on two tracks by contributions from Voice Actor & Memotone, summoning a noirish, jazzier frisson to his signature metrics and temporalities.
 
-A product of Lithuania's underground jazz and folk scenes who’s also dabbled with experimental poetry, Uma has previously been spotted working with Sam Gendel, though this is her solo debut, proper. It’s a gorgeous, fully memorable... more",/products/rage-love-strange-love,https://assets.boomkat.com/spree/products/1024147/product/SP07_Cover.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-7,chamber-music-12dc5b05-0e3f-4d0d-ad6d-a673109b401d,8,Esse Pi Enne,Chamber Music,"Esse Pi Enne
-
-              —
-              Chamber Music
-            
-              (All Night Flight)",All Night Flight,"Faded, strung-out DIY bedsit-chamber whimsy by a Turin-based spectre, shades away from Rat Heart’s most indulgent whimpers, The Fall grog, and Graham Lambkin's sputter.
-
-“Mysterious transmissions from Turinese dilettante Esse Pi Enne. Turin is a city of crumbing facades and fading surfaces. A memorial to regal splendour and industrial boom. Behind every door is a different world. Pass through a grand double-door in the southern part of the city into a quiet courtyard, through into a... more",/products/chamber-music-12dc5b05-0e3f-4d0d-ad6d-a673109b401d,https://assets.boomkat.com/spree/products/1032646/product/ANF008_front_JPG.jpeg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-8,faces,9,Torso,Faces,"Torso
-
-            —
-            Faces",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-9,guu-ed73f2f3-d6d0-4884-a98c-f844fb4cb755,10,Guu,Guu,"Guu
-
-              —
-              Guu
-            
-              (Tax Free Records)",Tax Free Records,"Guu gather Berlin pals on Tax Free Records for a groggy session of grooving backyard free jazz and skewed fourth world-type improvisations.
-
-This one goes right down the rabbit hole in 11 mostly vignette-scale snapshots of their ritualistic practice, bringing what sounds like a kitchen-worth of pots, pans and crockery to the table, along with woodwind, synths, and strings. It feels unbuckled, free, but hingeing to a thread of puttering percussive logic that keeps it on course to particular 2nd half... more",/products/guu-ed73f2f3-d6d0-4884-a98c-f844fb4cb755,https://assets.boomkat.com/spree/products/1014414/product/a3727487745_10.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-10,things-gone-and-things-here-still,11,Mister Water Wet,Things Gone and Things Here Still,"Mister Water Wet
-
-              —
-              Things Gone and Things Here Still
-            
-              (Soda Gong)",Soda Gong,"Influential node of the West Mineral Ltd. microcosm, Iggy Romeu aka Mister Water Wet allows his distinct electro-acoustic style to sprawl lusher than ever on a 5th solo suite benefiting from instrumental touches by Memotone, Ben Bondy, K. Freund, and more, incurring post-rock, folk and jazz terrain of Tortoise, Vincent Gallo, Scott Herren.
-
-“Mister Water Wet returns to Soda Gong with ""Things Gone and Things Here Still,"" an album that radically expands the project’s purview while preserving... more",/products/things-gone-and-things-here-still,https://assets.boomkat.com/spree/products/1028889/product/880918275130.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
-11,rhythm-immortal,12,Carrier,Rhythm Immortal,"Carrier
-
-              —
-              Rhythm Immortal
-            
-              (Modern Love)",Modern Love,"Carrier’s debut album features eight elegantly rude arrangements that dance in negative space between Photek’s frictional syncopations, Rhythm & Sound’s dubwise minimalism and Torsten Pröfrock’s fractured dynamics, bolstered on two tracks by contributions from Voice Actor & Memotone, summoning a noirish, jazzier frisson to his signature metrics and temporalities.
-
-Since hard-snagging our ears and feet in 2023 with 12”s for FELT and his own eponymous label, Guy Brewer’s Carrier has... more",/products/rhythm-immortal,https://assets.boomkat.com/spree/products/1011429/product/carrier_sticker.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890
+Since hard-snagging our ears and feet in 2023 with 12”s for FELT and his own eponymous label, Guy Brewer’s Carrier has...",,/products/rhythm-immortal,https://assets.boomkat.com/spree/products/1011429/product/carrier_sticker.jpg,2890,Memotone,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2890

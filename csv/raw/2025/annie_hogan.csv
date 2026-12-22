@@ -1,57 +1,19 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,halt,1,Foetus,HALT,"Foetus
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+15197,,1,1,Foetus,HALT,Foetus — HALT,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+14637,defensive-acoustics,2,2,AICHER,Defensive Acoustics,AICHER — Defensive Acoustics (Downwards),Downwards,,"Colossal industrial minimalism from Downwards on a sick debut album from AICHER who deploy sheet-metal percussion and immense bass weight like some ice-cold collab between Valentina Magaletti, Emptyset and Einstürzende Neubauten, captured in an abandoned warehouse in graphic monochrome.
 
-            —
-            HALT",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-1,defensive-acoustics,2,AICHER,Defensive Acoustics,"AICHER
+AICHER is the work of longtime label veteran Liam Andrews (My Disco, EROS), with additional production from his My Disco spar Rohan Rebeiro - an experimental percussionist and...",,/products/defensive-acoustics,https://assets.boomkat.com/spree/products/1026666/product/Cover.jpg,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15198,clear-vortex-chamber,3,3,MICROCORPS,Clear Vortex Chamber,MICROCORPS — Clear Vortex Chamber (Downwards),Downwards,,"Downwards catch Alexander Tucker in metamorphosis from psych folk to techgnostic bard, aided by notable guests - Justin K Broadrick, Regis, Phew, Karl D’Silva, JJOWDY and Elvin Brandhi - in a quest for disordered convention and new thrills.
 
-              —
-              Defensive Acoustics
-            
-              (Downwards)",Downwards,"Colossal industrial minimalism from Downwards on a sick debut album from AICHER who deploy sheet-metal percussion and immense bass weight like some ice-cold collab between Valentina Magaletti, Emptyset and Einstürzende Neubauten, captured in an abandoned warehouse in graphic monochrome.
-
-AICHER is the work of longtime label veteran Liam Andrews (My Disco, EROS), with additional production from his My Disco spar Rohan Rebeiro - an experimental percussionist and... more",/products/defensive-acoustics,https://assets.boomkat.com/spree/products/1026666/product/Cover.jpg,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-2,clear-vortex-chamber,3,MICROCORPS,Clear Vortex Chamber,"MICROCORPS
-
-              —
-              Clear Vortex Chamber
-            
-              (Downwards)",Downwards,"Downwards catch Alexander Tucker in metamorphosis from psych folk to techgnostic bard, aided by notable guests - Justin K Broadrick, Regis, Phew, Karl D’Silva, JJOWDY and Elvin Brandhi - in a quest for disordered convention and new thrills.
-
-One up to Tucker’s outings for Alter and The Tapeworm, and spiritual successor to his NONEXISTANT trio on Downwards, ‘Clear Vortex Chamber’ is an enigmatic take on the brownfield edgelands where the eldritch intersects electronic heck... more",/products/clear-vortex-chamber,https://assets.boomkat.com/spree/products/1004951/product/DNSMC01_distribution_preview.jpg,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-3,deathnotes,4,Death Disco,Death Notes,"Death Disco
-
-            —
-            Death Notes",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-4,threeblacknightsoflittleblackbites,5,Marc and the Mambas,Three Black Nights Of Little Black Bites,"Marc and the Mambas
-
-            —
-            Three Black Nights Of Little Black Bites",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-5,liveintokyo1986,6,Nico,Live In Tokyo 1986,"Nico
-
-            —
-            Live In Tokyo 1986",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-6,wingsofdesiresoundtrack,7,"Jurgen Knieper + Nick Cave & TBS, Laurie Anderson, Crime and the City Solution etc",Wings Of Desire Soundtrack,"Jurgen Knieper + Nick Cave & TBS, Laurie Anderson, Crime and the City Solution etc
-
-            —
-            Wings Of Desire Soundtrack",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-7,juju,8,Siouxsie and the Banshees,Juju,"Siouxsie and the Banshees
-
-            —
-            Juju",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-8,the-serpent-s-egg,9,DEAD CAN DANCE,"The Serpent's Egg 
-            
-              (4AD)","DEAD CAN DANCE
-
-              —
-              The Serpent's Egg (Remastered)
-            
-              (4AD)",Remastered,"A classic from Dead Can Dance, reissued on Vinyl.
+One up to Tucker’s outings for Alter and The Tapeworm, and spiritual successor to his NONEXISTANT trio on Downwards, ‘Clear Vortex Chamber’ is an enigmatic take on the brownfield edgelands where the eldritch intersects electronic heck...",,/products/clear-vortex-chamber,https://assets.boomkat.com/spree/products/1004951/product/DNSMC01_distribution_preview.jpg,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15199,,4,4,Death Disco,Death Notes,Death Disco — Death Notes,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15200,,5,5,Marc and the Mambas,Three Black Nights Of Little Black Bites,Marc and the Mambas — Three Black Nights Of Little Black Bites,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15201,,6,6,Nico,Live In Tokyo 1986,Nico — Live In Tokyo 1986,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15202,,7,7,"Jurgen Knieper + Nick Cave & TBS, Laurie Anderson, Crime and the City Solution etc",Wings Of Desire Soundtrack,"Jurgen Knieper + Nick Cave & TBS, Laurie Anderson, Crime and the City Solution etc — Wings Of Desire Soundtrack",,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15203,,8,8,Siouxsie and the Banshees,Juju,Siouxsie and the Banshees — Juju,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15204,the-serpent-s-egg,9,9,DEAD CAN DANCE,The Serpent's Egg (Remastered),DEAD CAN DANCE — The Serpent's Egg (Remastered) (4AD),4AD,,"A classic from Dead Can Dance, reissued on Vinyl.
 
 ""Dead Can Dance’s fourth album, ‘The Serpent’s Egg’ (1988), came during a prolific period for the band, being released just four years after their debut. It was also the first they made at their own studio which, according to Brendan Perry, allowed them to continue to grow in “their own self-proclaimed direction.”
 
-A minimal yet rather grandiose record which includes fan favourites ‘The Host Of Seraphim’ and ‘Ullyses’, ‘The Serpent’s Egg’ is a... more",/products/the-serpent-s-egg,https://assets.boomkat.com/spree/products/413275/product/652637270969_T679846060054.jpg,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
-9,belowthesalt,10,Steeleye Span,Below The Salt,"Steeleye Span
-
-            —
-            Below The Salt",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+A minimal yet rather grandiose record which includes fan favourites ‘The Host Of Seraphim’ and ‘Ullyses’, ‘The Serpent’s Egg’ is a...",,/products/the-serpent-s-egg,https://assets.boomkat.com/spree/products/413275/product/652637270969_T679846060054.jpg,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897
+15205,,10,10,Steeleye Span,Below The Salt,Steeleye Span — Below The Salt,,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,2897,ANNIE HOGAN,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/2897

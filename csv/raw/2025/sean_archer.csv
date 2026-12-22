@@ -1,83 +1,29 @@
-,item_id,rank,artist,release,title_full,label,description,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
-0,inkandoilhighroom,1,Storefront Church,ink and oil (High room),"Storefront Church
+item_id,shop_item_id,position,rank,artist,release,title_full,label,genre,description,curator_comment,boomkat_url,img_url,chart_id,chart_curator,chart_year,chart_url
+16644,,1,1,Storefront Church,ink and oil (High room),Storefront Church — ink and oil (High room),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+16645,,2,2,Rude Films,Rude Films (Rude Films),Rude Films — Rude Films (Rude Films),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+15224,songs-for-nothing,3,3,Olan Monk,Songs for Nothing,Olan Monk — Songs for Nothing (AD 93),AD 93,,"Finally following up 2021's low-key classic 'Auto Life', and that genius Princ€ss album, Olan Monk retraces their roots on 'Songs for Nothing', heading home to Ireland's west coast to record their darkest, dreamiest set yet, with help from another rumoured Princ€ss alum, Maria Somerville.
 
-            —
-            ink and oil (High room)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-1,rudefilmsrudefilms,2,Rude Films,Rude Films (Rude Films),"Rude Films
+On 'Auto Life', Monk sounded as if they'd stepped into the shoes of Visage's Steve Strange or Ultravoxx's John Foxx, and crafted an examination of fame or stardom that was wrenched from another age, a...",,/products/songs-for-nothing,https://assets.boomkat.com/spree/products/1006613/product/4062548116373_T11_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+16646,metanoia-f132a696-43e6-426b-ba9a-8fb3019f0f56,4,4,Adele Dazeem,Metanoia,Adele Dazeem — Metanoia (Sonic Cathedral),Sonic Cathedral,,"If you've ever wondered what Catherine Wheel's first couple of albums and the Slowdive discography would sound like if it was played back thru Martin Hannett's studio rig, 'Metanoia' provides a pretty solid answer.
 
-            —
-            Rude Films (Rude Films)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-2,songs-for-nothing,3,Olan Monk,Songs for Nothing,"Olan Monk
+Put together in East London in 2020 by singer-guitarist Charlie Hearl, bassist Philippe O’Connor and drummer Frank Andrews, Adele Dazeem list plenty of influences - most of which can be ignored. Their debut EP is drenched, dare we say drowned, in reverb; it's classic shoegaze...",,/products/metanoia-f132a696-43e6-426b-ba9a-8fb3019f0f56,https://assets.boomkat.com/spree/products/1011045/product/5056688851415_T5_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+15977,2t2,5,5,Cosey Fanni Tutti,2t2,Cosey Fanni Tutti — 2t2 (Conspiracy International),Conspiracy International,,"On her starkly absorbing 3rd solo album, proper, Industrial music’s grand dame imparts wisdom accrued during a singular, half-century career spanning work in duo with Chris Carter and crucial roles in the legendary groups COUM Transmissions and Throbbing Gristle.
 
-              —
-              Songs for Nothing
-            
-              (AD 93)",AD 93,"Finally following up 2021's low-key classic 'Auto Life', and that genius Princ€ss album, Olan Monk retraces their roots on 'Songs for Nothing', heading home to Ireland's west coast to record their darkest, dreamiest set yet, with help from another rumoured Princ€ss alum, Maria Somerville.
+Sharing strands of DNA with Cosey’s soundtrack to a Delia Derbyshire docudrama, as well as themes that lead directly from 2019 solo side ’Tutti’, the expansive arrangements of ‘2t2’ continue to frame Cosey Fanni Tutti...",,/products/2t2,https://assets.boomkat.com/spree/products/985945/product/A10341T000009JMPBD_T115381870310054.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+16647,,6,6,Maruja,Tir na nOg (Music for Nations),Maruja — Tir na nOg (Music for Nations),,,,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+16648,altogether-stranger,7,7,Lael Neale,Altogether Stranger,Lael Neale — Altogether Stranger (Sub Pop Records),Sub Pop Records,,,,/products/altogether-stranger,https://assets.boomkat.com/spree/products/974971/product/098787165760_T10_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+14616,luster-9a5a88e0-5e29-471a-913d-a3182f843b78,8,8,Maria Somerville,Luster,Maria Somerville — Luster (4AD),4AD,,"Maria Somerville fully asserts her status as one of the era's most promising nu-gazers on her 4AD debut full-length, emulsifying Cocteaus-y guitar washes with gauzy ambient textures, reverb-soaked vocals and oily, slowcore rhythms. Utterly heart-melting gear - RIYL Mazzy Star, Jonnine, Hilary Woods, Princ€ss.
 
-On 'Auto Life', Monk sounded as if they'd stepped into the shoes of Visage's Steve Strange or Ultravoxx's John Foxx, and crafted an examination of fame or stardom that was wrenched from another age, a... more",/products/songs-for-nothing,https://assets.boomkat.com/spree/products/1006613/product/4062548116373_T11_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-3,metanoia-f132a696-43e6-426b-ba9a-8fb3019f0f56,4,Adele Dazeem,Metanoia,"Adele Dazeem
+We had a pretty good indication that 'Luster' was gonna be special; Somerville's early albums - 2018's 'The Man Called Stone In My Shoe' and 2019's 'All My People' - revealed a rare...",,/products/luster-9a5a88e0-5e29-471a-913d-a3182f843b78,https://assets.boomkat.com/spree/products/991942/product/Maria-Somerville_sticker.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+14666,unterhaltungen-mit-larven-und-uberresten,9,9,Läuten der Seele,Unterhaltungen mit Larven und Überresten,Läuten der Seele — Unterhaltungen mit Larven und Überresten (World Of Echo),World Of Echo,,"Joined by Nový Svět's Jota Solo, Christian Schoppik fleshes out his impressionistic collage of crackly, cinematic samples with surreal Deutsche spoken word and sung passages - it's his best full-length yet, and essential listening if yr into anything from Wolfgang Voigt/GAS and Mapstation to Romance and Black To Comm.
 
-              —
-              Metanoia
-            
-              (Sonic Cathedral)",Sonic Cathedral,"If you've ever wondered what Catherine Wheel's first couple of albums and the Slowdive discography would sound like if it was played back thru Martin Hannett's studio rig, 'Metanoia' provides a pretty solid answer.
+Over the course of his last few Läuten der Seele albums, Schoppik has raked through German cultural history, sculpting a broadly Bavarian take on hauntology with...",,/products/unterhaltungen-mit-larven-und-uberresten,https://assets.boomkat.com/spree/products/1012089/product/L%C3%83%C2%A4uten_der_Seele_-_Unterhaltungen_mit_Larven_und_%C3%83%C2%9Cberresten.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+14971,ost-4c2f341e-cf29-4ccb-9c2b-8602229fb300,10,10,Big Brave,OST,Big Brave — OST (Thrill Jockey),Thrill Jockey,,"This one's a surprise. Montréal outfit BIG|BRAVE's ninth album probably won't impress fans of its symphonic predecessor, but its muted bass rumbles, electroacoustic drones and organ swirls have us completely floored.
 
-Put together in East London in 2020 by singer-guitarist Charlie Hearl, bassist Philippe O’Connor and drummer Frank Andrews, Adele Dazeem list plenty of influences - most of which can be ignored. Their debut EP is drenched, dare we say drowned, in reverb; it's classic shoegaze... more",/products/metanoia-f132a696-43e6-426b-ba9a-8fb3019f0f56,https://assets.boomkat.com/spree/products/1011045/product/5056688851415_T5_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-4,2t2,5,Cosey Fanni Tutti,2t2,"Cosey Fanni Tutti
+The ""score for film that has yet to be created"" concept rarely hits. But although BIG|BRAVE entered the studio with only the barest idea of what they were gonna do (they didn't want to use their standard band instruments, and had to improvise within set parameters), they...",,/products/ost-4c2f341e-cf29-4ccb-9c2b-8602229fb300,https://assets.boomkat.com/spree/products/981758/product/790377062366_T9_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+15146,45-pounds-754dbb14-765a-449e-9dfd-97310495592f,11,11,YHWH Nailgun,45 Pounds,YHWH Nailgun — 45 Pounds (AD 93),AD 93,,"NYC-based experimental rock quartet YHWH Nailgun chuck it all at the wall on their synapse-bursting debut full-length, condensing prog musicality, math rock technicality and basement noise eccentricity into sub two-minute stop-start micro-epics. RIYL Battles, Still House Plants, Gilla Band or Deerhoof.
 
-              —
-              2t2
-            
-              (Conspiracy International)",Conspiracy International,"On her starkly absorbing 3rd solo album, proper, Industrial music’s grand dame imparts wisdom accrued during a singular, half-century career spanning work in duo with Chris Carter and crucial roles in the legendary groups COUM Transmissions and Throbbing Gristle.
+It might weigh in at just over 20 minutes, but there's really nothing light about '45 Pounds'. In ten tracks, YHWH Nailgun dart across the avant rock spectrum, bolting lithe, hyperactive...",,/products/45-pounds-754dbb14-765a-449e-9dfd-97310495592f,https://assets.boomkat.com/spree/products/971895/product/4062548108026_T11_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+16649,a-profound-non-event,12,12,Daily Toll,A Profound Non-Event,Daily Toll — A Profound Non-Event (TOUGH LOVE),TOUGH LOVE,,"A Profound Non-Event is the debut album from Sydney-based three piece Daily Toll.
 
-Sharing strands of DNA with Cosey’s soundtrack to a Delia Derbyshire docudrama, as well as themes that lead directly from 2019 solo side ’Tutti’, the expansive arrangements of ‘2t2’ continue to frame Cosey Fanni Tutti... more",/products/2t2,https://assets.boomkat.com/spree/products/985945/product/A10341T000009JMPBD_T115381870310054.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-5,tirnanogmusicfornations,6,Maruja,Tir na nOg (Music for Nations),"Maruja
-
-            —
-            Tir na nOg (Music for Nations)",,,,https://boomkat.com/assets/missing-image-ff66121553d0b6715416d6811c4ce4e0a66c91fabaf17e923f8741023340e44f.png,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-6,altogether-stranger,7,Lael Neale,Altogether Stranger,"Lael Neale
-
-              —
-              Altogether Stranger
-            
-              (Sub Pop Records)",Sub Pop Records,,/products/altogether-stranger,https://assets.boomkat.com/spree/products/974971/product/098787165760_T10_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-7,luster-9a5a88e0-5e29-471a-913d-a3182f843b78,8,Maria Somerville,Luster,"Maria Somerville
-
-              —
-              Luster
-            
-              (4AD)",4AD,"Maria Somerville fully asserts her status as one of the era's most promising nu-gazers on her 4AD debut full-length, emulsifying Cocteaus-y guitar washes with gauzy ambient textures, reverb-soaked vocals and oily, slowcore rhythms. Utterly heart-melting gear - RIYL Mazzy Star, Jonnine, Hilary Woods, Princ€ss.
-
-We had a pretty good indication that 'Luster' was gonna be special; Somerville's early albums - 2018's 'The Man Called Stone In My Shoe' and 2019's 'All My People' - revealed a rare... more",/products/luster-9a5a88e0-5e29-471a-913d-a3182f843b78,https://assets.boomkat.com/spree/products/991942/product/Maria-Somerville_sticker.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-8,unterhaltungen-mit-larven-und-uberresten,9,Läuten der Seele,Unterhaltungen mit Larven und Überresten,"Läuten der Seele
-
-              —
-              Unterhaltungen mit Larven und Überresten
-            
-              (World Of Echo)",World Of Echo,"Joined by Nový Svět's Jota Solo, Christian Schoppik fleshes out his impressionistic collage of crackly, cinematic samples with surreal Deutsche spoken word and sung passages - it's his best full-length yet, and essential listening if yr into anything from Wolfgang Voigt/GAS and Mapstation to Romance and Black To Comm.
-
-Over the course of his last few Läuten der Seele albums, Schoppik has raked through German cultural history, sculpting a broadly Bavarian take on hauntology with... more",/products/unterhaltungen-mit-larven-und-uberresten,https://assets.boomkat.com/spree/products/1012089/product/L%C3%83%C2%A4uten_der_Seele_-_Unterhaltungen_mit_Larven_und_%C3%83%C2%9Cberresten.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-9,ost-4c2f341e-cf29-4ccb-9c2b-8602229fb300,10,Big Brave,OST,"Big Brave
-
-              —
-              OST
-            
-              (Thrill Jockey)",Thrill Jockey,"This one's a surprise. Montréal outfit BIG|BRAVE's ninth album probably won't impress fans of its symphonic predecessor, but its muted bass rumbles, electroacoustic drones and organ swirls have us completely floored.
-
-The ""score for film that has yet to be created"" concept rarely hits. But although BIG|BRAVE entered the studio with only the barest idea of what they were gonna do (they didn't want to use their standard band instruments, and had to improvise within set parameters), they... more",/products/ost-4c2f341e-cf29-4ccb-9c2b-8602229fb300,https://assets.boomkat.com/spree/products/981758/product/790377062366_T9_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-10,45-pounds-754dbb14-765a-449e-9dfd-97310495592f,11,YHWH Nailgun,45 Pounds,"YHWH Nailgun
-
-              —
-              45 Pounds
-            
-              (AD 93)",AD 93,"NYC-based experimental rock quartet YHWH Nailgun chuck it all at the wall on their synapse-bursting debut full-length, condensing prog musicality, math rock technicality and basement noise eccentricity into sub two-minute stop-start micro-epics. RIYL Battles, Still House Plants, Gilla Band or Deerhoof.
-
-It might weigh in at just over 20 minutes, but there's really nothing light about '45 Pounds'. In ten tracks, YHWH Nailgun dart across the avant rock spectrum, bolting lithe, hyperactive... more",/products/45-pounds-754dbb14-765a-449e-9dfd-97310495592f,https://assets.boomkat.com/spree/products/971895/product/4062548108026_T11_Image.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
-11,a-profound-non-event,12,Daily Toll,A Profound Non-Event,"Daily Toll
-
-              —
-              A Profound Non-Event
-            
-              (TOUGH LOVE)",TOUGH LOVE,"A Profound Non-Event is the debut album from Sydney-based three piece Daily Toll.
-
-""A Profound Non-Event comprises 11 songs traversing three years of forged friendships, collaborative experimentation and a shared love of growing through words and song. Initially the project of self taught musician, poet & artist Kata Szász-Komlós(they/them) and Jasper Craig-Adams(he/him), and expended to a three piece with the more recent addition of friend Tom Stephens(he/him), Daily Toll... more",/products/a-profound-non-event,https://assets.boomkat.com/spree/products/1006252/product/Daily_Toll_-_A_Profound_Non-Event.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
+""A Profound Non-Event comprises 11 songs traversing three years of forged friendships, collaborative experimentation and a shared love of growing through words and song. Initially the project of self taught musician, poet & artist Kata Szász-Komlós(they/them) and Jasper Craig-Adams(he/him), and expended to a three piece with the more recent addition of friend Tom Stephens(he/him), Daily Toll...",,/products/a-profound-non-event,https://assets.boomkat.com/spree/products/1006252/product/Daily_Toll_-_A_Profound_Non-Event.jpg,3072,Sean Archer,2025,https://boomkat.com/charts/boomkat-end-of-year-charts-2025/3072
