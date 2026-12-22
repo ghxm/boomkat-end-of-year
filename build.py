@@ -13,7 +13,7 @@ from parsing import HTML_FOLDER, INDEX_URL, html_file, parse_index, parse_chart,
 
 
 def norm(text):
-    return ' '.join(text.casefold().split()) if text is not None else ''
+    return '' if pd.isna(text) else ' '.join(text.casefold().split())
 
 
 def read_pages():
