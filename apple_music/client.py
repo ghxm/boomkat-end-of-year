@@ -37,11 +37,19 @@ class AppleMusic:
             'Music-User-Token': os.environ['APPLE_MUSIC_USER_TOKEN'],
         })
         self.folders = {}
+        self.listings = {}
         self.storefront = self.get('/v1/me/storefront')['data'][0]['id']
 
     def request(self, method, path, retry, **kwargs):
         for attempt in range(ATTEMPTS):
-            r = self.http.request(method, path, **kwargs)
+            try:
+                r = self.http.request(method, path, **kwargs)
+            except httpx.TransportError:
+                # dropped connection or timeout: only lookups are safe to repeat
+                if method != 'GET' or attempt == ATTEMPTS - 1:
+                    raise
+                time.sleep(2 ** attempt)
+                continue
             if r.status_code not in retry or attempt == ATTEMPTS - 1:
                 break
             time.sleep(2 ** attempt)
@@ -104,6 +112,13 @@ class AppleMusic:
             parent = self.post('/v1/me/library/playlist-folders', body)['data'][0]['id']
         self.folders[path] = parent
         return parent
+
+    def playlists_in(self, folder_id):
+        # name -> id of the playlists in a folder, as listed when first asked
+        if folder_id not in self.listings:
+            children = self.get_all(f'/v1/me/library/playlist-folders/{folder_id}/children')
+            self.listings[folder_id] = {c['attributes']['name']: c['id'] for c in children if c['type'] == 'library-playlists'}
+        return self.listings[folder_id]
 
     def create_playlist(self, name, description, folder_id):
         # public playlist: shown on the Apple Music profile and in search

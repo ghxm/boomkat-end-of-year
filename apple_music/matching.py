@@ -17,6 +17,8 @@ VERSION_WORDS = {'remix', 'remixes', 'remixed', 'rmx', 'edit', 'edits', 'mix', '
                  'instrumental', 'instrumentals', 'variations', 'variation', 'acoustic', 'demo', 'demos', 'rework', 'reworks',
                  'vip', 'part', 'pt', 'vol', 'volume', 'session', 'sessions', 'extended', 'karaoke', 'tribute', 'mixed', 'reworked', 'revisited', 'excerpt', 'outtakes'}
 
+ROMAN = {'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x'}
+
 
 def normalize(text):
     text = unicodedata.normalize('NFKD', text)
@@ -42,7 +44,8 @@ def variants(title):
 def version(title):
     # version words and numbers, which have to be the same in both titles for an inexact match
     words = normalize(EDITION.sub('', FEAT.sub('', URL.sub('', title)))).split()
-    return {'vol' if w == 'volume' else w for w in words if w in VERSION_WORDS} | set(re.findall(r'\d+', core(title)))
+    last = normalize(core(title)).split()[-1:]
+    return {'vol' if w == 'volume' else w for w in words if w in VERSION_WORDS} | set(re.findall(r'\d+', core(title))) | ROMAN & set(last)
 
 
 def names(artist):

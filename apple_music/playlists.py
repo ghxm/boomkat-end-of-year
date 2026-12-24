@@ -77,7 +77,7 @@ def match(year):
             'apple_date': a.get('releaseDate'), 'apple_url': a.get('url'),
         })
         if n % 100 == 0 or n == len(items):
-            write(MATCHES, MATCH_COLUMNS, rows)
+            write(MATCHES, MATCH_COLUMNS, sorted(rows, key=lambda r: int(r['item_id'])))
             print(f'{n}/{len(items)}', flush=True)
 
 
@@ -123,7 +123,9 @@ def build(chart_ids):
                            'Entries that are not on Apple Music are missing.')
             with lock:  # so that a new folder is created only once
                 folder = am.folder(*FOLDER, str(chart['year']))
-            row['library_id'] = am.create_playlist(row['name'], description, folder)
+                existing = am.playlists_in(folder)
+            # a playlist from an interrupted run is used again
+            row['library_id'] = existing.get(row['name']) or am.create_playlist(row['name'], description, folder)
             # saved right away, so a rerun after an error does not create the playlist twice
             save(row)
 
