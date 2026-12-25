@@ -16,11 +16,11 @@ ATTEMPTS = 7  # waits 1, 2, 4, ... seconds between attempts
 RETRY_STATUS = {429, 500, 502, 503, 504}
 
 
-def developer_token():
-    # signed token for the Apple Music API, valid for 12 hours
+def developer_token(valid=12 * 3600, **claims):
+    # signed token for the Apple Music API, valid for this many seconds
     now = int(time.time())
     key = Path(os.environ['APPLE_PRIVATE_KEY_PATH']).expanduser().read_text()
-    return jwt.encode({'iss': os.environ['APPLE_TEAM_ID'], 'iat': now, 'exp': now + 12 * 3600},
+    return jwt.encode({'iss': os.environ['APPLE_TEAM_ID'], 'iat': now, 'exp': now + valid, **claims},
                       key, algorithm='ES256', headers={'kid': os.environ['APPLE_KEY_ID']})
 
 

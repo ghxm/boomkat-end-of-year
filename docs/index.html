@@ -30,7 +30,13 @@
     .row a:not([href]) { color: var(--muted); opacity: 0.45; }
     @media (max-width: 34rem) { .letters { display: grid; grid-template-columns: repeat(14, 1fr); } .letters a { min-width: 0; padding: 0.3rem 0; } }
     h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.5rem; }
-    h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+    h2 { font-size: 1.2rem; margin: 0; }
+    .year { display: flex; justify-content: space-between; align-items: center; margin: 2rem 0 0.5rem; }
+    button { font: inherit; font-size: 0.9rem; color: var(--link); background: none; border: 1px solid var(--muted); border-radius: 0.5rem; padding: 0.3rem 0.7rem; cursor: pointer; }
+    button:disabled { color: var(--muted); cursor: default; opacity: 0.6; }
+    dialog { color: inherit; background: var(--bg); border: 1px solid var(--muted); border-radius: 0.75rem; box-sizing: border-box; width: min(26rem, calc(100% - 2rem)); padding: 1.25rem; }
+    dialog::backdrop { background: rgb(0 0 0 / 0.5); }
+    dialog p { margin: 0.5rem 0 1rem; min-height: 4.5rem; }
     p { margin: 0 0 1rem; }
     a { color: var(--link); text-decoration: none; }
     a:hover .name { text-decoration: underline; }
@@ -59,7 +65,7 @@
   </nav>
   <main>
     <section id="2026">
-    <h2>2026</h2>
+    <div class="year"><h2>2026</h2><button data-year="2026">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2026-albums-of-the-year/pl.u-oZyMLEltPd6LWR"><span class="name">Albums Of The Year</span> <span class="found">84 of 100 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2026-discoveries/pl.u-8aAomBjhND95zo"><span class="name">Discoveries</span> <span class="found">26 of 35 found</span></a></li>
@@ -322,7 +328,7 @@
     </ul>
     </section>
     <section id="2025">
-    <h2>2025</h2>
+    <div class="year"><h2>2025</h2><button data-year="2025">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2025-albums-of-the-year/pl.u-GgAY0JmSbjeL4Z"><span class="name">Albums Of The Year</span> <span class="found">86 of 100 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2025-discoveries/pl.u-8aAoPWyUND95zo"><span class="name">Discoveries</span> <span class="found">35 of 45 found</span></a></li>
@@ -558,7 +564,7 @@
     </ul>
     </section>
     <section id="2024">
-    <h2>2024</h2>
+    <div class="year"><h2>2024</h2><button data-year="2024">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2024-albums-of-the-year/pl.u-jV8e7rptbM6Jxd"><span class="name">Albums Of The Year</span> <span class="found">76 of 100 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2024-discoveries/pl.u-GgAY8KzsbjeL4Z"><span class="name">Discoveries</span> <span class="found">22 of 30 found</span></a></li>
@@ -733,7 +739,7 @@
     </ul>
     </section>
     <section id="2023">
-    <h2>2023</h2>
+    <div class="year"><h2>2023</h2><button data-year="2023">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2023-boomkat-albums-of-the-year/pl.u-jV8eM3gIbM6Jxd"><span class="name">Boomkat Albums Of The Year</span> <span class="found">82 of 100 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2023-boomkat-discoveries/pl.u-gxbM251CWkvy95"><span class="name">Boomkat Discoveries</span> <span class="found">34 of 50 found</span></a></li>
@@ -1002,7 +1008,7 @@
     </ul>
     </section>
     <section id="2022">
-    <h2>2022</h2>
+    <div class="year"><h2>2022</h2><button data-year="2022">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2022-boomkat-discoveries/pl.u-8aAo5mycND95zo"><span class="name">Boomkat Discoveries</span> <span class="found">21 of 30 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2022-boomkat-reissues-archival/pl.u-Wabl4xVfWxm8ad"><span class="name">Boomkat Reissues &amp; Archival</span> <span class="found">74 of 100 found</span></a></li>
@@ -1252,7 +1258,7 @@
     </ul>
     </section>
     <section id="2021">
-    <h2>2021</h2>
+    <div class="year"><h2>2021</h2><button data-year="2021">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2021-boomkat-discoveries/pl.u-Wabl3NYIWxm8ad"><span class="name">Boomkat Discoveries</span> <span class="found">21 of 25 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2021-boomkat-reissues-archival/pl.u-oZyMgx1CPd6LWR"><span class="name">Boomkat Reissues &amp; Archival</span> <span class="found">59 of 100 found</span></a></li>
@@ -1466,7 +1472,7 @@
     </ul>
     </section>
     <section id="2020">
-    <h2>2020</h2>
+    <div class="year"><h2>2020</h2><button data-year="2020">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2020-boomkat-hidden-gems/pl.u-jV8aZgkTbM6Jxd"><span class="name">Boomkat Hidden Gems</span> <span class="found">11 of 20 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2020-boomkat-reissues-archival/pl.u-gxbv3JRFWkvy95"><span class="name">Boomkat Reissues &amp; Archival</span> <span class="found">68 of 100 found</span></a></li>
@@ -1681,7 +1687,7 @@
     </ul>
     </section>
     <section id="2019">
-    <h2>2019</h2>
+    <div class="year"><h2>2019</h2><button data-year="2019">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2019-boomkat-top-reissues-archival/pl.u-jV8aNqJtbM6Jxd"><span class="name">Boomkat Top Reissues &amp; Archival</span> <span class="found">68 of 100 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2019-boomkat-top-releases/pl.u-GgA2VMgcbjeL4Z"><span class="name">Boomkat Top Releases</span> <span class="found">79 of 100 found</span></a></li>
@@ -1867,7 +1873,7 @@
     </ul>
     </section>
     <section id="2018">
-    <h2>2018</h2>
+    <div class="year"><h2>2018</h2><button data-year="2018">Add all to Apple Music</button></div>
     <ul>
       <li><a href="https://music.apple.com/playlist/boomkat-2018-boomkat-most-overlooked-of/pl.u-jV8a97JIbM6Jxd"><span class="name">Boomkat Most Overlooked Of</span> <span class="found">47 of 65 found</span></a></li>
       <li><a href="https://music.apple.com/playlist/boomkat-2018-boomkat-top-reissues-archival/pl.u-gxbvlLmFWkvy95"><span class="name">Boomkat Top Reissues &amp; Archival</span> <span class="found">64 of 100 found</span></a></li>
@@ -2021,6 +2027,12 @@
   <footer>
     <p>Not affiliated with Boomkat.</p>
   </footer>
+  <dialog>
+    <h2></h2>
+    <p role="status"></p>
+    <button class="start">Continue</button>
+    <button class="close">Cancel</button>
+  </dialog>
   <script>
 const nav = document.querySelector('nav')
 const input = nav.querySelector('input')
@@ -2060,6 +2072,7 @@ function search() {
     else a.href = '#' + a.textContent
   }
   nav.querySelector('.letters').hidden = words.length > 0
+  for (const b of document.querySelectorAll('button[data-year]')) b.hidden = words.length > 0
   document.querySelector('.none').hidden = sections.some(s => !s.hidden)
   if (nav.getBoundingClientRect().top <= 0) scrollTo(0, document.querySelector('main').offsetTop - nav.offsetHeight)
   resize()
@@ -2077,5 +2090,6 @@ nav.addEventListener('click', () => setTimeout(update))  // after the jump
 addEventListener('resize', resize)
 search()
   </script>
+  <script type="module" src="import.js"></script>
 </body>
 </html>

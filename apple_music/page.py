@@ -47,7 +47,13 @@ HTML = '''<!doctype html>
     .row a:not([href]) {{ color: var(--muted); opacity: 0.45; }}
     @media (max-width: 34rem) {{ .letters {{ display: grid; grid-template-columns: repeat(14, 1fr); }} .letters a {{ min-width: 0; padding: 0.3rem 0; }} }}
     h1 {{ font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.5rem; }}
-    h2 {{ font-size: 1.2rem; margin: 2rem 0 0.5rem; }}
+    h2 {{ font-size: 1.2rem; margin: 0; }}
+    .year {{ display: flex; justify-content: space-between; align-items: center; margin: 2rem 0 0.5rem; }}
+    button {{ font: inherit; font-size: 0.9rem; color: var(--link); background: none; border: 1px solid var(--muted); border-radius: 0.5rem; padding: 0.3rem 0.7rem; cursor: pointer; }}
+    button:disabled {{ color: var(--muted); cursor: default; opacity: 0.6; }}
+    dialog {{ color: inherit; background: var(--bg); border: 1px solid var(--muted); border-radius: 0.75rem; box-sizing: border-box; width: min(26rem, calc(100% - 2rem)); padding: 1.25rem; }}
+    dialog::backdrop {{ background: rgb(0 0 0 / 0.5); }}
+    dialog p {{ margin: 0.5rem 0 1rem; min-height: 4.5rem; }}
     p {{ margin: 0 0 1rem; }}
     a {{ color: var(--link); text-decoration: none; }}
     a:hover .name {{ text-decoration: underline; }}
@@ -81,15 +87,22 @@ HTML = '''<!doctype html>
   <footer>
     <p>Not affiliated with Boomkat.</p>
   </footer>
+  <dialog>
+    <h2></h2>
+    <p role="status"></p>
+    <button class="start">Continue</button>
+    <button class="close">Cancel</button>
+  </dialog>
   <script>
 {script}
   </script>
+  <script type="module" src="import.js"></script>
 </body>
 </html>
 '''
 
 YEAR = '''    <section id="{year}">
-    <h2>{year}</h2>
+    <div class="year"><h2>{year}</h2><button data-year="{year}">Add all to Apple Music</button></div>
     <ul>
 {items}
     </ul>
@@ -136,6 +149,7 @@ function search() {
     else a.href = '#' + a.textContent
   }
   nav.querySelector('.letters').hidden = words.length > 0
+  for (const b of document.querySelectorAll('button[data-year]')) b.hidden = words.length > 0
   document.querySelector('.none').hidden = sections.some(s => !s.hidden)
   if (nav.getBoundingClientRect().top <= 0) scrollTo(0, document.querySelector('main').offsetTop - nav.offsetHeight)
   resize()
